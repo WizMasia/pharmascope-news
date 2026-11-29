@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-29",
+  "total_articles": 309,
+  "language_breakdown": {
+    "korean": {
+      "total": 155,
+      "categories": {
+        "의약품": 25,
+        "의약산업": 20,
+        "의약정책": 15,
+        "의약단체": 23,
+        "의약관련정부기관": 20,
+        "의료현장": 9,
+        "약국·약사": 3,
+        "의료정책·인력": 16,
+        "전통의학": 1,
+        "감염·보건": 23
+      }
+    },
+    "english": {
+      "total": 100,
+      "categories": {
+        "Drugs & Therapies": 24,
+        "Pharma Industry": 25,
+        "Pharma Policy": 25,
+        "Pharma Associations": 24,
+        "Regulatory Agencies": 1,
+        "Traditional & Complementary Medicine": 1
+      }
+    },
+    "multilingual": {
+      "total": 54,
+      "languages": {
+        "French / 프랑스어": 2,
+        "German / 독일어": 0,
+        "Spanish / 스페인어": 0,
+        "Italian / 이탈리아어": 2,
+        "Portuguese / 포르투갈어": 3,
+        "Dutch / 네덜란드어": 2,
+        "Swedish / 스웨덴어": 0,
+        "Polish / 폴란드어": 0,
+        "Turkish / 터키어": 5,
+        "Russian / 러시아어": 8,
+        "Japanese / 일본어": 0,
+        "Chinese Simplified / 중국어": 2,
+        "Chinese Traditional / 대만": 2,
+        "Vietnamese / 베트남어": 10,
+        "Thai / 태국어": 0,
+        "Indonesian / 인도네시아어": 10,
+        "Hindi / 힌디어": 1,
+        "Arabic / 아랍어": 6,
+        "Hebrew / 히브리어": 1,
+        "Persian / 페르시아어": 0
+      }
+    }
+  },
+  "issues": [
+    {
+      "topic": "병원약사 인력·수가 및 병동전담약사 제도화",
+      "domain": "policy",
+      "significance": "high",
+      "article_count": 8,
+      "avg_importance": 49,
+      "key_articles": [
+        {
+          "title": "45주년 병원약사회, 병동전담약사 통한 환자안전 강화 모색",
+          "importance": 56,
+          "url": "https://www.medipana.com/news/articleView.html?idxno=422872"
+        },
+        {
+          "title": "“병원약사 전문성, 합당한 보상으로”…인력·수가체계 개선 한목소리",
+          "importance": 51,
+          "url": "https://www.yakup.com/news/index.html?mode=view&cat=17&nid=335865"
+        }
+      ],
+      "summary_kr": "병원약사회 창립 45주년을 계기로 병동전담약사 제도화와 병원약사 인력·수가 보상 개선 요구가 함께 제기됐다. 환자안전·필수의료 기여를 제도적 역할과 보상체계로 연결하는 것이 핵심이다.",
+      "summary_en": "Korean hospital pharmacists called for formal ward pharmacist roles and improved staffing and reimbursement, linking professional recognition to patient safety and essential care."
+    },
+    {
+      "topic": "식약처 의약품 허가·심사 변화와 안전관리",
+      "domain": "regulatory",
+      "significance": "high",
+      "article_count": 6,
+      "avg_importance": 49,
+      "key_articles": [
+        {
+          "title": "2027년 의약품 허가·심사 무엇이 달라지나…식약처 청사진 공개",
+          "importance": 50,
+          "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550035"
+        },
+        {
+          "title": "식약처, 무균의약품 GMP 이행지원 가이드라인 2종 제정",
+          "importance": 56,
+          "url": "https://www.yakup.com/news/?mode=view&cat=11&cat3=0&nid=335860"
+        },
+        {
+          "title": "식약처, AI·멀티오믹스로 의약품 부작용 예측한다",
+          "importance": 46,
+          "url": "https://www.dailypharm.com/user/news/345127"
+        }
+      ],
+      "summary_kr": "식약처의 2027년 허가·심사 계획과 무균의약품 GMP 지원 가이드라인 제정, AI·멀티오믹스 활용 부작용 예측이 보도됐다. 심사 체계 변화와 현장 GMP 이행 지원을 함께 살펴볼 필요가 있다.",
+      "summary_en": "Coverage highlighted MFDS plans for 2027 drug review, two sterile-drug GMP implementation guides, and AI/multi-omics approaches to adverse-event prediction."
+    },
+    {
+      "topic": "국가신약개발사업 지원 후보 및 국내 임상 투자",
+      "domain": "research",
+      "significance": "medium",
+      "article_count": 4,
+      "avg_importance": 45,
+      "key_articles": [
+        {
+          "title": "엔비피헬스케어, MASH 치료제 NVP-LC2767 국가신약개발사업 과제 협약 체결",
+          "importance": 47,
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491254"
+        },
+        {
+          "title": "큐어버스, 차세대 PPARδ 작용제 CV-P로 국가신약개발사업 과제 선정",
+          "importance": 42,
+          "url": "https://www.thebionews.net/news/articleView.html?idxno=30740"
+        }
+      ],
+      "summary_kr": "MASH 후보물질과 PPARδ 작용제가 국가신약개발사업 지원 과제로 언급됐다. 후보 선정·협약은 초기 개발의 재원과 검증 기회를 제공하지만, 임상 진입·효능 자료로 이어지는지 후속 확인이 필요하다.",
+      "summary_en": "Two early-stage candidates, including a MASH therapy and a PPAR-delta agonist, were reported as National Drug Development Program projects; progression into clinical evidence remains to be tracked."
+    },
+    {
+      "topic": "미국 FDA 품질감독 및 임상시험 승인 리스크",
+      "domain": "regulatory",
+      "significance": "medium",
+      "article_count": 2,
+      "avg_importance": 51,
+      "key_articles": [
+        {
+          "title": "카프리코 데라미오셀 또다시 승인 불발…FDA, 데이터 무결성 위반 지적",
+          "importance": 47,
+          "url": "https://www.medicaldaily.co.kr/post/125177"
+        }
+      ],
+      "summary_kr": "FDA가 카프리코의 데라미오셀 신청에서 데이터 무결성 문제를 지적했다는 보도가 나왔다. 품질·데이터 신뢰성은 임상 결과와 별개로 허가 판단을 좌우할 수 있음을 보여주는 사례다.",
+      "summary_en": "A report said FDA again declined Capricor’s deramiocel application, citing data-integrity concerns, underscoring the independent importance of trustworthy clinical data."
+    }
+  ],
+  "cross_language_issues": [
+    {
+      "keyword": "허가",
+      "kr_count": 6,
+      "en_count": 3,
+      "significance": "medium"
+    }
+  ],
+  "notable_absences": [],
+  "trend_shift": {
+    "from_yesterday": [],
+    "changes": []
+  },
+  "connections": [],
+  "generated_at": "2026-11-29T22:32:07.683034+00:00"
+}
