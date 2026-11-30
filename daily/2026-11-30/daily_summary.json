@@ -1,0 +1,544 @@
+{
+  "date": "2026-11-30",
+  "total": 277,
+  "version": 1,
+  "generated_at": "2026-11-30T06:30:54.912366+09:00",
+  "korean": {
+    "total": 124,
+    "categories": {
+      "의약품": 17,
+      "의약산업": 21,
+      "의약정책": 5,
+      "의약단체": 14,
+      "의약관련정부기관": 10,
+      "의료현장": 9,
+      "약국·약사": 8,
+      "의료정책·인력": 19,
+      "전통의학": 0,
+      "감염·보건": 21
+    },
+    "top_articles": [
+      {
+        "title": "&quot;조제실 넘어 환자 곁으로&quot;…최경숙 차기 병원약사회장의 청사진",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:5시간+20 | 키워드+10 | 순위:77위+2",
+        "snippet": "최경숙 한국병원약사회 제29대 회장 당선인이 차기 집행부의 비전과 주요 정책 추진 방향을 설명하고 있다. &#169;약업신문=전하연 기자“병원약사는 환자 곁에서 없어서는 안 될 필수인력입니다.”병원약사의 전문성과 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=17&amp;cat3=0&amp;nid=335875"
+      },
+      {
+        "title": "접수&#183;결제는 키오스크, 조제는 ATC...진화하는 문전약국",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+10 | 순위:43위+2",
+        "snippet": "'자동화의 궁극적인 목적은 단순히 일을 줄이는 것이 아니라, 더 가치 있는 일을 할 수 있도록 만드는 것입니다.' 문전약국의 자동화가 조제실을 넘어 약국 운영 전반으로 확대되고 있다. 개별 업무의 효율화를 넘어 접수부터 조제 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.dailypharm.com/user/news/345152"
+      },
+      {
+        "title": "&quot;협업中&quot; K바이오, 신약개발 시간절약",
+        "source": "머니투데이 on MSN",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:머니투데이 on MSN+10 | 최신:2시간+20 | 키워드+20 | 순위:96위+2",
+        "snippet": "삼성바이오, ADC 파트너십에 中바이오테크 지원도 셀트리온&#183;HK이노엔&#183;중외 등 파이프라인 확보 속도 '차이나 스피드' 활용, 전략적 투자로 시너지 효과 ↑ 중국이 글로벌 신약의 핵심 공급처로 부상하면서 삼성바이오에피스와 ...",
+        "published_time": "2시간",
+        "modified_time": "",
+        "time": "2시간",
+        "url": "https://www.msn.com/ko-kr/news/other/%ED%98%91%EC%97%85%E4%B8%AD-k%EB%B0%94%EC%9D%B4%EC%98%A4-%EC%8B%A0%EC%95%BD%EA%B0%9C%EB%B0%9C-%EC%8B%9C%EA%B0%84%EC%A0%88%EC%95%BD/ar-AA2itZfC?ocid=BingNewsVerp"
+      },
+      {
+        "title": "봉화군, 겨울철 가축전염병 차단 총력…최기영 군수 방역 현장 점검",
+        "source": "신아일보",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:신아일보+10 | 최신:6시간+20 | 키워드+20 | 순위:125위+2",
+        "snippet": "경북 봉화군이 겨울철 고병원성 조류인플루엔자 (AI) 등 가축전염병의 유입을 막기 위해 축산차량 이동 통제와 방역시설 관리를 강화하고 있다. 봉화군은 최기영 군수가 지난 26일 거점소독시설과 산란계 밀집단지 내 통제초소, 계란환적장을 방문해 특별방역대책 추진 상황을 점검했다고 29일 밝혔다.",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089079"
+      },
+      {
+        "title": "약사회, ‘9만 약사의 함성’ 포토월에 담았다",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:6시간+20 | 키워드+10 | 순위:76위+2",
+        "snippet": "대한약사회가 팜엑스포 전시장 부스에서 마련한 포토월을 통해 주요 약사 현안에 어떻게 대응해 왔는지 회원들에게 알렸다. ‘9만 약사의 함성’을 주제로 약사들이 함께한 활동과 그간의 입법 성과를 소개하고, 현재 대응 중인 정책 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550201"
+      },
+      {
+        "title": "약국 절세, 경비처리보다 중요한 건 '증빙'…2026년 고용세액공제 달라졌다",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:5시간+20 | 키워드+10 | 순위:44위+2",
+        "snippet": "약국 인수 과정에서 활용하는 포괄양수도 방식도 검토가 필요하다고 설명했다. 포괄양수도를 통해 기존 시설과 인력을 승계하면 일부 세무 절차를 간소화할 수 있지만, 승계한 직원 자체를 신규 고용 증가분으로 볼 수 없어 고용 관련 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550238"
+      },
+      {
+        "title": "엔비피헬스케어, MASH 치료제 ‘NVP-LC2767’ 국가신약개발사업 과제 협약 체결",
+        "source": "스페셜타임스",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:스페셜타임스+10 | 최신:1일+10 | 키워드+25 | 순위:95위+2",
+        "snippet": "엔비피헬스케어가 대사이상 관련 지방간염 치료제 후보물질 ‘NVP-LC2767’로 국가신약개발사업단 비임상 과제 협약을 맺었다고 27일 밝혔다. 이번 선정을 계기로 회사는 약효 확증과 의약품 제조 및 품질관리 체계를 다듬어 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491254"
+      },
+      {
+        "title": "美FDA, 글로벌 의약품 허가 표준 정한다… 韓, 규제 주도권 위축 우려",
+        "source": "매일일보",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:매일일보+10 | 최신:9시간+15 | 키워드+20 | 순위:126위+2",
+        "snippet": "특히 자체적인 규제 심사 역량이 충분하지 않은 신흥국에서는 FDA의 평가 결과가 허가 절차를 단축하는 데 도움이 될 수 있다. 국내 기업이 미국 허가를 글로벌 시장 진출의 교두보로 활용할 여지가 커지는 셈이다.",
+        "published_time": "9시간",
+        "modified_time": "",
+        "time": "9시간",
+        "url": "https://www.m-i.kr/news/articleView.html?idxno=2024131"
+      },
+      {
+        "title": "위고비&#183;마운자로 등 ‘자료보호 및 재심사’ 종료 예정 약품… 식약처, ‘572개’ 품목 특허정보 공개",
+        "source": "ipdaily",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:ipdaily+10 | 최신:12시간+15 | 키워드+20 | 순위:59위+2",
+        "snippet": "식품의약품안전처가 국내 의약품 개발을 지원하기 위해 2027년부터 2029년까지 자료보호 및 재심사 기간이 종료되는 572개 품목(중복 포함)의 등재특허 정보를 공개한다. 등재특허는 식약처 특허목록에 등재된 의약품 품목허가와 ...",
+        "published_time": "12시간",
+        "modified_time": "",
+        "time": "12시간",
+        "url": "https://www.ipdaily.co.kr/2026/11/29/18/07/46/52204/%ec%9c%84%ea%b3%a0%eb%b9%84%c2%b7%eb%a7%88%ec%9a%b4%ec%9e%90%eb%a1%9c-%eb%93%b1-%ec%9e%90%eb%a3%8c%eb%b3%b4%ed%98%b8-%eb%b0%8f-%ec%9e%ac%ec%8b%ac%ec%82%ac-%ec%a2%85%eb%a3%8c-%ec%98%88%ec%a0%95/"
+      },
+      {
+        "title": "의사&#183;간호사 국시 일부 과목 만점자 급증…정부, 10년치 성적 분석",
+        "source": "seoulilbo.co.kr",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:seoulilbo.co.kr+10 | 최신:8시간+15 | 키워드+20 | 순위:54위+2",
+        "snippet": "인공지능(AI)을 활용한 국가시험 부정행위 논란이 확산하는 가운데 의사와 간호사 국가시험에서도 일부 과목의 만점자가 큰 폭으로 늘어난 것으로 나타났다. 국민의 생명과 건강을 책임지는 보건의료인의 자격을 검증하는 시험인 만큼 ...",
+        "published_time": "8시간",
+        "modified_time": "",
+        "time": "8시간",
+        "url": "https://www.seoulilbo.co.kr/news/articleView.html?idxno=22590"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        7
+      ],
+      [
+        "식약처",
+        6
+      ],
+      [
+        "특허",
+        6
+      ],
+      [
+        "항암",
+        5
+      ],
+      [
+        "위고비",
+        4
+      ],
+      [
+        "마운자로",
+        4
+      ],
+      [
+        "심사",
+        4
+      ],
+      [
+        "약가",
+        4
+      ],
+      [
+        "임상",
+        4
+      ],
+      [
+        "FDA",
+        4
+      ],
+      [
+        "공급망",
+        4
+      ],
+      [
+        "GMP",
+        2
+      ],
+      [
+        "허가",
+        2
+      ],
+      [
+        "바이오시밀러",
+        2
+      ],
+      [
+        "급여",
+        2
+      ],
+      [
+        "ADC",
+        2
+      ],
+      [
+        "백신",
+        1
+      ],
+      [
+        "수출",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "약사공론",
+        10
+      ],
+      [
+        "의학신문",
+        3
+      ],
+      [
+        "머니투데이 on MSN",
+        2
+      ],
+      [
+        "한국스포츠통신",
+        2
+      ],
+      [
+        "ipdaily",
+        2
+      ],
+      [
+        "약업닷컴",
+        2
+      ],
+      [
+        "데일리팜",
+        2
+      ],
+      [
+        "medicaldaily.co.kr",
+        2
+      ],
+      [
+        "스페셜타임스",
+        1
+      ],
+      [
+        "프레스나인",
+        1
+      ],
+      [
+        "더바이오",
+        1
+      ],
+      [
+        "financialpost",
+        1
+      ],
+      [
+        "매일일보",
+        1
+      ],
+      [
+        "메디파나 뉴스",
+        1
+      ],
+      [
+        "보건신문",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 102,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 22,
+      "Regulatory Agencies": 3,
+      "Traditional & Complementary Medicine": 2
+    },
+    "top_articles": [
+      {
+        "title": "FDA plans to use drug testing data to steer its plant inspections - MarketScale",
+        "source": "",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 11:21:00 GMT+5 | 키워드+30 | 순위:10위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQYmVod3RSeTM1RTJ2RkgxblptTmt0LTNFdUNwQk5lNlFSR084RS00V2pRTlVNeFdnWUFXM0h4dUpNRkNHQy05MTlQdWlSazdpNkM1bjhPNW4wcHV5S1B3dDNjX2FNZmZNM0lDSXRlbz",
+        "published_time": "Sun, 29 Nov 2026 11:21:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 11:21:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYmVod3RSeTM1RTJ2RkgxblptTmt0LTNFdUNwQk5lNlFSR084RS00V2pRTlVNeFdnWUFXM0h4dUpNRkNHQy05MTlQdWlSazdpNkM1bjhPNW4wcHV5S1B3dDNjX2FNZmZNM0lDSXRlbzdzSVlSMlhlR05qSmhCSElDOXV0b1EwTGJfZVJXbWZzNm9FTEV1NV9pQ1RnQ2xka3B1QnNwOVdSaGJwWnY0S3FuWlVsRQ?oc=5"
+      },
+      {
+        "title": "Tay Ninh: Developing traditional medicine in conjunction with tourism. - Vietnam.vn",
+        "source": "",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 09:43:03 GMT+5 | 키워드+30 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOT3BjWVF6WWNDN21WNmpOMmJiWkxBYXJFNGw3RW5rX3piakFvQjhJelB5ZHFNV2tja19IbTdMLTU2UUdvcEpiUDlUWXRlRUVnRENQS3ZPWlI4RjcxaGwwbWk4Wjh0VWFoeTU2eVgycE",
+        "published_time": "Sun, 29 Nov 2026 09:43:03 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 09:43:03 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT3BjWVF6WWNDN21WNmpOMmJiWkxBYXJFNGw3RW5rX3piakFvQjhJelB5ZHFNV2tja19IbTdMLTU2UUdvcEpiUDlUWXRlRUVnRENQS3ZPWlI4RjcxaGwwbWk4Wjh0VWFoeTU2eVgycENJTmFNYzZFSC1UV0dWTWlWR0hoUQ?oc=5"
+      },
+      {
+        "title": "Ancient Remedies or Modern Medicine? 10 Countries Where Healing Traditions Live On – and 8 Leading the High-Tech Way - Yahoo",
+        "source": "",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 10:59:00 GMT+5 | 키워드+30 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQdVQyLU5nYU5FQkNEa2JVbnhRM2VpVnM3aTNHODFWVWY2QlQ0MGZlS09oTGpxWmc2RklTcVBQdHNUNmQyUjRhVHFHVFZoR3pWN0FnT3BJOGZDV1pPMnVrQk5JMjlLZnU0bDY3ejR4dl",
+        "published_time": "Sun, 29 Nov 2026 10:59:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 10:59:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdVQyLU5nYU5FQkNEa2JVbnhRM2VpVnM3aTNHODFWVWY2QlQ0MGZlS09oTGpxWmc2RklTcVBQdHNUNmQyUjRhVHFHVFZoR3pWN0FnT3BJOGZDV1pPMnVrQk5JMjlLZnU0bDY3ejR4dlVsUFdLTTNTOGtQSGdqVEpZbFg2TGt2b1BuS1dhck5rQ0JNQ1NHdERZ?oc=5"
+      },
+      {
+        "title": "AI’s drug discovery boom faces new test: Proving its medicines work - TradingView",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 14:13:20 GMT+5 | 키워드+30 | 순위:118위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQmVUNm9ac3JHRVkyMVQ3LVppcmVXb2tINmM4d0tVQWJjdVpVRzhsVWt6cG15bS0xNGtHcE03U2dEejZFTFIxQUR5emtSR3d0VlA3SXVMRlI2TDA0QVlfSnFYSHhpeDN5RlBiVzhBdU",
+        "published_time": "Sun, 29 Nov 2026 14:13:20 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 14:13:20 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQmVUNm9ac3JHRVkyMVQ3LVppcmVXb2tINmM4d0tVQWJjdVpVRzhsVWt6cG15bS0xNGtHcE03U2dEejZFTFIxQUR5emtSR3d0VlA3SXVMRlI2TDA0QVlfSnFYSHhpeDN5RlBiVzhBdUs2U004VjAtZXVWYzF6TzZ0dFlMTGRLTFBrOEUtWnFfN3haTWUzNzRDaDVwOWFXOUNBQ01MZEpucTlHdzFHWWphRGtqR3ljb05DaU9TTWpmZmNoVnc1dVY2TUNYNkNQX2VNNXBQTWZkS1RUZUNxWXFCakln?oc=5"
+      },
+      {
+        "title": "Why AI Is Becoming A Game Changer In The Race To Develop New Drugs - Blavity News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 14:36:59 GMT+5 | 키워드+30 | 순위:119위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOQWtlNHc0cjFudjV5bzlqSXRwWHktZXNuWkl5SEZ6bW9uRG8waTR0a0w3ZlVza3JSbzhsRjJpaHNFRUZsZnpJWDZwZzVFeWxjcDl0ZHpYNkRsa0xoYjN2MkhTMUZPZC10NGVMODYyNH",
+        "published_time": "Sun, 29 Nov 2026 14:36:59 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 14:36:59 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQWtlNHc0cjFudjV5bzlqSXRwWHktZXNuWkl5SEZ6bW9uRG8waTR0a0w3ZlVza3JSbzhsRjJpaHNFRUZsZnpJWDZwZzVFeWxjcDl0ZHpYNkRsa0xoYjN2MkhTMUZPZC10NGVMODYyNHZVUmxJNHpNVFlMYlJya1lILU1R?oc=5"
+      },
+      {
+        "title": "How life-saving cancer drugs are ‘held hostage’ in Ontario’s negotiations with pharma firms - TorontoToday.ca",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 19:49:30 GMT+5 | 키워드+30 | 순위:120위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSXlObDN6WC1TMGFUX1o4eHhXa1BncF9HeHBnbzl3a3dEUjEwTTc1UDFfaFlqcjFkejd2NHdxd2FPVWhKNTV4eTY0VE1JMGkzQnBhS3ZpUTBQbFFSRjJWT0FLNElNNGlHRk1pdDJqVW",
+        "published_time": "Sun, 29 Nov 2026 19:49:30 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 19:49:30 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSXlObDN6WC1TMGFUX1o4eHhXa1BncF9HeHBnbzl3a3dEUjEwTTc1UDFfaFlqcjFkejd2NHdxd2FPVWhKNTV4eTY0VE1JMGkzQnBhS3ZpUTBQbFFSRjJWT0FLNElNNGlHRk1pdDJqVWNJR3JxeXJKdk5MVEFjV3pwN0hZUjRqMm5sZTdXbG5TZ3E4ZDBaS2FpeGp5VVdYRXRaNVFjRkdLMUt2OHFkZTl0MU9uMFNMTG1MZ2dDT0k5MEZ3VkNJRkt6UVoyVTNKWU9OWWJGdA?oc=5"
+      },
+      {
+        "title": "Korean drugmaker Hanmi sells out first 10 billion won supply of obesity drug Epe - 더파마뉴스",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 15:28:00 GMT+5 | 키워드+30 | 순위:123위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1ZZRXRJZVNNNjg5U0Ztd2E4Q2tsU0RvSWh6RjAxaTFmQUlfV2lsYUFLdEIzXzdmSmJRdDJDOGVLNnVJZE4wRE1tT0liNXdBakh4V0JRMVNydldxY3RMNHJJRW9HZDl2Q1V6SEN2N2",
+        "published_time": "Sun, 29 Nov 2026 15:28:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 15:28:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1ZZRXRJZVNNNjg5U0Ztd2E4Q2tsU0RvSWh6RjAxaTFmQUlfV2lsYUFLdEIzXzdmSmJRdDJDOGVLNnVJZE4wRE1tT0liNXdBakh4V0JRMVNydldxY3RMNHJJRW9HZDl2Q1V6SEN2N2c1SHFyaUVGenJodWVra0pvS3VOdU4zTTFGYkhWSzlfZUgzaUU0RTlwUE44cUQxeXpNSVUtOHB3OEFJSHNZTjB3NVA5SkFMdw?oc=5"
+      },
+      {
+        "title": "Did First Vitiligo Drug Approval Just Shift AbbVie (ABBV) Investment Narrative? - Simply Wall St",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 09:13:50 GMT+5 | 키워드+30 | 순위:124위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZkZYWl9QSjh3ak9zZE44RUtxcmk5bENkd1JfRHJvTW5KcTRUZzQ4bFNRQ2FrQWpBMHhUWVNmT2l0bTFlaFFSX3JRYS16Mnp4NjN3RzFrU2d4Unp6b1VPaTVibm94V2pyeWdiOTMtSj",
+        "published_time": "Sun, 29 Nov 2026 09:13:50 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 09:13:50 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZkZYWl9QSjh3ak9zZE44RUtxcmk5bENkd1JfRHJvTW5KcTRUZzQ4bFNRQ2FrQWpBMHhUWVNmT2l0bTFlaFFSX3JRYS16Mnp4NjN3RzFrU2d4Unp6b1VPaTVibm94V2pyeWdiOTMtSjhub1VKTzZxY1VBNnU0bm5kbEVfZTIzdHAyZ0FLcW96UlFPc3FqSU96Q3RPR2hvdHRUQi1nY3lhUy1uQktWdmpkU291aDJfSzlSaEZKNjlwTE45bzJXMVpSbzhHeUd3RzNQYzZGMtIB2gFBVV95cUxPdWswYUU3SldDOUk3WkVOb0EtWWEwSjk3cGpBcXVfTU1kMVdQdEhwMEVHVFo5b09RbzVtdWw5MHlGdEhkc0JxcEpVWF82TjN5MmlxejE5SlNTQVhFN2dVa3FwX3h6T0hvWXJEMzBxSFp2b1R4MkhFekxFMV96ZHl4SmlWa08tcW9xS1YyUjRDNGRlZjhDODhMZmxRRnZHdDJaSnNIdDJiRzhkdldmVlcwSDNWWWtoTjNtYm9wNTVVd28zeDJwRTJrRnlHTjFpaDdWVnNvUk9DYjkwZw?oc=5"
+      },
+      {
+        "title": "Screening Identifies Repurposed Drugs That Inhibit Staphylococcal Efflux and Biofilms - Bioengineer.org",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 10:48:51 GMT+5 | 키워드+30 | 순위:126위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUtfMUxGUDhtdnlrbGVfSDJiMk45QUVOOFRDQWZJeVo3b0pUc3laSG9zNVNUREpyWG9obHIxVHhTNkcyNGRIc2tXZ0xSLXg3aC1GNVpzQl8yeEtzS3cyZ0pUYldMZEZOS3pRRTQ1Wn",
+        "published_time": "Sun, 29 Nov 2026 10:48:51 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 10:48:51 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUtfMUxGUDhtdnlrbGVfSDJiMk45QUVOOFRDQWZJeVo3b0pUc3laSG9zNVNUREpyWG9obHIxVHhTNkcyNGRIc2tXZ0xSLXg3aC1GNVpzQl8yeEtzS3cyZ0pUYldMZEZOS3pRRTQ1WnBxbHRlYm4tVnU5eVdveHlHOVFEX3AzX2lhWnpFcDFPdzRkSnFpWWRZcDdPQnVjcUdPMkdIQjNNNV9OT3YzUTRN?oc=5"
+      },
+      {
+        "title": "Pakistan's pharma sector struggles as economic crisis triggers drug shortages - ETPharma",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 08:48:10 GMT+5 | 키워드+30 | 순위:127위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd19TZ1dGMXVxS1RBemt3RFBQaWVheENQSlR4QjhTRU5DaW9EVW9wcjA4bjkxMHRlSEdUanl3c0VLclVpd0JwaXBma2dLbXM5VTh3OXdpOGxfLXJQdE1NVG9lY0VHYkZnRm04MS1xX2",
+        "published_time": "Sun, 29 Nov 2026 08:48:10 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 08:48:10 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd19TZ1dGMXVxS1RBemt3RFBQaWVheENQSlR4QjhTRU5DaW9EVW9wcjA4bjkxMHRlSEdUanl3c0VLclVpd0JwaXBma2dLbXM5VTh3OXdpOGxfLXJQdE1NVG9lY0VHYkZnRm04MS1xX2VsT2pEVkFnTnVBTGM0b1dWUWtWM2pnWTl3OF80Wm1qVjhvb3lsUjJfTV8xNXFjb2pJNUNEcXdacklQcFluUURsVElqZVJtODVhdmhrX1VjeDJlOXlmQWw1MFVyd0RVR0hubm9paGNMQm5QNDlDTmlyTU5mMHltY3JzR3lB0gHrAUFVX3lxTE53X1NnV0YxdXFLVEF6a3dEUFBpZWF4Q1BKVHhCOFNFTkNpb0RVb3ByMDhuOTEwdGVIR1RqeXdzRUtyVWl3QnBpcGZrZ0ttczlVOHc5d2k4bF8tclB0TU1Ub2VjRUdiRmdGbTgxLXFfZWxPakRWQWdOdUFMYzRvV1ZRa1YzamdZOXc4XzRabWpWOG9veWxSMl9NXzE1cWNvakk1Q0Rxd1pySVBwWW5RRGxUSWplUm04NWF2aGtfVWN4MmU5eWZBbDUwVXJ3RFVHSG5ub2loY0xCblA0OUNOaXJNTmYweW1jcnNHeUE?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        3
+      ],
+      [
+        "shortage",
+        3
+      ],
+      [
+        "obesity",
+        2
+      ],
+      [
+        "approval",
+        2
+      ],
+      [
+        "vaccine",
+        2
+      ],
+      [
+        "inspection",
+        2
+      ],
+      [
+        "pricing",
+        2
+      ],
+      [
+        "recall",
+        2
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "patent",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 51,
+    "languages": {
+      "French / 프랑스어": 5,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 1,
+      "Italian / 이탈리아어": 1,
+      "Portuguese / 포르투갈어": 1,
+      "Dutch / 네덜란드어": 3,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 0,
+      "Turkish / 터키어": 2,
+      "Russian / 러시아어": 7,
+      "Japanese / 일본어": 0,
+      "Chinese Simplified / 중국어": 2,
+      "Chinese Traditional / 대만": 0,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 2,
+      "Indonesian / 인도네시아어": 7,
+      "Hindi / 힌디어": 2,
+      "Arabic / 아랍어": 6,
+      "Hebrew / 히브리어": 2,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "Türk ilaç sanayisine yön veren aile: Kim bu Poffetlar... Lüks villaya 'Osmanlı' baskını - Hürseda Haber",
+        "source": "",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 17:34:48 GMT+5 | 키워드+25 | 순위:3위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOV2NtQnI1djRBV19qbDkxZUJmRjEwU0FwTkVmZDdmZE1wN1B4Um1GdEdzN1BHb1ZHeVBoZ2RyajhSbV9YYzA0V0Y0TGhxMFlJaHdIWVNfSHBmU01fcGx3UzFZRjdXZFhHcUJEV2ItSG",
+        "published_time": "Sun, 29 Nov 2026 17:34:48 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 17:34:48 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV2NtQnI1djRBV19qbDkxZUJmRjEwU0FwTkVmZDdmZE1wN1B4Um1GdEdzN1BHb1ZHeVBoZ2RyajhSbV9YYzA0V0Y0TGhxMFlJaHdIWVNfSHBmU01fcGx3UzFZRjdXZFhHcUJEV2ItSGh0SjRWd3AxSXV4bmd2RWQ0dUg3SDZNbzAtMEt6bDk1aWREaDQ0RnNjVFotVlgzNC1WUldfWGdPRWZZZk9MYXBmVWViS0swejJZVHVYNA?oc=5"
+      },
+      {
+        "title": "פיתוח תעשיית התרופות: התמקדות בשליטה בטכנולוגיה וצמצום היבוא. - Vietnam.vn",
+        "source": "",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 12:24:53 GMT+5 | 키워드+25 | 순위:3위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOX1dpc25NQzh5WlZab0REc1k0cHA4MTFKMHBscWNXeDJWQ0dxY29mcHZJTDFuNVNDYjdvMmlrbERIb3dVQUhTMmxCaVdVRW9qSGhTdm45SmNwaDJPLUNOaVhNSllfREwtVWVDbjRkZX",
+        "published_time": "Sun, 29 Nov 2026 12:24:53 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 12:24:53 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX1dpc25NQzh5WlZab0REc1k0cHA4MTFKMHBscWNXeDJWQ0dxY29mcHZJTDFuNVNDYjdvMmlrbERIb3dVQUhTMmxCaVdVRW9qSGhTdm45SmNwaDJPLUNOaVhNSllfREwtVWVDbjRkZXA0VUppMFZ0YkZGZ3dRVXNQRXBQMS1VUUVselFaZDViOHBCb2R6YWp0aTg4Zzg0bVFmbmc?oc=5"
+      },
+      {
+        "title": "Mengembangkan industri farmasi: Fokus pada penguasaan teknologi dan pengurangan impor. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 12:55:06 GMT+5 | 키워드+25 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3BhRmtRbTJtMnFHZ0RyQlhheDhmeG50OVFhSS0tMGxjQjVXWWh4WHREcDF0Y0JraElwMmZFMHZZR0dwWGc0amVlR0lWQmVqSWsySHcwQ1dsYTJQUlcyLVVVYVNLbEtzYnZEVXVIb2",
+        "published_time": "Sun, 29 Nov 2026 12:55:06 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 12:55:06 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3BhRmtRbTJtMnFHZ0RyQlhheDhmeG50OVFhSS0tMGxjQjVXWWh4WHREcDF0Y0JraElwMmZFMHZZR0dwWGc0amVlR0lWQmVqSWsySHcwQ1dsYTJQUlcyLVVVYVNLbEtzYnZEVXVIb2xWZjVIb0t6UTVfSXlranNic2djZnBRWkZPNkhpcm1IcFF0V0I0YkRLdmxERUFhQUtocWc?oc=5"
+      },
+      {
+        "title": "De farmaceutische industrie ontwikkelen: focus op het beheersen van technologie en het verminderen van import. - Vietnam.vn",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 13:03:50 GMT+5 | 키워드+20 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNVDI5WXFlQlE3alhMcU9fN2dWdnZBTUtxaUZfVUZXRURTaHZHRXZMVlFTOUtKSU1kcmhueWdxbm9OQlVVQ1dDaU9YSXl5VzY4OTl5Y1N6U1ZKRkF5d09xamxjMF9yZ2phOEVyRVNwYm",
+        "published_time": "Sun, 29 Nov 2026 13:03:50 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 13:03:50 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVDI5WXFlQlE3alhMcU9fN2dWdnZBTUtxaUZfVUZXRURTaHZHRXZMVlFTOUtKSU1kcmhueWdxbm9OQlVVQ1dDaU9YSXl5VzY4OTl5Y1N6U1ZKRkF5d09xamxjMF9yZ2phOEVyRVNwYmJBZTNUNEM3YXhiTFNKTnMxVjVCWWJvc0hCN0ItakFYdm5aTUs3MU9WcW5MMzdQMVFGMHc?oc=5"
+      },
+      {
+        "title": "การพัฒนาอุตสาหกรรมยา: เน้นการพัฒนาเทคโนโลยีให้เชี่ยวชาญและลดการนำเข้า - Vietnam.vn",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 29 Nov 2026 12:53:56 GMT+5 | 키워드+20 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQSXRLNWlWYk1LWE9wRDZfT05mN2NZT1lpaDB0V0hsMGIyMWt3OWpjN0xGUGdpX05UcmUzZVJMeVFoNWlwd1JCZERBTG5ySTFvb2tYUzZYWDgyaVJvaVpmdmcxN0I0ODNCc1AzWWs0Zz",
+        "published_time": "Sun, 29 Nov 2026 12:53:56 GMT",
+        "modified_time": "",
+        "time": "Sun, 29 Nov 2026 12:53:56 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSXRLNWlWYk1LWE9wRDZfT05mN2NZT1lpaDB0V0hsMGIyMWt3OWpjN0xGUGdpX05UcmUzZVJMeVFoNWlwd1JCZERBTG5ySTFvb2tYUzZYWDgyaVJvaVpmdmcxN0I0ODNCc1AzWWs0ZzgzeGlBemVMYTFhdnNxLUZpbzN4ZUlsVXJSOTRMbVBDLXlQNHItYUZOVG9wLUhjWC1SVWc?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}

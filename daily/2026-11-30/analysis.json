@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-30",
+  "total_articles": 277,
+  "language_breakdown": {"korean": 124, "english": 102, "multilingual": 51},
+  "issues": [
+    {
+      "topic": "병원약사·병동전담약사 제도화와 환자안전",
+      "domain": "clinical",
+      "significance": "high",
+      "article_count": 9,
+      "avg_importance": 42,
+      "key_articles": [
+        {"title": "‘조제실 넘어 환자 곁으로’…최경숙 차기 병원약사회장의 청사진", "importance": 56, "url": "https://www.yakup.com/news/?mode=view&cat=17&cat3=0&nid=335875"},
+        {"title": "'45주년' 병원약사회, 병동전담약사 통한 환자안전 강화 모색", "importance": 46, "url": "https://www.medipana.com/news/articleView.html?idxno=422872"},
+        {"title": "병동전담약사로 안전 강화를…병원약사대회 1천여명 집결", "importance": 46, "url": "https://www.dailypharm.com/user/news/345142"}
+      ],
+      "summary_kr": "한국병원약사회 창립 45주년 행사와 차기 회장 비전에서 병동전담약사·다학제 약물관리·환자안전 역할 확대가 반복적으로 제기됐다. 관련 보도는 인력기준과 수가, 전문성에 대한 보상체계 개선도 함께 요구한다.",
+      "summary_en": "Korean hospital pharmacists are seeking broader ward-based and multidisciplinary roles, with staffing standards and appropriate compensation identified as key enablers of safer care."
+    },
+    {
+      "topic": "식약처, 위고비·마운자로 등 572개 품목 특허정보 공개",
+      "domain": "regulatory",
+      "significance": "high",
+      "article_count": 4,
+      "avg_importance": 37,
+      "key_articles": [
+        {"title": "위고비·마운자로 등 자료보호·재심사 종료 예정 572개 품목 특허정보 공개", "importance": 47, "url": "https://www.ipdaily.co.kr/2026/11/29/18/07/46/52204/%ec%9c%84%ea%b3%a0%eb%b9%84%c2%b7%eb%a7%88%ec%9a%b4%ec%9e%90%eb%a1%9c-%eb%93%b1-%ec%9e%90%eb%a3%8c%eb%b3%b4%ed%98%b8-%eb%b0%8f-%ec%9e%ac%ec%8b%ac%ec%82%ac-%ec%a2%85%eb%a3%8c-%ec%98%88%ec%a0%95/"}
+      ],
+      "summary_kr": "식약처가 2027~2029년 자료보호·재심사 기간이 끝나는 품목 572개(중복 포함)의 등재특허 정보를 공개했다. 위고비·마운자로 등 관심 품목의 특허 만료·후발 진입 일정을 파악할 수 있어 개발·허가 전략 수립에 활용될 수 있다.",
+      "summary_en": "MFDS published listed-patent information for 572 products whose data-protection or re-examination periods end in 2027–2029, supporting follow-on development and regulatory planning."
+    },
+    {
+      "topic": "FDA 허가·품질감독의 국제 영향과 데이터 무결성 리스크",
+      "domain": "regulatory",
+      "significance": "high",
+      "article_count": 8,
+      "avg_importance": 42,
+      "key_articles": [
+        {"title": "美FDA, 글로벌 의약품 허가 표준 정한다…한국 규제 주도권 위축 우려", "importance": 47, "url": "https://www.m-i.kr/news/articleView.html?idxno=2024131"},
+        {"title": "카프리코 ‘데라미오셀’ 또 승인 불발…FDA, 데이터 무결성 위반 지적", "importance": 42, "url": "https://www.medicaldaily.co.kr/post/125177"}
+      ],
+      "summary_kr": "FDA 평가가 신흥국 허가 절차에 미치는 영향 확대 가능성이 보도된 한편, 카프리코 테라퓨틱스의 데라미오셀은 데이터 무결성 문제로 재차 승인되지 않았다는 보도가 나왔다. 국제 규제 조화가 시장 접근성을 높일 수 있지만, 임상자료 신뢰성과 품질시스템의 중요성도 부각된다.",
+      "summary_en": "Coverage highlighted both the growing international influence of FDA decisions and a repeat rejection of Capricor’s deramiocel over data-integrity concerns, underscoring the importance of reliable clinical data and quality systems."
+    },
+    {
+      "topic": "약가·급여 정책과 환자 접근성 및 제약사 투자 유인",
+      "domain": "policy",
+      "significance": "medium",
+      "article_count": 6,
+      "avg_importance": 33,
+      "key_articles": [
+        {"title": "R&D 투자 늘려도 매출 뛰면 비중은 하락…혁신형제약 약가우대의 허상", "importance": 42, "url": "https://www.apsk.co.kr/news/articleView.html?idxno=541177"},
+        {"title": "바이엘 아뎀파스, CTEPH 급여 획득…12월부터 보험 적용", "importance": 40, "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550181"},
+        {"title": "美 메디케어 약가 협상 13개 품목 확정…국내 바이오시밀러 가격 경쟁력 시험대", "importance": 32, "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=303738"}
+      ],
+      "summary_kr": "혁신형 제약기업의 R&D 투자와 약가 우대 간 연계, 미국 메디케어 협상 품목 확대에 따른 바이오시밀러 경쟁력, 아뎀파스의 CTEPH 급여 적용이 함께 다뤄졌다. 약가 절감과 신약개발 투자 유인, 환자 접근성 간 균형이 쟁점이다.",
+      "summary_en": "Reports connected reimbursement decisions and drug-price negotiations with patient access, biosimilar competitiveness, and incentives for continued pharmaceutical R&D investment."
+    },
+    {
+      "topic": "K-바이오의 중국 협업·해외 허가와 신약개발 가속",
+      "domain": "industry",
+      "significance": "medium",
+      "article_count": 8,
+      "avg_importance": 36,
+      "key_articles": [
+        {"title": "‘협업中’ K바이오, 신약개발 시간절약", "importance": 52, "url": "https://www.msn.com/ko-kr/news/other/%ED%98%91%EC%97%85%E4%B8%AD-k%EB%B0%94%EC%9D%B4%EC%98%A4-%EC%8B%A0%EC%95%BD%EA%B0%9C%EB%B0%9C-%EC%8B%9C%EA%B0%84%EC%A0%88%EC%95%BD/ar-AA2itZfC?ocid=BingNewsVerp"},
+        {"title": "온코닉테라퓨틱스 자큐보, 중국 품목허가 획득", "importance": 37, "url": "https://www.press9.kr/news/articleView.html?idxno=87193"},
+        {"title": "엔비피헬스케어, MASH 치료제 NVP-LC2767 국가신약개발사업 협약", "importance": 47, "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491254"}
+      ],
+      "summary_kr": "국내 기업들이 중국 바이오텍과의 파트너십·투자 및 파이프라인 협력으로 개발 속도를 높이려는 흐름이 보도됐다. 온코닉테라퓨틱스의 자큐보 중국 허가와 엔비피헬스케어의 MASH 비임상 지원 선정도 해외 상업화·초기 개발 성과 사례로 나타났다.",
+      "summary_en": "Coverage pointed to Korean firms using China-based partnerships and pipelines to accelerate development, alongside overseas authorization and early-stage program support as routes to commercial growth."
+    },
+    {
+      "topic": "필수의약품 공급망과 동절기 감염병 방역",
+      "domain": "policy",
+      "significance": "medium",
+      "article_count": 7,
+      "avg_importance": 31,
+      "key_articles": [
+        {"title": "봉화군, 겨울철 가축전염병 차단 총력…방역 현장 점검", "importance": 52, "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089079"},
+        {"title": "정부, 필수의약품 공급망 전면 손본다…민·관 공동 대응체계 구축", "importance": 27, "url": "https://kfdn.co.kr/74109"}
+      ],
+      "summary_kr": "정부·의료현장·제약유통업계·환자단체가 참여하는 필수의약품 공급망 공동 대응체계가 보도됐다. 별도로 봉화군은 고병원성 조류인플루엔자 등 동절기 가축전염병에 대비해 거점소독시설과 통제초소를 점검했다. 두 이슈 모두 위기 전 단계의 감시·협력 체계가 핵심이다.",
+      "summary_en": "Reports described a public-private response framework for essential-medicine supply and local winter controls against livestock disease, emphasizing preparedness and coordinated surveillance."
+    }
+  ],
+  "cross_language_issues": [
+    {"keyword": "백신", "kr_count": 1, "en_count": 2, "significance": "low"},
+    {"keyword": "특허", "kr_count": 6, "en_count": 1, "significance": "medium"},
+    {"keyword": "허가", "kr_count": 2, "en_count": 2, "significance": "medium"},
+    {"keyword": "약가", "kr_count": 4, "en_count": 2, "significance": "medium"}
+  ],
+  "notable_absences": ["국내 전통의학 기사는 수집되지 않음(0건)", "분석 준비 데이터의 다국어 영문 링크는 Google News 중간 URL이 다수여서 직접 기사 URL을 교차언어 핵심기사로 인용하지 않음"],
+  "trend_shift": {"from_yesterday": ["전일 이슈 목록과 비교해 병원약사 인력·환자안전 논의가 이어짐", "식약처의 허가·특허정보 공개와 FDA 품질·허가 이슈가 함께 나타남"], "changes": ["약가·급여 및 특허 만료 정보가 두드러짐", "필수의약품 공급망과 동절기 방역 보도가 병행됨"]},
+  "connections": ["특허·자료보호 종료 일정은 후발제품 개발 및 약가 경쟁 시점과 연결됨", "허가 표준의 국제적 영향력과 데이터 무결성은 수출·해외 임상 전략의 공통 규제 기반임"],
+  "generated_at": "2026-12-01T07:30:00+09:00"
+}
