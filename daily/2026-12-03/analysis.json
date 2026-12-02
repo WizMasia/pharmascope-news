@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-03",
+  "total_articles": 420,
+  "language_breakdown": {"korean": 193, "english": 130, "multilingual": 97},
+  "issues": [
+    {"topic":"식약처 의약품 AI 심사보조시스템 ‘심비’ 가동","domain":"regulatory","significance":"high","article_count":9,"avg_importance":50,"key_articles":[{"title":"식약처, 의약품 AI 심사 보조시스템 ‘심비’ 본격 가동…2028년 전 분야 확대","importance":52,"url":"https://www.thebionews.net/news/articleView.html?idxno=30938"},{"title":"식약처, '심비'로 의약품 허가·심사 AI 시대 연다…2028년 전 분야 적용","importance":47,"url":"https://www.etnews.com/20261202000308"}],"summary_kr":"식약처가 의약품 허가·심사 지원 AI ‘심비’를 가동했다. 신청자료 요약·분류와 검토서 초안 등 반복 업무를 보조하며, 2028년까지 품질·동등성 심사에서 의약품 허가·심사 전 분야로 확대할 계획이다. 보도에 따르면 2028년까지 총 223억원이 투입된다.","summary_en":"MFDS launched Simbi, an AI assistant for drug approval reviews, to support document summarization and draft preparation. The system is planned to expand from quality and equivalence reviews to all drug review areas by 2028."},
+    {"topic":"마더스제약 IPO 및 2030년대 매출 1조원 성장 목표","domain":"industry","significance":"medium","article_count":3,"avg_importance":51,"key_articles":[{"title":"마더스제약, 2030년대 ‘매출 1조원’ 청사진…“국내 제약사 ‘톱10’ 목표”","importance":57,"url":"https://www.thebionews.net/news/articleView.html?idxno=30951"},{"title":"마더스제약 김좌진 대표 ‘약가 인하 뚫고 매출 1조 도전’","importance":51,"url":"https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336052"}],"summary_kr":"마더스제약은 IPO를 추진하며 2030년대 매출 1조원과 국내 제약사 톱10 진입을 목표로 제시했다. 약가 인하 압력 속에서 제품 포트폴리오와 혁신신약 개발을 성장 전략으로 내세웠다.","summary_en":"Mothers Pharmaceutical is pursuing an IPO and targets KRW 1 trillion in sales and a top-10 position among Korean drugmakers in the 2030s, emphasizing product development and innovative medicines."},
+    {"topic":"안국약품의 660억원 투자와 글로벌 사업 확대","domain":"industry","significance":"medium","article_count":1,"avg_importance":56,"key_articles":[{"title":"안국약품, 올해 660억 투자 승부수…고성장에 글로벌 더한다","importance":56,"url":"https://www.medipana.com/news/articleView.html?idxno=423210"}],"summary_kr":"안국약품은 원료의약품 사업 인수와 향남공장 증축 등을 포함해 올해 총 660억원 규모의 투자를 추진하며 해외 진출 기반을 넓히고 있다.","summary_en":"Ahn-Gook Pharmaceutical is investing about KRW 66 billion this year, including an API business acquisition and plant expansion, to strengthen its global reach."},
+    {"topic":"글로벌 R&D 투자 유치와 국내 임상 주도권 과제","domain":"research","significance":"medium","article_count":3,"avg_importance":40,"key_articles":[{"title":"글로벌 제약사 한국 투자 늘었지만…‘주도권·접근성 숙제’","importance":32,"url":"https://www.news1.kr/bio/welfare-medical/6371992"},{"title":"KRPIA, 글로벌 R&D 투자 유치 확대 위한 제도 개선 촉구","importance":40,"url":"https://www.kpanews.co.kr/news/articleView.html?idxno=550398"}],"summary_kr":"KRPIA와 환자단체 등은 국내 글로벌 제약사 임상투자를 신약 접근성 및 연구 주도권으로 연결하기 위한 제도 개선을 요구했다. 보도는 투자액 증가와 함께 국내 임상시험 순위 하락, 신속한 급여 등재 필요성을 제기한다.","summary_en":"Industry and patient groups called for policy changes to convert multinational R&D investment in Korea into stronger local research leadership and improved patient access, including more predictable reimbursement pathways."},
+    {"topic":"국내 제약사의 해외 매출 및 글로벌 사업 다변화","domain":"industry","significance":"low","article_count":1,"avg_importance":47,"key_articles":[{"title":"국내 제약사 해외 매출 확대…수출 넘어 글로벌 사업 다변화","importance":47,"url":"https://www.polinews.co.kr/news/articleView.html?idxno=749681"}],"summary_kr":"국내 제약사들이 완제의약품 수출뿐 아니라 기술수출과 해외 생산·CDMO 등을 통해 글로벌 사업을 다변화하고 있다는 보도가 나왔다.","summary_en":"Korean pharmaceutical companies are diversifying internationally through product sales, licensing deals, and overseas manufacturing and CDMO operations."}
+  ],
+  "cross_language_issues": [
+    {"keyword":"허가","kr_count":12,"en_count":9,"significance":"medium"},
+    {"keyword":"임상","kr_count":11,"en_count":4,"significance":"medium"},
+    {"keyword":"약가","kr_count":5,"en_count":5,"significance":"medium"},
+    {"keyword":"특허","kr_count":1,"en_count":5,"significance":"low"}
+  ],
+  "notable_absences": [],
+  "trend_shift": {"from_yesterday": [], "changes": []},
+  "connections": [],
+  "generated_at": "2026-12-03T07:30:00+09:00"
+}
