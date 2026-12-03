@@ -1,0 +1,532 @@
+{
+  "date": "2026-12-04",
+  "total": 402,
+  "version": 1,
+  "generated_at": "2026-12-04T06:30:44.831725+09:00",
+  "korean": {
+    "total": 206,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 25,
+      "의약단체": 25,
+      "의약관련정부기관": 25,
+      "의료현장": 15,
+      "약국·약사": 13,
+      "의료정책·인력": 25,
+      "전통의학": 3,
+      "감염·보건": 25
+    },
+    "top_articles": [
+      {
+        "title": "교차고용법 후폭풍…'약사&#183;한약사&#183;국회&#183;정부 논의기구' 삐걱",
+        "source": "데일리팜",
+        "importance": 69,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+20 | 순위:18위+5",
+        "snippet": "대한한약사회가 약사&#183;한약사 교차고용 금지법(약사법 개정안)의 국회 보건복지위 법안심사소위원회 통과와 관련해 법안은 물론 부대의견에도 합의한 사실이 없다는 입장을 내놓으면서 후속 조치로 추진돼야 할 사회적 논의기구 출범이 시작부터 장벽을 맞이하게 됐다. 3일 한약사회는 교차고용법 소위 통과로 인한 후폭풍으로 직능 내부 의견충돌을 겪고 있는 모양새다.",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.dailypharm.com/user/news/345345"
+      },
+      {
+        "title": "약사회, 대한마약퇴치운동본부 출범...초대 본부장에 이애형",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+10 | 순위:145위+2",
+        "snippet": "대한약사회가 한국마약퇴치운동본부 지부를 통해 이어온 지역 마약류 예방교육과 지자체 협력사업을 자체 조직에서 직접 추진한다. 지난 10월 상임이사회에서 별도 조직 설치를 의결한 데 이어 본부장을 임명하고 지역 사업 운영 방안을 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.dailypharm.com/user/news/345348"
+      },
+      {
+        "title": "지역사회 밝힌 약사들의 나눔과 헌신…제6회 약사봉사대상 시상식",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:6시간+20 | 키워드+10 | 순위:147위+2",
+        "snippet": "3일 대한약사회관에서 열린 ‘제6회 약사봉사대상 시상식’에서 수상자들이 기념촬영을 하고 있다. (왼쪽부터) 임신덕 대한약사회 여약사위원회 부위원장, 노옥란 동대문문화원 감사, 김혜경 대구시약사회 수성구분회 총회의장, 장재원 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=17&amp;cat3=0&amp;nid=336119"
+      },
+      {
+        "title": "약사회, 자체 마약퇴치운동본부 신설…100주년 특별회비 1만원 책정",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:5시간+20 | 키워드+10 | 순위:149위+2",
+        "snippet": "권영희 대한약사회장이 제3차 이사회에서 올해 주요 회무 성과와 약사사회 현안에 대한 향후 대응 방향을 밝히고 있다. &#169;약업신문=전하연 기자대한약사회가 약사 주도의 마약퇴치사업을 계승&#183;발전시키기 위해 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=17&amp;cat3=0&amp;nid=336125"
+      },
+      {
+        "title": "식약처, 임상시험용의약품 GMP 평가 지침 개정…제출자료 11종서 4종으로",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:13시간+10 | 키워드+20 | 순위:150위+2",
+        "snippet": "식품의약품안전처가 임상시험용의약품 제조 및 품질관리기준(GMP) 평가 체계를 정비했다. 현행 규정에 맞춰 평가 제출자료를 기존 11종에서 4종으로 간소화하는 한편, 현장 실태조사를 평가 원칙으로 적용하고 ...",
+        "published_time": "13시간",
+        "modified_time": "",
+        "time": "13시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=11&amp;cat3=0&amp;nid=336139"
+      },
+      {
+        "title": "병원 종별 기능 맞게 의료질평가 개편…상급종합병원 '중증진료' 강화",
+        "source": "코리아헬스로그",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:코리아헬스로그+10 | 최신:5시간+20 | 키워드+20 | 순위:84위+2",
+        "snippet": "병원의 의료서비스를 평가하는 의료질평가가 상급종합병원은 중증 진료, 종합병원은 지역 거점 역할을 강화하는 방향으로 전면 개편된다. 보건복지부는 상급종합병원과 종합병원의 서로 다른 기능과 역할을 반영해 13년만에 의료질평가 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.koreahealthlog.com/news/articleView.html?idxno=60260"
+      },
+      {
+        "title": "대형병원 환자 쏠림 막고 지역 필수의료 살린다…‘의료질평가’ 13년 만에 전면 개편",
+        "source": "bokjitoday",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:bokjitoday+10 | 최신:5시간+20 | 키워드+20 | 순위:86위+2",
+        "snippet": "[투데이 차은택 기자] 대형병원으로의 환자 쏠림 현상을 완화하고 지역의 필수의료 기반을 강화하기 위해 정부가 13년 만에 의료질평가의 틀을 전면 수정한다. 기존에 병원 규모와 무관하게 단일 잣대로 평가하던 방식에서 벗어나 상급종합병원은 중증&#183;희귀질환 진료에 집중하고 종합병원은 지역 내 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.bokjitoday.com/news/articleView.html?idxno=20391"
+      },
+      {
+        "title": "한약사법 후속 입법&#183;상비약 판매처 최소화…약사회 대응 '본격화'",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:6시간+20 | 키워드+10 | 순위:144위+2",
+        "snippet": "한약사 문제와 관련해서는 사회적 논의기구 참여에 따른 대응 원칙을 마련하고 추가 입법과제를 발굴하는 한편, 안전상비의약품 판매자 등록기준 완화 대상 지역과 판매업소를 최소화하는 데 역량을 집중할 방침이다.",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550628"
+      },
+      {
+        "title": "나눔과 헌신으로 빛낸 약사 직능…약사봉사대상 시상",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:6시간+20 | 키워드+10 | 순위:148위+2",
+        "snippet": "노옥란 약사는 1977년 약사면허를 취득한 이후 약권 신장과 여약사 권익 보호에 헌신해 왔다. 1989년 여약사위원장을 시작으로 37년간 약사회 회무에 참여하며 지역사회 소외이웃을 지원하고 존경받는 약사상 정립에 기여한 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550626"
+      },
+      {
+        "title": "DUR로 의약품 ‘경고 피로도’ 낮추고 ‘안전관리’ 높인다",
+        "source": "khanews",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:khanews+28 | 최신:1일+10 | 키워드+10 | 순위:73위+2",
+        "snippet": "[병원신문=정윤식 기자] GLP-1 계열 비만치료제의 국내 공급 규모가 약 2조4,700억 원에 달하고 있는 가운데 건강보험심사평가원이 의약품안전사용서비스(DUR)를 통한 비만치료제 점검 및 사후 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "http://www.khanews.com/news/articleView.html?idxno=253499"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        26
+      ],
+      [
+        "급여",
+        20
+      ],
+      [
+        "식약처",
+        19
+      ],
+      [
+        "임상",
+        16
+      ],
+      [
+        "심사",
+        13
+      ],
+      [
+        "허가",
+        8
+      ],
+      [
+        "약가",
+        7
+      ],
+      [
+        "한약",
+        6
+      ],
+      [
+        "백신",
+        6
+      ],
+      [
+        "특허",
+        4
+      ],
+      [
+        "수출",
+        4
+      ],
+      [
+        "GMP",
+        3
+      ],
+      [
+        "비만",
+        2
+      ],
+      [
+        "FDA",
+        2
+      ],
+      [
+        "CDMO",
+        2
+      ],
+      [
+        "R&D",
+        2
+      ]
+    ],
+    "top_sources": [
+      [
+        "약사공론",
+        5
+      ],
+      [
+        "약업닷컴",
+        4
+      ],
+      [
+        "데일리팜",
+        3
+      ],
+      [
+        "코리아헬스로그",
+        2
+      ],
+      [
+        "의학신문",
+        1
+      ],
+      [
+        "보건신문",
+        1
+      ],
+      [
+        "bokjitoday",
+        1
+      ],
+      [
+        "뉴시스 on MSN",
+        1
+      ],
+      [
+        "머니투데이 on MSN",
+        1
+      ],
+      [
+        "뉴스체인지",
+        1
+      ],
+      [
+        "메디컬투데이 on MSN",
+        1
+      ],
+      [
+        "nursenews",
+        1
+      ],
+      [
+        "중앙일보",
+        1
+      ],
+      [
+        "khanews",
+        1
+      ],
+      [
+        "medicaldaily.co.kr",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 114,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 12,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 25,
+      "Traditional & Complementary Medicine": 2
+    },
+    "top_articles": [
+      {
+        "title": "FDA Approves Orphan Drug for Rare Brain Cancer - PharmTech.com",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 20:02:43 GMT+5 | 키워드+30 | 순위:255위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQS012SEZQWW9xbjdPWVE5YmFRc0ZpOVJDNmZTMVlvODdCcEtzX1AtX0FwdlRtUnJCZktFZUdiME9halM0SHJOY3lEcWRJTVNwbDJMbm5DVjZEMjU5RFc1aWFrZWg1SnJYRm1qUmZKal",
+        "published_time": "Thu, 03 Dec 2026 20:02:43 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 20:02:43 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS012SEZQWW9xbjdPWVE5YmFRc0ZpOVJDNmZTMVlvODdCcEtzX1AtX0FwdlRtUnJCZktFZUdiME9halM0SHJOY3lEcWRJTVNwbDJMbm5DVjZEMjU5RFc1aWFrZWg1SnJYRm1qUmZKalhwRXFVZXNjcFNzU1N1UUpYTUd1TQ?oc=5"
+      },
+      {
+        "title": "FDA Approves Tirabrutinib as First Drug for Rare and Aggressive Brain Cancer, Primary CNS Lymphoma - Oncodaily",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 18:06:12 GMT+5 | 키워드+30 | 순위:256위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9ucXJkTmNJSVQzdHdfS0I0eTYwdzdIRnNVVGJreHRhVVFTdHBPVGxzbnJNcUtMMy01WU9BMWpBT2F2MXF6YWhZdFNYVlV2WXNYZ01qcFUzWUNLZUk4cXFJM1RJMGxiaXdQeHRJb1FsNn",
+        "published_time": "Thu, 03 Dec 2026 18:06:12 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 18:06:12 GMT",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ucXJkTmNJSVQzdHdfS0I0eTYwdzdIRnNVVGJreHRhVVFTdHBPVGxzbnJNcUtMMy01WU9BMWpBT2F2MXF6YWhZdFNYVlV2WXNYZ01qcFUzWUNLZUk4cXFJM1RJMGxiaXdQeHRJb1FsNngzcXNpRlJV?oc=5"
+      },
+      {
+        "title": "Oral Drug for Rare Brain Tumor Gets Green Light From FDA - MedPage Today",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 20:48:23 GMT+5 | 키워드+30 | 순위:258위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5LcWltelZ1blJKTlFtZ09GeGVid1ZJV3NHTGhrTVhPWk90SWRRQXVwTndUOWZNWWNpU0NLUXhMNVJkcm1vcjllVVRQYmowUDI0UDY2cUhhUzFfWnRUMjVTRURYcmo1Q3BLTVZfeHhRRV",
+        "published_time": "Thu, 03 Dec 2026 20:48:23 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 20:48:23 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LcWltelZ1blJKTlFtZ09GeGVid1ZJV3NHTGhrTVhPWk90SWRRQXVwTndUOWZNWWNpU0NLUXhMNVJkcm1vcjllVVRQYmowUDI0UDY2cUhhUzFfWnRUMjVTRURYcmo1Q3BLTVZfeHhRRVJzTDFm?oc=5"
+      },
+      {
+        "title": "FDA awards orphan status to potentially triple-threat myeloma drug - Rare Cancer News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 18:35:10 GMT+5 | 키워드+30 | 순위:262위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQOEkxdnpXSkJiWkZxU2RGOU5TbkUxQ2hsRDA3Z29XQk5ybTFjZVVET21HM0ZuY0RVQllxU01zZnFiZjItMVVQOU1JUTU3aW1LdmZOOXU1QVRGWmNkckp4czQ1UkROY2xCZ0dURXZ5V1",
+        "published_time": "Thu, 03 Dec 2026 18:35:10 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 18:35:10 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOEkxdnpXSkJiWkZxU2RGOU5TbkUxQ2hsRDA3Z29XQk5ybTFjZVVET21HM0ZuY0RVQllxU01zZnFiZjItMVVQOU1JUTU3aW1LdmZOOXU1QVRGWmNkckp4czQ1UkROY2xCZ0dURXZ5V19yOEltdUNRanVnalg0LThoMWxGYjRYVDFfWXVUN1ZLblk2aVlZYld5S0NUazE?oc=5"
+      },
+      {
+        "title": "China to the fore in global pharma's hunt for new drugs - Xinhua",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 11:48:15 GMT+5 | 키워드+30 | 순위:264위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9CSU1jeHBock8wbHNNN1c2SWd4bEJlYVczVUVyOHYxcGVUeEEyZnJMcEl5UnAtOXljaU42cEh6TWZUWTFuQ2JBOE40b0c4Z1lNZnRVTjVuT0YwMTFTWVNYNUZqbmwwQU5ZRkxFS0RFZU",
+        "published_time": "Thu, 03 Dec 2026 11:48:15 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 11:48:15 GMT",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CSU1jeHBock8wbHNNN1c2SWd4bEJlYVczVUVyOHYxcGVUeEEyZnJMcEl5UnAtOXljaU42cEh6TWZUWTFuQ2JBOE40b0c4Z1lNZnRVTjVuT0YwMTFTWVNYNUZqbmwwQU5ZRkxFS0RFZUVBbzU0cnJ2Y3paMUw?oc=5"
+      },
+      {
+        "title": "FDA approves Velexbru, first drug for relapsed primary CNS lymphoma - MLQ.ai",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 20:46:32 GMT+5 | 키워드+30 | 순위:265위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1RWjJwOHhyeGwwR0ZoN3ZkdzdMN0ZOSUhaVmFIZEVJNGNyZVhJVFpHd0UwajVIX3NhMV96MlNiZTNJSmdLMjdxMjRvNkpyY1p1WWNwa2JrU2szdWNTNE9tcUJqc0RVM2tJdFNnb3",
+        "published_time": "Thu, 03 Dec 2026 20:46:32 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 20:46:32 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1RWjJwOHhyeGwwR0ZoN3ZkdzdMN0ZOSUhaVmFIZEVJNGNyZVhJVFpHd0UwajVIX3NhMV96MlNiZTNJSmdLMjdxMjRvNkpyY1p1WWNwa2JrU2szdWNTNE9tcUJqc0RVM2tJdFNnb3llRWozWlk2dWxQOGZvTUhhdjQ5ZzZVQzN4OXpnUWFENnA?oc=5"
+      },
+      {
+        "title": "Biohaven Closes $400M SK Biopharmaceuticals Epilepsy Drug Deal as FDA Hold Bars New Patients - Tech Times",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 18:46:57 GMT+5 | 키워드+30 | 순위:267위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGpDT09mR05xSEZWcktYbnBUMVdtX2RWVVdweDIxaTVpWkFBbDFwQ3REVWoyTlpiRFlQQmhNQWZGc3RvZ3d5Xy1EU0VFdTliTjJZbm9mMy1fZVhlVnQwUGNvS09FYVc4d1oyY1BXTk",
+        "published_time": "Thu, 03 Dec 2026 18:46:57 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 18:46:57 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGpDT09mR05xSEZWcktYbnBUMVdtX2RWVVdweDIxaTVpWkFBbDFwQ3REVWoyTlpiRFlQQmhNQWZGc3RvZ3d5Xy1EU0VFdTliTjJZbm9mMy1fZVhlVnQwUGNvS09FYVc4d1oyY1BXTkRBUy1BdkJsVDY5Zk1pVS1iVE5SZGxHT1lTYjl4VWYyM0N0XzhybFgzVjhyUE8xUVcyMWNpSkJENlhvSjltbk1ma1BPWFZNTjQteWt6NUtKTGpwQ0t6cFo2TWJvUmFJY2xrNnNzMnc1SUxpZjg?oc=5"
+      },
+      {
+        "title": "More new drugs are being added to the list of treatments for rare diseases and cancer. - Vietnam.vn",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 11:36:51 GMT+5 | 키워드+30 | 순위:270위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOSFZqb0lHbEh3X1dZSFFTXzI2LVNPTGY5cDVMaGJBeExvcGFId3lJRzJBb3ZqNXZYTXA4VDgzb3lpYzNHSGtFNVF6NFF6RjVBQ2pZX3ZIQXZnVUpveXJGR1pKZ2lhdFFEUHh6enJYQm",
+        "published_time": "Thu, 03 Dec 2026 11:36:51 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 11:36:51 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSFZqb0lHbEh3X1dZSFFTXzI2LVNPTGY5cDVMaGJBeExvcGFId3lJRzJBb3ZqNXZYTXA4VDgzb3lpYzNHSGtFNVF6NFF6RjVBQ2pZX3ZIQXZnVUpveXJGR1pKZ2lhdFFEUHh6enJYQmpaYnJlcmpiWUtyTkNGOGpTVngtRWJkcnlxZnBZdlUzNA?oc=5"
+      },
+      {
+        "title": "EU publishes landmark pharma law cutting EMA drug reviews to 180 days - MLQ.ai",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 14:31:16 GMT+5 | 키워드+30 | 순위:271위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOTTZQbVZJNS1NV0sxT2wyYlhIREJGRi1UOERibkFqVnJUU3JUdTN6OUl2b2ZVb2d2OXdBcGdWUWFwMTE4WUEzc1dSOGlpUU5uMW9YR21sWTNna1hiMnJKRGRocVpvcWxuSVdLbmt3V2",
+        "published_time": "Thu, 03 Dec 2026 14:31:16 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 14:31:16 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTTZQbVZJNS1NV0sxT2wyYlhIREJGRi1UOERibkFqVnJUU3JUdTN6OUl2b2ZVb2d2OXdBcGdWUWFwMTE4WUEzc1dSOGlpUU5uMW9YR21sWTNna1hiMnJKRGRocVpvcWxuSVdLbmt3V2pXZ20yWkFqNDVFcWR4MXFqOWRiTVZpT3I1ektDSGJaTHZoeTlL?oc=5"
+      },
+      {
+        "title": "Daraxonrasib, how the drug against pancreatic cancer works. 2400 eligible patients in Italy - jiji press",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 16:41:16 GMT+5 | 키워드+30 | 순위:272위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOVTVPdlBhRUNoUncwMFprUm9qNGY3WE9tSzNhdGlyQlZ3VXJ3aTlSN1NzSngwdllpd0hhZWFYZFo3OVJjZTNFOC1qRzE5bUVYRjdNTmRCd1o5WXExbk0yN2FscjVxdnUyeWw5NlZycD",
+        "published_time": "Thu, 03 Dec 2026 16:41:16 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 16:41:16 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVTVPdlBhRUNoUncwMFprUm9qNGY3WE9tSzNhdGlyQlZ3VXJ3aTlSN1NzSngwdllpd0hhZWFYZFo3OVJjZTNFOC1qRzE5bUVYRjdNTmRCd1o5WXExbk0yN2FscjVxdnUyeWw5NlZycDRYdkpTckg4QkE2bWhHUDQ0X0Z0QXk?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        20
+      ],
+      [
+        "approval",
+        5
+      ],
+      [
+        "manufacturing",
+        5
+      ],
+      [
+        "obesity",
+        3
+      ],
+      [
+        "GMP",
+        3
+      ],
+      [
+        "regulation",
+        3
+      ],
+      [
+        "inspection",
+        2
+      ],
+      [
+        "safety",
+        2
+      ],
+      [
+        "generic",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 82,
+    "languages": {
+      "French / 프랑스어": 7,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 10,
+      "Portuguese / 포르투갈어": 10,
+      "Dutch / 네덜란드어": 3,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 2,
+      "Turkish / 터키어": 0,
+      "Russian / 러시아어": 5,
+      "Japanese / 일본어": 0,
+      "Chinese Simplified / 중국어": 2,
+      "Chinese Traditional / 대만": 1,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 2,
+      "Indonesian / 인도네시아어": 7,
+      "Hindi / 힌디어": 6,
+      "Arabic / 아랍어": 6,
+      "Hebrew / 히브리어": 1,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "Ketika Obat Bukan Sekedar Penyembuh: Menilik Farmasi dalam Perspektif Islam - Kompasiana.com",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 14:59:55 GMT+5 | 키워드+25 | 순위:10위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWW54TWxZUnhzRFRzbmFKc3NWc0hCX2tpWHBSeUhXY3ZFS1F2cGpkY3lJTXJyVUVudENOYnZxVjBJMklIZnZYTEpoMU93Skw1RlJ3WWtPM3d5RXgxRE9JdVN2eG50a3d3OVNFZVFrV0",
+        "published_time": "Thu, 03 Dec 2026 14:59:55 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 14:59:55 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWW54TWxZUnhzRFRzbmFKc3NWc0hCX2tpWHBSeUhXY3ZFS1F2cGpkY3lJTXJyVUVudENOYnZxVjBJMklIZnZYTEpoMU93Skw1RlJ3WWtPM3d5RXgxRE9JdVN2eG50a3d3OVNFZVFrV0pDMFV6RFBjSDVxUWxiRDBzM0Fram5NNHFiVG5zcVQ3NkFCZHY3RTl4aVdzd3dlNkY1aThmUU1MMkhBWkhwMTAtemNEWDFYdXE4V1BpZk05alVRQkg2MEJpTUlwQUIzcXM2OTU1RE9JTEQ1OG41NnZmMWNCWS05eHNk?oc=5"
+      },
+      {
+        "title": "Étude Unindustria : l’industrie pharmaceutique est le moteur de l’économie du Latium, avec des exportations atteignant 18 milliards d’euros d’ici 2025. - Agenzia Nova",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 15:52:13 GMT+5 | 키워드+20 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivAJBVV95cUxNVFpzUGV3Q1RmcWhPdDFOQkcwX21TTGtVRjJHRVhQT1M3QkxmR3hGLWg1allONTFUcW01dURzbXFkcHYxeHIzZ2RBQkV4TU0ycTlNWUhJV25paVZIVkRhYThPRkVGZEh4MTktVktkZC",
+        "published_time": "Thu, 03 Dec 2026 15:52:13 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 15:52:13 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNVFpzUGV3Q1RmcWhPdDFOQkcwX21TTGtVRjJHRVhQT1M3QkxmR3hGLWg1allONTFUcW01dURzbXFkcHYxeHIzZ2RBQkV4TU0ycTlNWUhJV25paVZIVkRhYThPRkVGZEh4MTktVktkZC15YU5jbFlXRHpTYzh0WUZibS1fdHQ0dExpbnQ0Zm83STJLUHZqWmlKaVlEVFRWRVkzT2dhYWxERTRub2U4MzJyZlV2MHZGUUREandTMm5vRXJJbm9vQmNDdldRZ0hWUU1wR09CQlVicUFKTzI1b1dsUW1BZnM1MlJIUHhuSHVsb2IzTnhGV09XLXhCSmRXMkFQUjVmU29fODNpdW9FeDg5YjNWc1I1OUdkRVdpUWFjZUdMZGplZERsRWJMVFJwMzJfQzcwWnZjV2xiUnRo?oc=5"
+      },
+      {
+        "title": "क्यू लॉन्ग फार्मास्युटिकल ने वियतनाम में यूरोपीय संघ के जीएमपी मानकों के अनुरूप कैंसर की दवा बनाने का कारखाना स्थापित किया है। - Vietnam.vn",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 12:50:23 GMT+5 | 키워드+20 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOOU1HTVFLbnVaTFlxWWJqYW5ZTGJpMzRJc1EzRThpTmtvSVhCVlo1ckhQSEk5MG02RUhWbG1uY3NOU3RwZWtLSTAwV3JKelAySmd2RG8tN0tqVFBRc1ZfMjNTYnhZdWVUdFFlYk96Nl",
+        "published_time": "Thu, 03 Dec 2026 12:50:23 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 12:50:23 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOU1HTVFLbnVaTFlxWWJqYW5ZTGJpMzRJc1EzRThpTmtvSVhCVlo1ckhQSEk5MG02RUhWbG1uY3NOU3RwZWtLSTAwV3JKelAySmd2RG8tN0tqVFBRc1ZfMjNTYnhZdWVUdFFlYk96NlMxbEt3WndlSUJ5MUwwblFoX3Y2THpzekg4MVowN3c4MFR4TUFfTWc?oc=5"
+      },
+      {
+        "title": "يقوم مكتب المفتش باه بتفتيش المؤسسات الطبية والصيدلانية والتجميلية الخاصة. - Vietnam.vn",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 10:42:07 GMT+5 | 키워드+25 | 순위:12위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVzUwUmoxNkhScUZWWHh2LWhMNjJnWElQY2dQQW1jNmllLVl6b2FkZVgxU3d2TzN2eVp6R0FrZk0xUTdVUGQzZTU2YklrMGpfaWw3TktzbHBrcWtBeEhhRDJ5OXNKcHZyNXgtUzlOZ2",
+        "published_time": "Thu, 03 Dec 2026 10:42:07 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 10:42:07 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVzUwUmoxNkhScUZWWHh2LWhMNjJnWElQY2dQQW1jNmllLVl6b2FkZVgxU3d2TzN2eVp6R0FrZk0xUTdVUGQzZTU2YklrMGpfaWw3TktzbHBrcWtBeEhhRDJ5OXNKcHZyNXgtUzlOZ2wtNUNTZGswelhCYndwN0dsREVQeW9jZFZm?oc=5"
+      },
+      {
+        "title": "Dược Cửu Long xây nhà máy thuốc ung thư chuẩn EU-GMP tại Việt Nam - Znews",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 03 Dec 2026 09:00:43 GMT+5 | 키워드+30 | 순위:47위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjlfbWUtUmhCVC1YbTJZMUNkT3BjeHBNQ0hjTFlBcDVfbnZKYVF6RmdUSmJzbHB6ZmdUUFAxdFlYd2hYRVZhcm90NXpEYUVqNFo3STdjVHlaX2RTVGpfbHVmNnFDOGNPN1JEVW81T3",
+        "published_time": "Thu, 03 Dec 2026 09:00:43 GMT",
+        "modified_time": "",
+        "time": "Thu, 03 Dec 2026 09:00:43 GMT",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjlfbWUtUmhCVC1YbTJZMUNkT3BjeHBNQ0hjTFlBcDVfbnZKYVF6RmdUSmJzbHB6ZmdUUFAxdFlYd2hYRVZhcm90NXpEYUVqNFo3STdjVHlaX2RTVGpfbHVmNnFDOGNPN1JEVW81T3kxLTk5ZnNZRWJvY0RheHAwb1F6MzVJcGxOYnVrSF8zM00xT0FXc0pEUnZyYW5TVnV6?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}

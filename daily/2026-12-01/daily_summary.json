@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-01",
+  "total": 407,
+  "version": 1,
+  "generated_at": "2026-12-01T06:30:45.069293+09:00",
+  "korean": {
+    "total": 186,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 21,
+      "의약단체": 18,
+      "의약관련정부기관": 25,
+      "의료현장": 18,
+      "약국·약사": 11,
+      "의료정책·인력": 25,
+      "전통의학": 3,
+      "감염·보건": 15
+    },
+    "top_articles": [
+      {
+        "title": "439일 릴레이 시위 마침표 찍은 약사회...한약사 문제 '2막' 연다",
+        "source": "팜뉴스",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:팜뉴스+10 | 최신:5시간+20 | 키워드+20 | 순위:18위+5",
+        "snippet": "[팜뉴스=김응민&#183;홍효정 기자] 대한약사회 권영희 집행부가 한약사 문제 해결을 위해 지난 439일간 용산 대통령실과 청와대, 서울역 광장, 국회 앞 등 장소를 옮겨가며 이어온 대정부&#183;대국회 릴레이 집회를 공식 마무리했다.",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.pharmnews.com/news/articleView.html?idxno=308463"
+      },
+      {
+        "title": "약가제도 개편과 제약산업의 과제",
+        "source": "의학신문",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:의학신문+10 | 최신:5시간+20 | 키워드+20 | 순위:117위+2",
+        "snippet": "◇약가 결정 방식의 다변화= 지난 4월 도입된 ‘유연계약제’는 급여적정 약가를 바탕으로 건보공단과 제약사가 실제가와 표시가를 함께 정하는 제도다. 위험분담 약제에도 허용하라는 요구에 정부는 환급형 약제는 위험분담 계약을 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3017598"
+      },
+      {
+        "title": "마운자로 급여 재도전…가격 분리에 위험분담제 활용 타당한가",
+        "source": "히트뉴스",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:5시간+20 | 키워드+5 | 순위:120위+2",
+        "snippet": "[히트뉴스=이현주 기자] 한국릴리의 당뇨병 치료제 '마운자로(성분 터제파타이드)' 급여 재도전 과정에서 위험분담제(RSA) 활용 방안이 거론되고 있어 주목된다. 1일 관련 업계에 따르면 한국릴리는 마운자로를 당뇨병 치료제로써 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81225"
+      },
+      {
+        "title": "‘난매&#183;창고형 약국 차단’..약사가 만든 ‘피코파트너스’ 1곳 독점 공급",
+        "source": "약업닷컴",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:12시간+15 | 키워드+10 | 순위:65위+2",
+        "snippet": "이른바 ‘난매 약국’과 최근 늘어나는 창고형 약국 등장으로 동네 약국 생존권이 위협받는 가운데, 철저한 상권 보호와 혁신적 패키징을 앞세운 약국 전용 플랫폼 ‘피코파트너스’가 개국가에서 좋은 반응을 ...",
+        "published_time": "12시간",
+        "modified_time": "",
+        "time": "12시간",
+        "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=17&amp;nid=335888"
+      },
+      {
+        "title": "[보도참고] 식약처, 집속형초음파자극시스템 심사 가이드라인 마련",
+        "source": "dazabi.com",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:dazabi.com+10 | 최신:12시간+15 | 키워드+20 | 순위:145위+2",
+        "snippet": "식품의약품안전처 소속 식품의약품안전평가원은 2026년 11월 30일, 비수술 목적 집속형초음파자극시스템의 성능&#183;동물&#183;임상시험 요구사항을 담은 심사 가이드라인을 제정한다고 밝혔다. 이 시스템의 국내 누적 허가 건수는 2021년 ...",
+        "published_time": "12시간",
+        "modified_time": "",
+        "time": "12시간",
+        "url": "https://dazabi.com/insurance_magazine/article.php?id=48526"
+      },
+      {
+        "title": "삼일제약, 베트남 CDMO 공장 식약처 GMP 인증…글로벌 사업 본격화",
+        "source": "더바이오",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:더바이오+10 | 최신:7시간+15 | 키워드+20 | 순위:149위+2",
+        "snippet": "[더바이오 최성훈 기자] 삼일제약은 베트남 호치민시에 위치한 글로벌 점안제 위탁개발생산(CDMO) 공장(S1 Plant)에서 생산하는 ‘레바케이뉴점안액(레바미피드&#183;1회용)’이 식품의약품안전처의 의약품 제조 및 ...",
+        "published_time": "7시간",
+        "modified_time": "",
+        "time": "7시간",
+        "url": "https://www.thebionews.net/news/articleView.html?idxno=30807"
+      },
+      {
+        "title": "국산 CAR-T ‘174일 초고속 등재’…희귀&#183;난치질환 급여 문턱 낮춘다",
+        "source": "약업닷컴",
+        "importance": 46,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:9시간+15 | 키워드+5 | 순위:125위+2",
+        "snippet": "림카토주는 식품의약품안전처 품목허가 이후 제약사 자료보완 기간을 제외하고 불과 174일 만에 보험 적용을 완료했다. 통상 제약사의 보험 신청부터 적용까지 법정 처리기한이 240일인 점을 고려하면, 혁신 신약의 환자 접근성을 ...",
+        "published_time": "9시간",
+        "modified_time": "",
+        "time": "9시간",
+        "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=11&amp;nid=335905"
+      },
+      {
+        "title": "약국 전문약사, 넉 달째 수련 지연…'본인 약국 실습'도 쟁점",
+        "source": "데일리팜",
+        "importance": 46,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:1일+10 | 키워드+10 | 순위:105위+2",
+        "snippet": "지역 약국 약사가 취득할 수 있는 통합약물관리 전문약사 제도가 시행된 지 넉 달이 지났지만 자격시험에 앞서 거쳐야 할 수련 기관이 아직 확정되지 않은 것으로 확인됐다. 수련교육기관을 대한약사회 산하에 두는 방안과 개설 약사가 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.dailypharm.com/user/news/345149"
+      },
+      {
+        "title": "&quot;조제실 넘어 환자 곁으로&quot;…최경숙 차기 병원약사회장의 청사진",
+        "source": "약업닷컴",
+        "importance": 46,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:15시간+10 | 키워드+10 | 순위:107위+2",
+        "snippet": "최경숙 한국병원약사회 제29대 회장 당선인이 차기 집행부의 비전과 주요 정책 추진 방향을 설명하고 있다. &#169;약업신문=전하연 기자“병원약사는 환자 곁에서 없어서는 안 될 필수인력입니다.”병원약사의 전문성과 ...",
+        "published_time": "15시간",
+        "modified_time": "",
+        "time": "15시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=17&amp;cat3=0&amp;nid=335875"
+      },
+      {
+        "title": "접수&#183;결제는 키오스크, 조제는 ATC...진화하는 문전약국",
+        "source": "데일리팜",
+        "importance": 46,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:15시간+10 | 키워드+10 | 순위:60위+2",
+        "snippet": "'자동화의 궁극적인 목적은 단순히 일을 줄이는 것이 아니라, 더 가치 있는 일을 할 수 있도록 만드는 것입니다.' 문전약국의 자동화가 조제실을 넘어 약국 운영 전반으로 확대되고 있다. 개별 업무의 효율화를 넘어 접수부터 조제 ...",
+        "published_time": "15시간",
+        "modified_time": "",
+        "time": "15시간",
+        "url": "https://www.dailypharm.com/user/news/345152"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        28
+      ],
+      [
+        "허가",
+        22
+      ],
+      [
+        "식약처",
+        12
+      ],
+      [
+        "급여",
+        10
+      ],
+      [
+        "심사",
+        9
+      ],
+      [
+        "약가",
+        7
+      ],
+      [
+        "한약",
+        5
+      ],
+      [
+        "임상",
+        5
+      ],
+      [
+        "항암",
+        5
+      ],
+      [
+        "FDA",
+        5
+      ],
+      [
+        "R&D",
+        5
+      ],
+      [
+        "마운자로",
+        3
+      ],
+      [
+        "특허",
+        3
+      ],
+      [
+        "수출",
+        3
+      ],
+      [
+        "위고비",
+        1
+      ],
+      [
+        "GMP",
+        1
+      ],
+      [
+        "제네릭",
+        1
+      ],
+      [
+        "공급망",
+        1
+      ],
+      [
+        "백신",
+        1
+      ],
+      [
+        "CDMO",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "약사공론",
+        6
+      ],
+      [
+        "의학신문",
+        4
+      ],
+      [
+        "약업닷컴",
+        3
+      ],
+      [
+        "팜뉴스",
+        3
+      ],
+      [
+        "뉴스1 on MSN",
+        2
+      ],
+      [
+        "데일리팜",
+        2
+      ],
+      [
+        "히트뉴스",
+        1
+      ],
+      [
+        "머니투데이 on MSN",
+        1
+      ],
+      [
+        "조선비즈 on MSN",
+        1
+      ],
+      [
+        "ipdaily",
+        1
+      ],
+      [
+        "보건신문",
+        1
+      ],
+      [
+        "식약일보",
+        1
+      ],
+      [
+        "dazabi.com",
+        1
+      ],
+      [
+        "더바이오",
+        1
+      ],
+      [
+        "newswhoplus",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 114,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 23,
+      "Regulatory Agencies": 11,
+      "Traditional & Complementary Medicine": 5
+    },
+    "top_articles": [
+      {
+        "title": "FDA Grants Market Exclusivity for RRP Drug Voceryq - Respiratory Therapy",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 18:05:45 GMT+5 | 키워드+30 | 순위:217위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTVpnejlZVlBrVkx1VTR5SHRrS0FFSExURTF3OFJ3NzR2RDJSSzhuRUFvbW1uYmR2dWFQZ3FneHF1RGprcXFMT0pWMDRnXzVacTNkaXJrMC1Dc3hQMzdweDBURVF0X1FndlkzWGZoT0",
+        "published_time": "Mon, 30 Nov 2026 18:05:45 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 18:05:45 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTVpnejlZVlBrVkx1VTR5SHRrS0FFSExURTF3OFJ3NzR2RDJSSzhuRUFvbW1uYmR2dWFQZ3FneHF1RGprcXFMT0pWMDRnXzVacTNkaXJrMC1Dc3hQMzdweDBURVF0X1FndlkzWGZoT0ZvTmtjdXM4c3FjRXdWUGJacXJfOXBZV3FVRXF0R3otc1NOV2I4VU92TG4tYzZpLUJVU3NlU185clhrbkpqZlZ3UDE0WF9OWG5uN3djVDZNU3Q2ZV9tNkM3U2E3Z2JyTDNnRUVR?oc=5"
+      },
+      {
+        "title": "Ferring Pharmaceuticals launches first DTC campaign for bladder cancer drug Adstiladrin - Fierce Pharma",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 13:47:01 GMT+5 | 키워드+30 | 순위:218위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNelVDSkFnYkFGQnRqRjAyaWVXMzU5TzhvZnNSZXFLaW4xZlhwR0tlUjBseWoxUFQ3eDdqc0ZraU9CU3pVMHdDa2xmdnZWaW54b0JoRExTZ1JpcmtVVENWa0M1S3liaGRYemhPeENYQU",
+        "published_time": "Mon, 30 Nov 2026 13:47:01 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 13:47:01 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNelVDSkFnYkFGQnRqRjAyaWVXMzU5TzhvZnNSZXFLaW4xZlhwR0tlUjBseWoxUFQ3eDdqc0ZraU9CU3pVMHdDa2xmdnZWaW54b0JoRExTZ1JpcmtVVENWa0M1S3liaGRYemhPeENYQUFSTllJbFlPQUxxVkhLSEVLaGNLSmJuUExKR2tmMGZMalhQTkhZUUkydjlhU2RzYS1TRTc1eEx1d0szMzJJLTJYeDkzNE9NVEVu?oc=5"
+      },
+      {
+        "title": "IDEAYA Biosciences Announces FDA Acceptance of New Drug Application for Darovasertib in Combination with Crizotinib for Patients with Metastatic Uveal Melanoma - PR Newswire",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 11:00:00 GMT+5 | 키워드+30 | 순위:222위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwJBVV95cUxQRHg0M3NfMHJ5OE5DYk5WS05lZEdGUlNOTTUwYVdfb2RENEtZUFFubXRSbF9zdmVtZHNRWURYS3dseTZ2SjR5ODNVNEVMMHdGSUpDOVotUUVjYWkybGQ0TFpXZ1hNNnlJazA3ejRRdj",
+        "published_time": "Mon, 30 Nov 2026 11:00:00 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 11:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQRHg0M3NfMHJ5OE5DYk5WS05lZEdGUlNOTTUwYVdfb2RENEtZUFFubXRSbF9zdmVtZHNRWURYS3dseTZ2SjR5ODNVNEVMMHdGSUpDOVotUUVjYWkybGQ0TFpXZ1hNNnlJazA3ejRRdjRrZENuY00xT0lhQnJDakxxWDc1UW1sWTVRUW5tVEZYQXpkVlR2TV9aMlpLWUJ4VEJrQndRWTZMRjhNaXFyTzZKNk5ndkdIb1dseVNSNVV1Y1BzaWJIeVdFTGRtUkozSS1JdmpxV2EzdzRvcE1FRF9wbm1kOWF3MlhacVJLeW9Gc0tnNlYwUlEzbXFDV2tJX05Rd0M4WlFER3N5THVDQUVSVXFENDBDWkF0UlozWmQzY1hZRW0xdkJ4LUV5UVc2QTFFR0V3SUlYekZadGc?oc=5"
+      },
+      {
+        "title": "Peptide Therapeutics: How GLP-1 Demand, Oral Formulations, and Drug Pricing Are Shaping Growth - Kings Research",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 13:10:19 GMT+5 | 키워드+30 | 순위:223위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9vb19sRzJYUHRtY3h2b1BFdjBpT214UzRyeE9Nc2FITWpfU3J3ME0xaWtsQTlHMlNSQWNQeE9DMkFCR014UEdfRzFKa045aFlKX2pROXR5YzJ0RHBYSHdfV3pNVC1LVWFHLWdRZ0Ztc0",
+        "published_time": "Mon, 30 Nov 2026 13:10:19 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 13:10:19 GMT",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vb19sRzJYUHRtY3h2b1BFdjBpT214UzRyeE9Nc2FITWpfU3J3ME0xaWtsQTlHMlNSQWNQeE9DMkFCR014UEdfRzFKa045aFlKX2pROXR5YzJ0RHBYSHdfV3pNVC1LVWFHLWdRZ0Ztc005WGhfWWVvX3RMOVViUQ?oc=5"
+      },
+      {
+        "title": "Mixed results in Novartis skin disease drug trials cloud pipeline outlook - Reuters",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 15:13:16 GMT+5 | 키워드+30 | 순위:224위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0k2OGs0aW03Z191SXNyTHl2ZXRWRXNWeHl3dnJINGt4VUsxNnVqRmwwcVpNYjllTk43cW11ZW9wVFd5TXhoeXdoNHVkU0NuSTd6dTEwemQ3cWJDZDFQVWZoVFAxZXJDYVVaLWV6Uk",
+        "published_time": "Mon, 30 Nov 2026 15:13:16 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 15:13:16 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0k2OGs0aW03Z191SXNyTHl2ZXRWRXNWeHl3dnJINGt4VUsxNnVqRmwwcVpNYjllTk43cW11ZW9wVFd5TXhoeXdoNHVkU0NuSTd6dTEwemQ3cWJDZDFQVWZoVFAxZXJDYVVaLWV6Ukg5UXk3LWN3WHBGYVlPeG1HTGlndWRZSVlTTHBUbDhZdmFUSDRRaWwwdGxkMWY1ZUVVbHYtNWVSTHpIMldqcWlFNi1abjNoQQ?oc=5"
+      },
+      {
+        "title": "Drugs Market Size to Reach USD 3,034.63 Billion by 2035 as Specialty Therapies, Obesity Drugs and Price Reform Reshape Growth - Yahoo Finance",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 15:00:00 GMT+5 | 키워드+30 | 순위:226위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNX2x2ZzRtWmpXM2xnQ3JTSExWMU0tbVNBZGFiM19lbmVnYXZIRWFLV3dObnRqUTJpMllhZEVKLWJlcGg4NTZwbkUyWUMydnpXZTdyZlUtelVFajZLVElYSmRacEFQWVlNSlR4TExnQn",
+        "published_time": "Mon, 30 Nov 2026 15:00:00 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 15:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX2x2ZzRtWmpXM2xnQ3JTSExWMU0tbVNBZGFiM19lbmVnYXZIRWFLV3dObnRqUTJpMllhZEVKLWJlcGg4NTZwbkUyWUMydnpXZTdyZlUtelVFajZLVElYSmRacEFQWVlNSlR4TExnQnMtRXJWc1d4VUc4eXFldkN3VThlTE0wYWwtQjVreHA2RHdGQQ?oc=5"
+      },
+      {
+        "title": "Weekly Recap: Rare muscle disorder drug approved and analyst targets rise - TradingView",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 11:00:00 GMT+5 | 키워드+30 | 순위:229위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxObFhCcVVVaVg4M0p5NTY0MU5aS2hMbXB2S1NNRGVSR0JtV213M1BfRjZJdjBJMERteEpxMzJZdmF5MElsMmFMa3BCaEtjajVNMkJsTkNsWHlQOXZDVWVKbzFfSzE5ZGdwWEQ1dzFDTn",
+        "published_time": "Mon, 30 Nov 2026 11:00:00 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 11:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObFhCcVVVaVg4M0p5NTY0MU5aS2hMbXB2S1NNRGVSR0JtV213M1BfRjZJdjBJMERteEpxMzJZdmF5MElsMmFMa3BCaEtjajVNMkJsTkNsWHlQOXZDVWVKbzFfSzE5ZGdwWEQ1dzFDTnpWZHgyM3pMMG40ZFB4N29OUFhveVE0aWFoYWt3TjJDZjg0dDNTUWZPdVBBbEdqdTEtV0V5d2lqTFNIY1ZlaHptbHF5Sld3RmhIOXh4dGNTNjd0NVZNNGhhRGJDYkltUzA?oc=5"
+      },
+      {
+        "title": "Vertex's Next Big Drug Approval Just Got Pushed Back — Should Investors Worry? - The Globe and Mail",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 10:45:46 GMT+5 | 키워드+30 | 순위:230위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVlJJcWtzOUVNRFJLTjg2Ymtha3NiNlh0RFVEMDdCbkg3WWhyUEEyVTNCR3RCLVB6cm9nbHp4MGhrQThoWWVOdzcyc3hxWGI0SHI2NUIwVEF1T0tZMWR3dzVaQUp0MHFXNzltR0hjSl",
+        "published_time": "Mon, 30 Nov 2026 10:45:46 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 10:45:46 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVlJJcWtzOUVNRFJLTjg2Ymtha3NiNlh0RFVEMDdCbkg3WWhyUEEyVTNCR3RCLVB6cm9nbHp4MGhrQThoWWVOdzcyc3hxWGI0SHI2NUIwVEF1T0tZMWR3dzVaQUp0MHFXNzltR0hjSlM3RkFtYzdyN0JOR1ZhdWRIVzJzVjYtNnVTdzAwdy00QWJ2TFRyNGIwNWh4WVpDc2tSdU9Ea0lfZ0thZHdsZlBTUkQ1c19rLXF4NnZibWt6YTFMRUo5dFM5T0NzTnVDZTNMUEVPYmYybEpzTTQ0WENidlhtX3NYaHg1RzRxZjgzMTY?oc=5"
+      },
+      {
+        "title": "Fresenius Kabi releases denosumab biosimilars in Canada - Drug Store News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 14:42:08 GMT+5 | 키워드+30 | 순위:231위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQblE4S2o1VHU4T3RaSWNWcDhSMVhnTS1CUlNvZ0xQa1NMSHYyWnJ4UlVQMGRFTzdzWVB1RE11cXhGZnBMektnbFBBOGlzQnMyUDFRcEZ2XzRmTTdRd0VBZ2xHMVVvdm1heDcxNWxVci",
+        "published_time": "Mon, 30 Nov 2026 14:42:08 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 14:42:08 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQblE4S2o1VHU4T3RaSWNWcDhSMVhnTS1CUlNvZ0xQa1NMSHYyWnJ4UlVQMGRFTzdzWVB1RE11cXhGZnBMektnbFBBOGlzQnMyUDFRcEZ2XzRmTTdRd0VBZ2xHMVVvdm1heDcxNWxVci14dHF3dXpZUlZIT1dtYjdDazcxTzY?oc=5"
+      },
+      {
+        "title": "Bayer Aktiengesellschaft (BAYRY) FDA Approvals, PDUFA Dates & Drug Alerts 2026 - MarketBeat",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 21:19:44 GMT+5 | 키워드+30 | 순위:232위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5zZGc2YkltQUsxOFRkcVprbG1FUEpiLXpuWXhVYTdMRXliTlp0S3FiZ21fcjdSU185MW1EOVF0dUhqeVlRQm5YNmZsVm5EQWNGWlNzTHZ5bzZqSk1jbUF0RENFazktZzNxSkZF?oc=5\"",
+        "published_time": "Mon, 30 Nov 2026 21:19:44 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 21:19:44 GMT",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zZGc2YkltQUsxOFRkcVprbG1FUEpiLXpuWXhVYTdMRXliTlp0S3FiZ21fcjdSU185MW1EOVF0dUhqeVlRQm5YNmZsVm5EQWNGWlNzTHZ5bzZqSk1jbUF0RENFazktZzNxSkZF?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        10
+      ],
+      [
+        "GLP-1",
+        9
+      ],
+      [
+        "manufacturing",
+        7
+      ],
+      [
+        "approval",
+        5
+      ],
+      [
+        "clinical trial",
+        3
+      ],
+      [
+        "GMP",
+        2
+      ],
+      [
+        "biosimilar",
+        2
+      ],
+      [
+        "pricing",
+        2
+      ],
+      [
+        "obesity",
+        1
+      ],
+      [
+        "patent",
+        1
+      ],
+      [
+        "safety",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 107,
+    "languages": {
+      "French / 프랑스어": 6,
+      "German / 독일어": 1,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 7,
+      "Portuguese / 포르투갈어": 10,
+      "Dutch / 네덜란드어": 4,
+      "Swedish / 스웨덴어": 1,
+      "Polish / 폴란드어": 2,
+      "Turkish / 터키어": 1,
+      "Russian / 러시아어": 10,
+      "Japanese / 일본어": 0,
+      "Chinese Simplified / 중국어": 6,
+      "Chinese Traditional / 대만": 6,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 6,
+      "Indonesian / 인도네시아어": 10,
+      "Hindi / 힌디어": 7,
+      "Arabic / 아랍어": 7,
+      "Hebrew / 히브리어": 3,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "Geleneksel tıpta Türkiye-Güney Kore iş birliği için ilk adım! - Haber 7",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 13:22:00 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNOTk3UTBaWnlsaFNkM3huYWszSFZjRWd5eUFBZjlYWTk1RjdBdG42NzZDQ2NsdmNuYVZoQTRTZUk5QkUweDBBNi01R2Npblp2TjZiMHpsNndEWlR4QkpiMHgxVnRyS3NNZUI0NE1val",
+        "published_time": "Mon, 30 Nov 2026 13:22:00 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 13:22:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOTk3UTBaWnlsaFNkM3huYWszSFZjRWd5eUFBZjlYWTk1RjdBdG42NzZDQ2NsdmNuYVZoQTRTZUk5QkUweDBBNi01R2Npblp2TjZiMHpsNndEWlR4QkpiMHgxVnRyS3NNZUI0NE1val9sWVpuYlZ4NW1UVHdiMUFtZmlicllXNnhVRHpYMXB1LS1jVTE2WEh1ZnJUeHF2Y0dYUWM3eWd6RdIBrwFBVV95cUxPemUwMDN0N0FFNXdwOE5ISG5SR1d1NFFwZEdPUWZTUWJobHVUOVpMUktudkpRNW4wdEZVZklZZFVNQ1FKUE1kVHViQ2lHR2FpWmtrVnh3clRqX2FlMkYtTUUwUzdETWhicThBNW1IaW9idEY3RE9EenlvcWJ3Z1hwMGJKYzZwRTF5Tzh6VC1CbDZ4WWhwZnBHUzZRcEE2VExfbkFQLWVqNWl0Z3pkVTdN?oc=5"
+      },
+      {
+        "title": "藥技中心攜手製藥業接軌歐盟CMA政策 強化關鍵藥品供應韌性與國際合作 - UDN",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 08:24:55 GMT+5 | 키워드+25 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xWndXVWQ1dVBSNS1TcjdUaC10aEwxMGtiZTM3Z3doUmhWYmhrdVBKbEx4dVJZMzMyWWVUaDMwcEpyaW9tcmF2Q212S2tBOEhB0gFWQVVfeXFMUENqbHdiUWRIb2h6ZWUya3IzeEM0QU",
+        "published_time": "Mon, 30 Nov 2026 08:24:55 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 08:24:55 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xWndXVWQ1dVBSNS1TcjdUaC10aEwxMGtiZTM3Z3doUmhWYmhrdVBKbEx4dVJZMzMyWWVUaDMwcEpyaW9tcmF2Q212S2tBOEhB0gFWQVVfeXFMUENqbHdiUWRIb2h6ZWUya3IzeEM0QUFwTUdpNW50Nnc5M3VPNUpjcjNUb3lPV2RjX2ZEc0RWdmpEa2pFOUpsdGJfbFJBVjlQSmpOQ1FUbFE?oc=5"
+      },
+      {
+        "title": "藥技中心攜手製藥產業接軌歐盟CMA政策 強化關鍵藥品供應韌性與國際合作 - Yahoo新聞",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 08:27:39 GMT+5 | 키워드+25 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizANBVV95cUxQUUF6TWdQUUhUU1c1dlU3dTVSX3ZYcXh3Z3BpU0ZKNzBjUEdYVFc1TDJBQzNKNUF1dVpVNlBXeVF4NW5XbVp2MjFFUm5QbXBWNmxqUFRsM2d4bnZlb1R3dTZnaVBreHpmei1EaUVrb0",
+        "published_time": "Mon, 30 Nov 2026 08:27:39 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 08:27:39 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxQUUF6TWdQUUhUU1c1dlU3dTVSX3ZYcXh3Z3BpU0ZKNzBjUEdYVFc1TDJBQzNKNUF1dVpVNlBXeVF4NW5XbVp2MjFFUm5QbXBWNmxqUFRsM2d4bnZlb1R3dTZnaVBreHpmei1EaUVrb0JFa2dTV0ExdVdZbUZQOFptQWlKSTkzal9pQVFIM0JWVHFkZjRvWk1qS1hwenUxMXZfd19Gc3lRVUdZX2oyZ1phTUFWZTZldTN2UC15bnFvQ2lQdVZsYUdDQ1lpWUp3bm9pLUM1SlpFYkd1WkxKcDV2d2E0dDBaRU10MG4wRzVyM1hzQkE2aVdIRUFzdHJZZV9lNnJ2ZF9UQXVlY1pmMFNyN3RNNWVEMEMxcUtqWUY5bHlUY21oc004ZmwzcEVuczNOSkJhZ2FtMnFhWHRtVDExTWlYcXJ4VDhESE5uQnpaTlJmX2RzRHF3QWRySTJrTklsalNkVGYxM1NWc0Vxcm1VbDdrN1AwOXViNFM5SE1ZMl9rVnQ0OHNEQTdVVzFtS2RnZWxUd3lIRTVpdkNMWjA5dkRyM3ZDOUVLSjZyLWp5VHBITTJjYWxzeWJQUFMzblIycGdVWV9La2V2cmR6?oc=5"
+      },
+      {
+        "title": "Huit mille pharmaciens obtiennent leur diplôme chaque année, alors pourquoi les usines pharmaceutiques manquent-elles encore de personnel ? - Vietnam.vn",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 11:28:35 GMT+5 | 키워드+20 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQdVZ0WDlGNXFfZlJXamthdF9MTTJzV0VGcEozZHV6RzFSWkFGbTFCRDVxWnd4cEN1RHY5aHBBZHJSaWFsbmlSVHZHS2RxTW56VmZ3blNUb2lLYnhxbHVkTjlSaVo5Q3hLR2thTEllYU",
+        "published_time": "Mon, 30 Nov 2026 11:28:35 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 11:28:35 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdVZ0WDlGNXFfZlJXamthdF9MTTJzV0VGcEozZHV6RzFSWkFGbTFCRDVxWnd4cEN1RHY5aHBBZHJSaWFsbmlSVHZHS2RxTW56VmZ3blNUb2lLYnhxbHVkTjlSaVo5Q3hLR2thTEllYUdhN1BYUmlwZm0zVXdmanF1X1JnSlNGOWxOQlNTUDQ5bUoyWTBhTkktUTdn?oc=5"
+      },
+      {
+        "title": "Recupero medicinali inutilizzati, altre cinque farmacie ferraresi entrano nella rete solidale - FerraraToday",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 30 Nov 2026 09:53:00 GMT+5 | 키워드+20 | 순위:9위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPRFhFRl9PNjB2amtnTFFHbVR3Y2xqZk5adlVTWjctN2dxY0pBWmg3LURJWm40RzI4ZWwyTHpMckdJVUhyTEVSTlc4QkZONnRxZHY1Ulo4ZVVWdWxfN2M3cHBxRkVwM3J4MGJPUjhwYU",
+        "published_time": "Mon, 30 Nov 2026 09:53:00 GMT",
+        "modified_time": "",
+        "time": "Mon, 30 Nov 2026 09:53:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRFhFRl9PNjB2amtnTFFHbVR3Y2xqZk5adlVTWjctN2dxY0pBWmg3LURJWm40RzI4ZWwyTHpMckdJVUhyTEVSTlc4QkZONnRxZHY1Ulo4ZVVWdWxfN2M3cHBxRkVwM3J4MGJPUjhwYUo2ZzFOYWZCcnpoZThkcDhNWm5XaTZmY1BRa0w1MXpyZFM1X2VwcnB6Vw?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}

@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-02",
+  "total": 420,
+  "version": 1,
+  "generated_at": "2026-12-02T06:30:45.718866+09:00",
+  "korean": {
+    "total": 184,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 18,
+      "의약단체": 19,
+      "의약관련정부기관": 25,
+      "의료현장": 16,
+      "약국·약사": 12,
+      "의료정책·인력": 24,
+      "전통의학": 2,
+      "감염·보건": 18
+    },
+    "top_articles": [
+      {
+        "title": "글로벌 제약사 임상 투자 1조원…'주도권' 확보 과제",
+        "source": "메디파나 뉴스",
+        "importance": 66,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:7시간+15 | 키워드+25 | 순위:146위+2",
+        "snippet": "글로벌 제약사의 국내 임상연구 투자가 2년 연속 1조원을 넘어섰지만, 한국이 임상시험을 설계하고 이끄는 역량은 상대적으로 부족하다는 지적이 나왔다. 글로벌 연구개발(R&amp;D) 투자를 확대하기 위해서는 허가&#183;급여의 속도와 정책 ...",
+        "published_time": "7시간",
+        "modified_time": "",
+        "time": "7시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=423114"
+      },
+      {
+        "title": "글로벌 제약사 투자 늘었지만… 임상 주도권은 '남의 손'",
+        "source": "헬스조선",
+        "importance": 65,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:헬스조선+28 | 최신:21시간+10 | 키워드+25 | 순위:142위+2",
+        "snippet": "국내 임상시험 역량은 높은 수준이지만 신약 허가&#183;급여 지연과 정책 불확실성이 투자 유치와 임상 주도권 확보에 걸림돌이 된다는 지적이 나왔다. 한국글로벌의약산업협회(KRPIA)는 1일 국회의원회관에서 '환자의 신약 접근성 ...",
+        "published_time": "21시간",
+        "modified_time": "",
+        "time": "21시간",
+        "url": "https://health.chosun.com/site/data/html_dir/2026/12/01/2026120102548.html"
+      },
+      {
+        "title": "DBV 테크놀러지스, 땅콩패치 FDA 심사 접수..목표일 2027년 9월",
+        "source": "매일경제 증권",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:매일경제 증권+28 | 최신:1일+10 | 키워드+20 | 순위:143위+2",
+        "snippet": "FDA가 허가신청서를 정식 접수하고 심사 일정이 확정돼 상업화 가시성이 높아졌어요. 다만 접수는 예상된 절차이고 목표일까지 약 10개월이 남았어요. 아직 승인 전이라 적자 부담과 심사 불확실성은 남아 있어요. DBV ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://stock.mk.co.kr/news/view/1208397"
+      },
+      {
+        "title": "건강보험 포괄수가 6년 만에 전면 개편…지역 필수의료 보상 강화",
+        "source": "thedailyeconomy",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:thedailyeconomy+28 | 최신:1일+10 | 키워드+20 | 순위:130위+2",
+        "snippet": "정부가 지역 필수의료 기반을 강화하고 의료현장의 진료 여건 변화를 반영하기 위해 건강보험 수가체계를 전면 손질한다. 6년 만에 7개 질병군 포괄수가를 개정하고 분만&#183;수술&#183;처치와 야간&#183;공휴일 진료에 대한 보상을 확대하는 한편, ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.thedailyeconomy.kr/news/articleView.html?idxno=6797"
+      },
+      {
+        "title": "&quot;약침&#183;추나 직접 해보니 놀랍네&quot; … 중동 의사들 홀린 'K-한의학'",
+        "source": "뉴데일리 경제",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:뉴데일리 경제+10 | 최신:10시간+15 | 키워드+25 | 순위:12위+10",
+        "snippet": "21일(현지시간) 아랍에미리트(UAE) 알아인의 에미리츠 인터내셔널 병원(Emirates International Hospital) 강당. 희잡을 두른 중동계 의사와 물리치료사 60여 명의 시선이 김미령 자생한방병원 원장의 ...",
+        "published_time": "10시간",
+        "modified_time": "",
+        "time": "10시간",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150147.html"
+      },
+      {
+        "title": "국내 제약사 해외 매출 확대&#183;&#183;&#183;수출 넘어 글로벌 사업 다변화",
+        "source": "폴리뉴스",
+        "importance": 57,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:폴리뉴스+10 | 최신:4시간+20 | 키워드+25 | 순위:140위+2",
+        "snippet": "국내 제약사들의 해외 매출이 증가하면서 글로벌 사업이 실적을 뒷받침하는 주요 성장 축으로 자리 잡고 있다. 자체 개발 의약품의 해외 판매가 확대되는 가운데 신약 기술수출과 해외 생산시설 확보를 통한 위탁개발생산 (CDMO) ...",
+        "published_time": "4시간",
+        "modified_time": "",
+        "time": "4시간",
+        "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749681"
+      },
+      {
+        "title": "급여 5개월 만에 두 번째 약가 인하…브리바라세탐 경쟁 가열",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:5시간+20 | 키워드+10 | 순위:96위+2",
+        "snippet": "뇌전증 치료제 브리바라세탐 성분 의약품의 건강보험 급여 적용 5개월 만에 두 번째 자진 약가 인하 사례가 나오면서 제품 간 경쟁이 가열되고 있다. 지난 9월 삼진제약에 이어 이달 종근당도 약가를 낮췄다. 명인제약과 종근당이 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=423110"
+      },
+      {
+        "title": "&quot;소분 건기식 얼마나 아시나요&quot;…약사회, 학술제서 시연",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+10 | 순위:106위+2",
+        "snippet": "대한약사회(회장 권영희) 건강기능식품위원회(담당 부회장 최용석, 위원장 안혜숙&#183;김은교)는 지난 11월 29일 서울 양재 aT센터에서 열린 제11회 대한민국 약사학술제에서 맞춤형 건강기능식품 제도 홍보 활동을 진행했다고 밝혔다 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.dailypharm.com/user/news/345258"
+      },
+      {
+        "title": "비만치료제 공급액 2조4700억원…해외 구매는 DUR&#183;유통관리 사각지대",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:5시간+20 | 키워드+10 | 순위:67위+2",
+        "snippet": "GLP-1 계열 비만치료제의 국내 공급 규모가 2조4700억원에 달하는 가운데, 해외에서 환자가 직접 처방받아 반입하는 의약품은 현행 의약품안전사용서비스 (DUR)와 의약품 유통정보 관리체계로 파악하기 어려운 것으로 나타났다 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=all&amp;nid=336005"
+      },
+      {
+        "title": "&quot;마약류 진통제, 가족과도 나눠 먹지 마세요&quot;…약국 복약지도 강화",
+        "source": "약사공론",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:9시간+15 | 키워드+20 | 순위:66위+2",
+        "snippet": "대한약사회는 식품의약품안전처와 대한통증학회가 공동 제작한 '환자를 위한 마약류 진통제 안전사용 안내문'을 배포하고, 회원약국에서 마약류 진통제를 처방받은 환자에게 복약지도 시 적극 활용해 줄 것을 당부했다. 의료용 마약류 ...",
+        "published_time": "9시간",
+        "modified_time": "",
+        "time": "9시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550336"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        34
+      ],
+      [
+        "임상",
+        21
+      ],
+      [
+        "급여",
+        17
+      ],
+      [
+        "식약처",
+        13
+      ],
+      [
+        "허가",
+        11
+      ],
+      [
+        "심사",
+        9
+      ],
+      [
+        "비만",
+        5
+      ],
+      [
+        "약가",
+        4
+      ],
+      [
+        "수출",
+        4
+      ],
+      [
+        "한약",
+        3
+      ],
+      [
+        "항암",
+        2
+      ],
+      [
+        "FDA",
+        2
+      ],
+      [
+        "특허",
+        2
+      ],
+      [
+        "CDMO",
+        2
+      ],
+      [
+        "R&D",
+        2
+      ],
+      [
+        "위고비",
+        1
+      ],
+      [
+        "마운자로",
+        1
+      ],
+      [
+        "제네릭",
+        1
+      ],
+      [
+        "ADC",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "약사공론",
+        16
+      ],
+      [
+        "의학신문",
+        9
+      ],
+      [
+        "약업닷컴",
+        8
+      ],
+      [
+        "메디파나 뉴스",
+        4
+      ],
+      [
+        "뉴스1 on MSN",
+        4
+      ],
+      [
+        "뉴데일리 경제",
+        3
+      ],
+      [
+        "뉴스1",
+        3
+      ],
+      [
+        "헬스조선",
+        2
+      ],
+      [
+        "머니투데이 on MSN",
+        2
+      ],
+      [
+        "메디포뉴스",
+        2
+      ],
+      [
+        "데일리팜",
+        2
+      ],
+      [
+        "뉴스핌",
+        2
+      ],
+      [
+        "데일리메디",
+        2
+      ],
+      [
+        "서울신문",
+        2
+      ],
+      [
+        "폴리뉴스",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 128,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 25,
+      "Traditional & Complementary Medicine": 3
+    },
+    "top_articles": [
+      {
+        "title": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal - BioPharma Dive",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 17:19:13 GMT+5 | 키워드+30 | 순위:220위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc0N5ZnozalV2czlhS1dFclN1djQ2NnQwNFVpcDlFZnBlUWJXQjlhMXZlekdOZFdTUFl6OXhrRE5rYktoUFNpOHJGZUdJSl9sVDJaX0RRNEtNNVpaYlVBc280OURqcXF6eW1uUzd3WT",
+        "published_time": "Tue, 01 Dec 2026 17:19:13 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 17:19:13 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc0N5ZnozalV2czlhS1dFclN1djQ2NnQwNFVpcDlFZnBlUWJXQjlhMXZlekdOZFdTUFl6OXhrRE5rYktoUFNpOHJGZUdJSl9sVDJaX0RRNEtNNVpaYlVBc280OURqcXF6eW1uUzd3WTRVVjJRSDZ6Y3pCaS1iRkFmTk9qMUdpaEROUFR2N1BaQ0NEalBwMV9QS0YyLTI1TWN5NFdpc1Jwa3o?oc=5"
+      },
+      {
+        "title": "Sara Brenner Named Acting FDA Commissioner as Administration Targets Faster Drug Approvals - citybiz",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 13:26:31 GMT+5 | 키워드+30 | 순위:221위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdmsxYmRDNnRCclp5S0Exc0JQYldkUm1HWUw1My1PQ3dyMjBKcFk1eTFCOW13NjI1NTRNY010WUdGak4tV0ZfUHc5cW5XTkJhZ0dyWTF2UVF0Y0JieDJOcTZMX2g0MThSb2tsaThVam",
+        "published_time": "Tue, 01 Dec 2026 13:26:31 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 13:26:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdmsxYmRDNnRCclp5S0Exc0JQYldkUm1HWUw1My1PQ3dyMjBKcFk1eTFCOW13NjI1NTRNY010WUdGak4tV0ZfUHc5cW5XTkJhZ0dyWTF2UVF0Y0JieDJOcTZMX2g0MThSb2tsaThVamVDQ1BKSXFmcTN4Vjc5YVNwSGNWd0oyU3lXX2JrUTRicXFFMGNiYzZzbnU3VW9oRkZ6MmFZQUZqVDBhWl91Z2VXajNuVmFWNURRS244NDdmZkZBdDFFdjlqZQ?oc=5"
+      },
+      {
+        "title": "Stella Pharma's BNCT drug clears committee review for a rare skin cancer; the application rests on a 10-patient trial - Tokyo Brief",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 10:53:13 GMT+5 | 키워드+30 | 순위:223위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmZhdzBUM3pKYkZKYjlUY2pfMmVTdFdUY283VWhqdHBLWFBQbVU1Skd0ZEZRZTQ5QnlqS09jdEJ3Z0FrZ3NCeXkycTRFZi1udXViSV8zYVNsWlJSYjZUT2lHazNUY3h5NWs2R1RlVU",
+        "published_time": "Tue, 01 Dec 2026 10:53:13 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 10:53:13 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmZhdzBUM3pKYkZKYjlUY2pfMmVTdFdUY283VWhqdHBLWFBQbVU1Skd0ZEZRZTQ5QnlqS09jdEJ3Z0FrZ3NCeXkycTRFZi1udXViSV8zYVNsWlJSYjZUT2lHazNUY3h5NWs2R1RlVU5yQ0RSUnpjVmhJWjRyeE1sU1h6ckIwNm9wZnoxMkFmQVA?oc=5"
+      },
+      {
+        "title": "Xenon Announces FDA Acceptance of New Drug Application for Azetukalner as a Treatment for Focal Seizures - GlobeNewswire",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 21:01:00 GMT+5 | 키워드+30 | 순위:224위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxPa0NzSU1BcEdvclp3NHJ3LTEwanB4MkdSbFF0NTFhX0lPR2lGN0VpMlM1WFhQbUtzb29IYmNxc09KUnpIejR4Ml93cUxkQTd6ZmRJX0RLLWhHRUo2UmM1YXRxRTB2TkV2WWdqS3ptdD",
+        "published_time": "Tue, 01 Dec 2026 21:01:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 21:01:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPa0NzSU1BcEdvclp3NHJ3LTEwanB4MkdSbFF0NTFhX0lPR2lGN0VpMlM1WFhQbUtzb29IYmNxc09KUnpIejR4Ml93cUxkQTd6ZmRJX0RLLWhHRUo2UmM1YXRxRTB2TkV2WWdqS3ptdDM5RGhXRlptSXVhWk1Id1hTc0lxMi1ESVNsaVByNVBJbUlKWjNxcl9hNWlyQ2tDV2VCVnA2U1d5NFZId2paNEFUUEU3OG0ydWVxYWZ6eGQzb2U1MlRYVEdicWMzOXJrTE1tMzFvNTlvQkxpaWFxUjd1YWozeW9UVEVaOWV2QzlHcmhVTEZSdl9lVHc1bVZsQVdaaUthdGtrN3JEZjha?oc=5"
+      },
+      {
+        "title": "Human Immunodeficiency Virus Type 1 Infection Clinical Trial Pipeline Accelerates as 45+ Pharma Companies Rigorously Develop Drugs for Market Entry | DelveInsight - The Manila Times",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 18:16:10 GMT+5 | 키워드+30 | 순위:225위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2AJBVV95cUxPSlJ6eHlvdUFSX05PYTdfZ000MTJDX1F6MFZIdEY4X1djMHBfVWhZTVpnVVlHVExxLUlKMUxqOHVPa21veGh2VFBtMWdhVktuTWM0Vmc4YlhoY29PekdwN3RmbnlhMXpKdDgyellXRE",
+        "published_time": "Tue, 01 Dec 2026 18:16:10 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 18:16:10 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPSlJ6eHlvdUFSX05PYTdfZ000MTJDX1F6MFZIdEY4X1djMHBfVWhZTVpnVVlHVExxLUlKMUxqOHVPa21veGh2VFBtMWdhVktuTWM0Vmc4YlhoY29PekdwN3RmbnlhMXpKdDgyellXREtDbFpfZjY3cVJsMV9aUWptbG1pRTN0bDVpbHZXN0hOZzFvY3dlLTR3czVrYkNNdXFmd2g2a1hqbWdkM2c0NDhVZ2dET1JNRWc1MVV3Rkx5SjdfaURBcGdBcFpzT0ZrZGJOYUxONEFkbXdWc0xqb05IQV81bHY4aTdXUkt1bUQtN241eTJxUGtULUR4a2xJd2tWem5QMlphQlF2Ny16R29hRk5rbjZhenhacFljV0ViUDRGV3pfZjZRR253aDZINmxmeUVydkFocUhmTXdsR2Q3cC1mNW5hMkx6TG82Tl9nQzZNMmFxV1p4eNIB2AJBVV95cUxPSlJ6eHlvdUFSX05PYTdfZ000MTJDX1F6MFZIdEY4X1djMHBfVWhZTVpnVVlHVExxLUlKMUxqOHVPa21veGh2VFBtMWdhVktuTWM0Vmc4YlhoY29PekdwN3RmbnlhMXpKdDgyellXREtDbFpfZjY3cVJsMV9aUWptbG1pRTN0bDVpbHZXN0hOZzFvY3dlLTR3czVrYkNNdXFmd2g2a1hqbWdkM2c0NDhVZ2dET1JNRWc1MVV3Rkx5SjdfaURBcGdBcFpzT0ZrZGJOYUxONEFkbXdWc0xqb05IQV81bHY4aTdXUkt1bUQtN241eTJxUGtULUR4a2xJd2tWem5QMlphQlF2Ny16R29hRk5rbjZhenhacFljV0ViUDRGV3pfZjZRR253aDZINmxmeUVydkFocUhmTXdsR2Q3cC1mNW5hMkx6TG82Tl9nQzZNMmFxV1p4eA?oc=5"
+      },
+      {
+        "title": "Europe is gradually losing ground in the race to develop new drugs. - Vietnam.vn",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 17:12:44 GMT+5 | 키워드+30 | 순위:226위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNRjR2Ykk0d2dqNDk5cGNFWEcwWUJRWVVSLU95UEJiek5DVjR4bkFjamFOUlBPVkVhU2h4UG9uMTNOazE4cDhMN2tiNUZFbWJpY3A4S0NtT3JtajlBVEdQUTNPaklBb2pkVk9JTU5Iej",
+        "published_time": "Tue, 01 Dec 2026 17:12:44 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 17:12:44 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRjR2Ykk0d2dqNDk5cGNFWEcwWUJRWVVSLU95UEJiek5DVjR4bkFjamFOUlBPVkVhU2h4UG9uMTNOazE4cDhMN2tiNUZFbWJpY3A4S0NtT3JtajlBVEdQUTNPaklBb2pkVk9JTU5IejJoZEpxOFRIeDRJNnU4d2VyX21xejBZMDFGYWtZVg?oc=5"
+      },
+      {
+        "title": "Taiwan's PET Pharm Biotech to Move to OTC Market in Late December; Dementia Diagnostic Drug Revenue Share to Hit 40% - BigGo Finance",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 08:57:00 GMT+5 | 키워드+30 | 순위:228위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFAyM3RUSG5XbHBIRVVmM3ByOUdZY2I5RUtaT0RpX2hFVlhTbkRHdEdBNC1HM1g0LTBKalhNTnVETU55aG1MNmEtTTV2d2laWEtLTk1pUXNzUVdSWWxUSnJiSmloS2x4TDJXc3RudGFxbn",
+        "published_time": "Tue, 01 Dec 2026 08:57:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 08:57:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyM3RUSG5XbHBIRVVmM3ByOUdZY2I5RUtaT0RpX2hFVlhTbkRHdEdBNC1HM1g0LTBKalhNTnVETU55aG1MNmEtTTV2d2laWEtLTk1pUXNzUVdSWWxUSnJiSmloS2x4TDJXc3RudGFxbnpVc1JKQnc?oc=5"
+      },
+      {
+        "title": "Patent Expiry and Korean Drugs Drive Cheaper Obesity Treatments - DongA Science",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 08:45:00 GMT+5 | 키워드+30 | 순위:229위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ubHhDUDI1LUxzRHR6WDBpeF9sWmt2eGtkeVhjcGxWbER5U2Z2Z0NGQUxiblpVcExNNEd0bzNjSHlETXhzVDJ1N0x4bHgxbGF4cFpzaQ?oc=5\" target=\"_blank\">Patent Expiry",
+        "published_time": "Tue, 01 Dec 2026 08:45:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 08:45:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ubHhDUDI1LUxzRHR6WDBpeF9sWmt2eGtkeVhjcGxWbER5U2Z2Z0NGQUxiblpVcExNNEd0bzNjSHlETXhzVDJ1N0x4bHgxbGF4cFpzaQ?oc=5"
+      },
+      {
+        "title": "Oncology Drugs Fast-Tracked by the FDA in November 2026 - Oncology News Central",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 17:59:17 GMT+5 | 키워드+30 | 순위:231위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQaklLZE9odF9oLVUzRDdIYzVuVUlUTVo3Rl92eFhCZXYtaFRHeUU3TVNISnpKZ05JUlhIa245VXJ2U1BZeVhVaFNJdkZkU29UVnE4a0xxeG12U051RFB0ZkNmcHZIUmYwXzk4N2tlX0",
+        "published_time": "Tue, 01 Dec 2026 17:59:17 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 17:59:17 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaklLZE9odF9oLVUzRDdIYzVuVUlUTVo3Rl92eFhCZXYtaFRHeUU3TVNISnpKZ05JUlhIa245VXJ2U1BZeVhVaFNJdkZkU29UVnE4a0xxeG12U051RFB0ZkNmcHZIUmYwXzk4N2tlX0M4RC1jM3ZIR3BBYlRrVllMdGNGNF9QaktLVXl2RE8wRG1pdnVrS0h0N2xRNVdyOW1RUHMycw?oc=5"
+      },
+      {
+        "title": "The top 5 highest priced drugs launched in 2025 - BioSpace",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 14:45:08 GMT+5 | 키워드+30 | 순위:232위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWmhDSngybVlEWlpjWExPUzNBRHJMZU9EVkE4dmdiVG5FR0xKb0NVMlpPYU1PTmM3SHd5MENCeWNuN1BlNjU1SWNBb3EtMW9KUGFPdUR4SnJGcWhiVzZMZWZwWnlPQmJNUGMwU1huQX",
+        "published_time": "Tue, 01 Dec 2026 14:45:08 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 14:45:08 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWmhDSngybVlEWlpjWExPUzNBRHJMZU9EVkE4dmdiVG5FR0xKb0NVMlpPYU1PTmM3SHd5MENCeWNuN1BlNjU1SWNBb3EtMW9KUGFPdUR4SnJGcWhiVzZMZWZwWnlPQmJNUGMwU1huQXlnUTIzb0MzX1VnTzNpU25LTXNCczhXWEVF?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        23
+      ],
+      [
+        "approval",
+        9
+      ],
+      [
+        "clinical trial",
+        6
+      ],
+      [
+        "manufacturing",
+        5
+      ],
+      [
+        "safety",
+        3
+      ],
+      [
+        "pricing",
+        2
+      ],
+      [
+        "recall",
+        2
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "obesity",
+        1
+      ],
+      [
+        "GMP",
+        1
+      ],
+      [
+        "biosimilar",
+        1
+      ],
+      [
+        "regulation",
+        1
+      ],
+      [
+        "patent",
+        1
+      ],
+      [
+        "quality",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 108,
+    "languages": {
+      "French / 프랑스어": 9,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 10,
+      "Portuguese / 포르투갈어": 10,
+      "Dutch / 네덜란드어": 6,
+      "Swedish / 스웨덴어": 2,
+      "Polish / 폴란드어": 1,
+      "Turkish / 터키어": 2,
+      "Russian / 러시아어": 8,
+      "Japanese / 일본어": 0,
+      "Chinese Simplified / 중국어": 6,
+      "Chinese Traditional / 대만": 4,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 0,
+      "Indonesian / 인도네시아어": 7,
+      "Hindi / 힌디어": 10,
+      "Arabic / 아랍어": 9,
+      "Hebrew / 히브리어": 4,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "Avrupa, yeni ilaç geliştirme yarışında giderek geride kalıyor. - Vietnam.vn",
+        "source": "",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 18:35:38 GMT+5 | 키워드+25 | 순위:3위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQYXBvMFZqUlBvQnotX3Rza1U2WEtfWmtxQlNfRmtfb0lvc0lYWDNlTnVZamJSdmJYR1E0ZWUzM3VDZ0YybEZVN1VWcUxRU2tRQzFvZ0JHdTJ6U01Pc2s5c1FxMklDTzhuaktPVVVSR2",
+        "published_time": "Tue, 01 Dec 2026 18:35:38 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 18:35:38 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYXBvMFZqUlBvQnotX3Rza1U2WEtfWmtxQlNfRmtfb0lvc0lYWDNlTnVZamJSdmJYR1E0ZWUzM3VDZ0YybEZVN1VWcUxRU2tRQzFvZ0JHdTJ6U01Pc2s5c1FxMklDTzhuaktPVVVSR2piUXFhTXVPVHVDaE1GUzNJNV96dVhjMUUwdTBUNw?oc=5"
+      },
+      {
+        "title": "תעשיית התרופות: ניצול משאבים, שיפור העצמאות בחומרי גלם. - Vietnam.vn",
+        "source": "",
+        "importance": 58,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 15:04:46 GMT+5 | 키워드+25 | 순위:5위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUkzMnpzdnVnM29OR2RjRmdQSk1iTlJnbUNSZ1EwSkliSU5HNm9qSUJ3OUZHbGhyMGZxalpFR1d6ZjlVQTVwS0xkU0F4clNfekd4MWxzTHFzN3VYQW5EMmR1MDNoUGFxbEs5RTFIaH",
+        "published_time": "Tue, 01 Dec 2026 15:04:46 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 15:04:46 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUkzMnpzdnVnM29OR2RjRmdQSk1iTlJnbUNSZ1EwSkliSU5HNm9qSUJ3OUZHbGhyMGZxalpFR1d6ZjlVQTVwS0xkU0F4clNfekd4MWxzTHFzN3VYQW5EMmR1MDNoUGFxbEs5RTFIaHhoYkhWenlmcy1NYUVuVVVvZjZKQlA2aF9RZV81Qk5FakdrWnlicFRCeGJpdzRCVmdrd0FhVXJKUQ?oc=5"
+      },
+      {
+        "title": "Läkemedelsindustrin: \"TLV:s åtgärder är inte tillräckliga\" - LäkemedelsVärlden",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 14:01:24 GMT+5 | 키워드+20 | 순위:3위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNeHRrVXB4dnhNT3YxNk9CUUpqNUlrV3NISkZ0QWFaU1NCbDQ3MnU2QnkzbDNkU0tqZUlTZXRQRGV1amh5MVM2dnVIX1NVcEtYMEpCM3NJbE01UGVud0V1ZFFxMXVES1ZuZnpfT1Axb0",
+        "published_time": "Tue, 01 Dec 2026 14:01:24 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 14:01:24 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeHRrVXB4dnhNT3YxNk9CUUpqNUlrV3NISkZ0QWFaU1NCbDQ3MnU2QnkzbDNkU0tqZUlTZXRQRGV1amh5MVM2dnVIX1NVcEtYMEpCM3NJbE01UGVud0V1ZFFxMXVES1ZuZnpfT1Axb003ckRSaDgwYTZYS1pyYU9ZQWhNMnpqa0ZtMUd4cXNMRjN2QQ?oc=5"
+      },
+      {
+        "title": "Industri farmasi: Menggali sumber daya, meningkatkan swasembada bahan baku. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 14:56:36 GMT+5 | 키워드+25 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPYU1CMjJ5UDR1SkhqOXpiQTh2Z1NuVmFoTnhqcDJMLS1RR0JKM0ZYTkJEU1JFMzMxRnVZQXNFc2U5NHdUMGp3U1Y5YWdrWTMtQ25DUC05UEs1NXUzZjJTWFJzb3RzLUtVZEJhMjZocE",
+        "published_time": "Tue, 01 Dec 2026 14:56:36 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 14:56:36 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYU1CMjJ5UDR1SkhqOXpiQTh2Z1NuVmFoTnhqcDJMLS1RR0JKM0ZYTkJEU1JFMzMxRnVZQXNFc2U5NHdUMGp3U1Y5YWdrWTMtQ25DUC05UEs1NXUzZjJTWFJzb3RzLUtVZEJhMjZocEVRM3B5UG50ZjM4UmZIWWg4YmlKVTExZVI1OUV1RHF5LThxUGx2Z1FJdlNNX0x6aTYxVmlXa041dw?oc=5"
+      },
+      {
+        "title": "Läkemedelsindustrin: Frigöra resurser, öka självförsörjningen av råvaror. - Vietnam.vn",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 01 Dec 2026 14:38:38 GMT+5 | 키워드+20 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxObDJtOTlfdWZibGYzS0g3T1NuY3JBMFNtcVRKMk1Dekx5TTVNUmQtbG5mNUNYVmVneWhZVFY1dklHZWVqX1oxbVY3bDRxTDlKcTNucFFCenhzLVRvaVRmOUVOOGNLU1dLWmRHemVTSH",
+        "published_time": "Tue, 01 Dec 2026 14:38:38 GMT",
+        "modified_time": "",
+        "time": "Tue, 01 Dec 2026 14:38:38 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObDJtOTlfdWZibGYzS0g3T1NuY3JBMFNtcVRKMk1Dekx5TTVNUmQtbG5mNUNYVmVneWhZVFY1dklHZWVqX1oxbVY3bDRxTDlKcTNucFFCenhzLVRvaVRmOUVOOGNLU1dLWmRHemVTSHRPeTZpRXdYNzY0OTlpR1FiOHhBa1ZSQXVhbTV4Z1pUTjJkc2JmT2t4RnA0Ullla3F6al9PelhvWQ?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}
