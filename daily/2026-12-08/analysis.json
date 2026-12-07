@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "window": "2026-12-08 06:30:00–2026-12-09 06:29:59 KST",
+  "total_articles": 371,
+  "language_breakdown": {"korean": 182, "english": 126, "multilingual": 63},
+  "issues": [
+    {"topic":"국내 혁신형 제약기업 인증 경쟁과 약가 대응","domain":"policy","significance":"high","article_count":3,"avg_importance":null,"key_articles":[{"title":"대표이사 발표까지 코칭…약가인하에 로펌 '혁신형 인증 특수'","importance":66,"url":"https://www.dailypharm.com/user/news/345327"},{"title":"동화·동국도 도전…'혁신형 인증'에 제약사 50곳 몰려","importance":null,"url":"https://biz.chosun.com/science-chosun/bio/2026/12/08/JIMS3HRTFNCAXL4XHU5TXIS6CY/"}],"summary_kr":"혁신형 제약기업 신규 인증을 앞두고 약가 인하 대응과 인증 자문 수요가 커졌다는 보도가 나왔다. 약가 정책 변화가 기업의 인증 취득 및 법률·회계 자문 경쟁을 촉진하는 양상이다.","summary_en":"Korean pharmaceutical companies are competing for innovative-company certification as they prepare for drug-price reductions; reporting describes increased demand for legal and accounting support."},
+    {"topic":"약사·한약사 교차고용 제한 법안, 복지위 통과","domain":"policy","significance":"high","article_count":2,"avg_importance":52,"key_articles":[{"title":"약사·한약사 교차고용 업무 제한 복지위 통과…직역갈등 불씨 여전","importance":52,"url":"https://www.bosa.co.kr/news/articleView.html?idxno=3018299"},{"title":"복지위 통과 교차고용 금지법, 씁쓸한 뒷맛…법사위 험로 예고","importance":51,"url":"https://www.dailypharm.com/user/news/345464"}],"summary_kr":"약사와 한약사가 개설자의 면허 범위를 벗어난 업무를 하지 못하도록 하는 약사법 개정안이 국회 보건복지위원회를 통과했다. 직역 갈등과 법안의 법리·입법 절차 논란이 남아 법사위 심사가 다음 관문이다.","summary_en":"A Korean pharmacy-law amendment restricting cross-employment between pharmacists and traditional-medicine pharmacists passed the National Assembly Health and Welfare Committee; professional disputes and further legislative review remain."},
+    {"topic":"전담간호사 자격시험 도입을 둘러싼 의료계 우려","domain":"clinical","significance":"medium","article_count":2,"avg_importance":null,"key_articles":[{"title":"PA 간호사 자격시험 시기상조…병원계 반발","importance":47,"url":"https://www.dailymedi.com/news/news_view.php?wr_id=943402"}],"summary_kr":"병원계는 진료지원(PA) 간호사 제도가 시행된 지 얼마 되지 않은 상황에서 자격시험을 도입하면 인력 수급과 진료체계에 혼란을 줄 수 있다며 신중한 재검토를 요구했다.","summary_en":"Hospital groups argue that introducing a qualifying examination for physician-assistant nurses may be premature and could disrupt staffing and care delivery; they call for cautious review."},
+    {"topic":"아이덴젤트의 미국 FDA 상호교환성 승인","domain":"drug","significance":"medium","article_count":1,"avg_importance":55,"key_articles":[{"title":"셀트리온 ‘아이덴젤트’, 美 FDA 상호교환성 승인 확보","importance":55,"url":"https://www.hkn24.com/news/articleView.html?idxno=351875"}],"summary_kr":"헬스코리아뉴스 보도에 따르면 셀트리온의 아일리아 바이오시밀러 아이덴젤트가 미국 FDA 상호교환성 승인을 확보해 현지 출시를 준비하고 있다.","summary_en":"A Korean report says Celltrion's Eylea biosimilar Eydenzelt secured U.S. FDA interchangeability approval ahead of its planned market launch."},
+    {"topic":"국제 약가 정책 논의와 스위스의 개혁 검토","domain":"policy","significance":"medium","article_count":3,"avg_importance":null,"key_articles":[],"summary_kr":"분석 클러스터에는 미국의 압박을 배경으로 스위스가 의약품 가격 정책 선택지를 검토하거나 개혁을 늦춘다는 제목의 보도가 포함됐다. 해당 기사 URL이 Google News 중간 주소로만 제공되어 출처 원문과 세부 내용은 확인되지 않았다.","summary_en":"The cluster includes reports describing Swiss consideration or delay of drug-pricing reforms amid U.S. pressure. Publisher pages and details could not be verified from the available Google News intermediary URLs."},
+    {"topic":"다국어 의약산업·의료 보도","domain":"global","significance":"low","article_count":2,"avg_importance":null,"key_articles":[],"summary_kr":"스페인어권 검색 결과에서 제약산업의 의료 영향력과 응급상황 의약품 공급망을 다룬 기사 두 건이 묶였다. 제공된 링크는 Google News 중간 주소여서 원문 검증은 미완료다.","summary_en":"Two Spanish-language results concern pharmaceutical-industry influence on medicine and pharmacy support during emergencies; the publisher URLs remain unverified."},
+    {"topic":"신약·약가 등 글로벌 기사 클러스터","domain":"global","significance":"low","article_count":2,"avg_importance":null,"key_articles":[],"summary_kr":"수면 신약 및 약물 재창출 시장 관련 결과가 한 클러스터로 묶였으나, 키워드 기반 자동 클러스터링 결과이며 기사 간 실질적 연관성은 제한적일 수 있다. 원문 URL 확인이 필요하다.","summary_en":"The automated keyword cluster groups a sleep-drug story with a drug-repurposing market item; their substantive connection may be weak and original publisher URLs need verification."}
+  ],
+  "cross_language_issues": [
+    {"keyword":"바이오시밀러","kr_count":1,"en_count":1,"significance":"low"},
+    {"keyword":"특허","kr_count":1,"en_count":1,"significance":"low"},
+    {"keyword":"허가","kr_count":3,"en_count":7,"significance":"medium"},
+    {"keyword":"임상","kr_count":4,"en_count":6,"significance":"medium"},
+    {"keyword":"약가","kr_count":12,"en_count":3,"significance":"high"}
+  ],
+  "notable_absences": [],
+  "trend_shift": {"from_yesterday": [], "changes": []},
+  "connections": ["국내 약가 인하 논의와 국제 약가정책 이슈가 동시에 관찰됐으나, 원문 검증이 필요한 Google News 중간 링크가 포함됨."],
+  "data_quality": {"analysis_ready_clusters":7,"uncategorized_articles":10,"direct_publisher_urls_available_for_cluster_articles":8,"google_news_intermediary_urls_unresolved":28,"article_page_timestamps_and_bodies_verified":false,"note":"현재 실행 시각 기준 Google News 요청이 HTTP 429를 반환해 중간 URL을 해석할 수 없었다. 기사 카드의 시간/snippet은 페이지 검증값이 아니다. 직접 publisher URL과 확인되지 않은 시간·본문 요약을 꾸며내지 않기 위해 해당 항목을 제외/표시했다."},
+  "generated_at": "2026-12-08T07:30:00+09:00"
+}
