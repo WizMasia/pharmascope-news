@@ -514,8 +514,8 @@
       "cluster_id": 3,
       "size": 3,
       "keywords": [
-        "pricing",
         "drug",
+        "pricing",
         "switzerland",
         "amid"
       ],
@@ -559,8 +559,8 @@
       "cluster_id": 4,
       "size": 2,
       "keywords": [
-        "farmac",
-        "utica"
+        "utica",
+        "farmac"
       ],
       "articles": [
         {
@@ -591,8 +591,8 @@
       "cluster_id": 5,
       "size": 2,
       "keywords": [
-        "자격시험",
-        "병원계"
+        "병원계",
+        "자격시험"
       ],
       "articles": [
         {
@@ -624,8 +624,8 @@
       "size": 2,
       "keywords": [
         "통과",
-        "교차고용",
-        "복지위"
+        "복지위",
+        "교차고용"
       ],
       "articles": [
         {
@@ -656,8 +656,8 @@
       "cluster_id": 7,
       "size": 2,
       "keywords": [
-        "com",
-        "drug"
+        "drug",
+        "com"
       ],
       "articles": [
         {
