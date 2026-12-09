@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-10",
+  "window": "2026-12-10 06:30:00–2026-12-11 06:29:59 KST",
+  "total_articles": 390,
+  "language_breakdown": {
+    "korean": 185,
+    "english": 120,
+    "multilingual": 85
+  },
+  "issues": [
+    {
+      "topic": "미국 MFN 약가 정책과 글로벌 시장 접근",
+      "domain": "policy",
+      "significance": "high",
+      "article_count": 0,
+      "avg_importance": 0,
+      "key_articles": [],
+      "summary_kr": "미국의 최혜국(MFN) 약가 정책이 국제 가격 기준과 의약품 시장 접근에 미칠 영향이 주요 영어권 보도·분석 주제로 포착됐다.",
+      "summary_en": "Coverage focuses on how U.S. most-favored-nation drug-pricing policy could affect international benchmarks and market access.",
+      "insight_kr": "국내 약가·급여 제도에도 해외 참조가격 및 기업의 출시 전략 변화가 파급될 수 있어 구체적인 시행안과 협상 구조 확인이 중요하다."
+    },
+    {
+      "topic": "미국의 대중국 투자 규제와 제약·바이오 업계",
+      "domain": "industry",
+      "significance": "medium",
+      "article_count": 0,
+      "avg_importance": 0,
+      "key_articles": [],
+      "summary_kr": "제약·바이오 단체들이 미국 행정부의 대중국 투자 규제를 좁혀 달라고 요구하는 흐름이 확인됐다.",
+      "summary_en": "Pharma and biotech groups are urging the U.S. administration to narrow restrictions on China-related investment.",
+      "insight_kr": "규제 범위가 연구협력·자본조달·공급망에 미치는 영향을 살펴봐야 하며, 기사 원문에서 제안된 예외와 규제 대상의 경계를 확인할 필요가 있다."
+    },
+    {
+      "topic": "국내 전문약사 제도·의약품 급여와 제약시장 동향",
+      "domain": "industry",
+      "significance": "medium",
+      "article_count": 3,
+      "avg_importance": 53,
+      "key_articles": [
+        {
+          "title": "베링거가 넓히는 '오페브' 급여시장…제네릭도 올라탄다",
+          "importance": 51,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81545"
+        },
+        {
+          "title": "지역 약국 전문약사 내년 첫 시험 불투명…수련기관 지정 '발목'",
+          "importance": 56,
+          "url": "https://www.dailypharm.com/user/news/345539"
+        },
+        {
+          "title": "반도체 독주에 제약바이오 떠난 개미들…거래대금 59조 뚝",
+          "importance": 51,
+          "url": "https://www.dailypharm.com/user/news/345462"
+        }
+      ],
+      "summary_kr": "국내 보도에서는 지역약국 전문약사 첫 시험의 불확실성, 의약품 급여시장 및 제약사 영업·투자 환경이 다뤄졌다.",
+      "summary_en": "Korean coverage highlights uncertainty around the first community-pharmacist specialist exam, reimbursement markets, and pharmaceutical business conditions.",
+      "insight_kr": "전문약사 수련기관 지정 지연은 시험 일정과 제도 안착에 영향을 줄 수 있고, 급여 확대는 오리지널·제네릭 간 시장 경쟁을 바꿀 수 있다."
+    },
+    {
+      "topic": "허가·임상·약가 관련 한영 공통 관심",
+      "domain": "global",
+      "significance": "medium",
+      "article_count": 0,
+      "avg_importance": 0,
+      "key_articles": [],
+      "summary_kr": "수집 기사 키워드에서는 허가(한국 20·영어 3), 임상(2·1), 약가(8·4)가 한영 공통 이슈 후보로 나타났다.",
+      "summary_en": "Approval, clinical development, and pricing appear in both Korean and English coverage, with approval and pricing most prominent in the collected keyword counts.",
+      "insight_kr": "키워드 빈도는 기사 간 동일 사건을 뜻하지 않으므로 개별 원문 확인 후 국가별 규제·급여 맥락을 비교해야 한다."
+    }
+  ],
+  "cross_language_issues": [
+    {
+      "keyword": "허가",
+      "kr_count": 20,
+      "en_count": 3
+    },
+    {
+      "keyword": "임상",
+      "kr_count": 2,
+      "en_count": 1
+    },
+    {
+      "keyword": "약가",
+      "kr_count": 8,
+      "en_count": 4
+    }
+  ],
+  "notable_absences": [],
+  "trend_shift": {
+    "from_yesterday": [],
+    "changes": []
+  },
+  "connections": [
+    "국내 약가·급여 동향과 미국 MFN 약가 논의를 병렬적으로 관찰할 수 있으나, 동일 정책 이슈로 단정하지 않는다."
+  ],
+  "data_quality": {
+    "analysis_ready_clusters": 2,
+    "uncategorized_articles": 10,
+    "direct_publisher_urls_only": true,
+    "google_news_intermediary_urls_excluded": true,
+    "article_page_timestamps_and_bodies_verified": false,
+    "note": "현재 분석은 이미 생성된 수집 데이터에 기반함. 페이지 메타·본문을 별도 검증하지 않았으며 Google News 중간 URL은 기사 링크로 제외함."
+  },
+  "generated_at": "2026-12-10T07:30:00+09:00"
+}

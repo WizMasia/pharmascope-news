@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-10",
+  "total": 390,
+  "version": 1,
+  "generated_at": "2026-12-10T06:30:44.751933+09:00",
+  "korean": {
+    "total": 185,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 21,
+      "의약단체": 18,
+      "의약관련정부기관": 25,
+      "의료현장": 14,
+      "약국·약사": 4,
+      "의료정책·인력": 25,
+      "전통의학": 3,
+      "감염·보건": 25
+    },
+    "top_articles": [
+      {
+        "title": "지역 약국 전문약사 내년 첫 시험 불투명…수련기관 지정 '발목'",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+10 | 순위:104위+2",
+        "snippet": "내년 첫 시행을 앞둔 지역 약국 통합약물관리 전문약사 자격시험의 정상 추진 여부가 불투명하다는 우려가 제기되고 있다. 수련교육 개시를 위한 필수 절차인 보건복지부의 수련교육기관 지정이 보류되면서 이달 중 최종 지정이 마무리되지 않을 경우 내년 첫 시험 시행 자체가 어려워질 수 있다는 전망이다. 지역 약국 약사를 대상으로 한 통합약물관리 전문약사 제도는 지난",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.dailypharm.com/user/news/345539"
+      },
+      {
+        "title": "일동제약, 전문약&#183;일반약 영업 통합…마케팅도 일원화",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:1일+10 | 키워드+20 | 순위:22위+2",
+        "snippet": "일동제약이 전문의약품(ETC)과 일반의약품(OTC) 중심의 사업 조직을 영업과 마케팅 기능별로 재편했다. 기존 두 부문에 각각 속해 있던 영업 조직과 마케팅 조직을 신설된 총괄영업부문과 마케팅본부로 통합했다. 일동제약은 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.dailypharm.com/user/news/345489"
+      },
+      {
+        "title": "베링거가 넓히는 '오페브' 급여시장…제네릭도 올라탄다",
+        "source": "히트뉴스",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:5시간+20 | 키워드+5 | 순위:123위+2",
+        "snippet": "[히트뉴스=이현주 기자] 한국베링거인겔하임의 폐섬유증 치료제 '오페브'(성분 닌테다닙)가 특발성 폐섬유증(IPF)에 대한 건강보험 급여 확대를 앞둔 가운데 후발 제약사들도 적응증 추가를 위한 허가 변경을 진행하고 있다.",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81545"
+      },
+      {
+        "title": "반도체 독주에 제약바이오 떠난 개미들…거래대금 59조 뚝",
+        "source": "데일리팜",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+5 | 순위:107위+2",
+        "snippet": "SK하이닉스‧삼성전자 등 반도체주를 중심으로 국내 증시가 기록적인 활황을 보인 가운데 제약바이오‧헬스케어주에 대한 개인투자자들의 관심은 오히려 줄어든 것으로 나타났다. 올해 들어 개인투자자의 제약바이오‧헬스케어주 거래대금은 전년동기 대비 59조원 넘게 감소했다. 또한 전체 증시에서 차지하는 거래 비중은 최근 5년 중 가장 낮았다. 지난해 제약바이오주를 4조",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.dailypharm.com/user/news/345462"
+      },
+      {
+        "title": "전담간호사 국가자격, 병원&#183;의사는 보류 간호협회는 즉시 의결 현장 간호사 86.6%는 합의 먼저",
+        "source": "seoulilbo.co.kr",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:seoulilbo.co.kr+10 | 최신:1일+10 | 키워드+25 | 순위:81위+2",
+        "snippet": "전담간호사 국가자격을 신설하는 간호법 개정안이 7일 국회 보건복지위원회 전체회의 안건에 오르자 의료계와 간호협회가 하루 차이로 엇갈린 성명을 냈다. 대한병원협회와 대한의사협회, 사립대학교의료원협의회, 대한사립대학병원협회, 대한중소병원협회, 대한수련병원협의회 등 6개 단체는 7일 공동성명에서 의결 보류와 재검토를 요청했다. 진료지원 제도가 8월 11일 시행됐",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.seoulilbo.co.kr/news/articleView.html?idxno=22691"
+      },
+      {
+        "title": "복지위 통과 교차고용 금지법, 씁쓸한 뒷맛…법사위 험로 예고",
+        "source": "데일리팜",
+        "importance": 44,
+        "stars": "⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:1일+10 | 키워드+5 | 순위:17위+5",
+        "snippet": "약사와 한약사 간 교차고용을 금지하는 약사법 일부개정법률안이 7일 국회 보건복지위원회 전체회의를 통과했지만 입법 과정의 정당성과 법리적 완결성, 부대의견 실효성을 놓고 씁쓸한 뒷맛을 남겼다. 수십 년간 이어진 직역 갈등의 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.dailypharm.com/user/news/345464"
+      },
+      {
+        "title": "의사 대신할 '전담간호사' 국가자격제 시동…의료계 내홍 심해질까",
+        "source": "머니투데이 on MSN",
+        "importance": 42,
+        "stars": "⭐⭐",
+        "evidence": "출처:머니투데이 on MSN+10 | 최신:1일+10 | 키워드+20 | 순위:80위+2",
+        "snippet": "의사의 업무 일부를 대신해온 'PA(진료지원)간호사'의 명칭과 자격을 법제화하려는 '간호법 일부개정법률안'이 입법에 속도를 내는 가운데, 의료계의 내홍이 예고된다. 간호사들은 PA간호사 국가 양성 시스템을 구축해야 한단 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%98%EC%82%AC-%EB%8C%80%EC%8B%A0%ED%95%A0-%EC%A0%84%EB%8B%B4%EA%B0%84%ED%98%B8%EC%82%AC-%EA%B5%AD%EA%B0%80%EC%9E%90%EA%B2%A9%EC%A0%9C-%EC%8B%9C%EB%8F%99-%EC%9D%98%EB%A3%8C%EA%B3%84-%EB%82%B4%ED%99%8D-%EC%8B%AC%ED%95%B4%EC%A7%88%EA%B9%8C/ar-AA2j5EcQ?ocid=BingNewsVerp"
+      },
+      {
+        "title": "대한종합병원협회 PA간호사 국가자격증 도입 반대",
+        "source": "뉴시스 on MSN",
+        "importance": 42,
+        "stars": "⭐⭐",
+        "evidence": "출처:뉴시스 on MSN+10 | 최신:1일+10 | 키워드+20 | 순위:82위+2",
+        "snippet": "대한종합병원협회가 진료지원간호사(PA간호사)의 별도 국가자격증 도입 움직임에 대해 지역&#183;필수의료 인력난을 가중시킬 수 있다며 반대 입장을 밝혔다. 협회는 8일 성명서를 통해 &quot;진료지원간호사의 법적 지위 보장과 전문성 강화라는 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.msn.com/ko-kr/news/other/%EB%8C%80%ED%95%9C%EC%A2%85%ED%95%A9%EB%B3%91%EC%9B%90%ED%98%91%ED%9A%8C-pa%EA%B0%84%ED%98%B8%EC%82%AC-%EA%B5%AD%EA%B0%80%EC%9E%90%EA%B2%A9%EC%A6%9D-%EB%8F%84%EC%9E%85-%EB%B0%98%EB%8C%80/ar-AA2j5bf5?ocid=BingNewsVerp"
+      },
+      {
+        "title": "대구 필수의료 전공의 지원율 31.7%…정원 늘려도 의사 못 구한다",
+        "source": "글로벌이코노믹 on MSN",
+        "importance": 42,
+        "stars": "⭐⭐",
+        "evidence": "출처:글로벌이코노믹 on MSN+10 | 최신:1일+10 | 키워드+20 | 순위:84위+2",
+        "snippet": "대구지역 수련병원들이 내년 상반기 주요 필수진료과 전공의 123명을 모집했지만 지원자는 39명에 그쳤다.지역 의료인력을 확보하기 위해 정부가 비수도권 전공의 배정 비중을 확대했지만 수도권과 특정 진료과로의 인력 쏠림은 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.msn.com/ko-kr/news/other/%EB%8C%80%EA%B5%AC-%ED%95%84%EC%88%98%EC%9D%98%EB%A3%8C-%EC%A0%84%EA%B3%B5%EC%9D%98-%EC%A7%80%EC%9B%90%EC%9C%A8-317-%EC%A0%95%EC%9B%90-%EB%8A%98%EB%A0%A4%EB%8F%84-%EC%9D%98%EC%82%AC-%EB%AA%BB-%EA%B5%AC%ED%95%9C%EB%8B%A4/ar-AA2j4Dyd?ocid=BingNewsVerp"
+      },
+      {
+        "title": "일동제약, 전문약&#183;일반약 영업조직 통합 … 영업-마케팅 분리 개편",
+        "source": "뉴데일리 경제",
+        "importance": 42,
+        "stars": "⭐⭐",
+        "evidence": "출처:뉴데일리 경제+10 | 최신:1일+10 | 키워드+20 | 순위:23위+2",
+        "snippet": "일동제약이 전문의약품(ETC)과 일반의약품(OTC)으로 나뉘어 있던 영업&#183;마케팅조직을 기능 중심으로 통합 개편했다. 기존 사업 부문별 조직운영체계에서 벗어나 영업과 마케팅을 각각 총괄하는 조직을 신설해 운영효율성과 전문성을 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850148.html"
+      }
+    ],
+    "top_keywords": [
+      [
+        "허가",
+        20
+      ],
+      [
+        "신약",
+        16
+      ],
+      [
+        "항암",
+        11
+      ],
+      [
+        "식약처",
+        9
+      ],
+      [
+        "약가",
+        8
+      ],
+      [
+        "급여",
+        5
+      ],
+      [
+        "심사",
+        4
+      ],
+      [
+        "제네릭",
+        3
+      ],
+      [
+        "수출",
+        3
+      ],
+      [
+        "비만",
+        2
+      ],
+      [
+        "임상",
+        2
+      ],
+      [
+        "FDA",
+        2
+      ],
+      [
+        "마운자로",
+        1
+      ],
+      [
+        "한약",
+        1
+      ],
+      [
+        "R&D",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "데일리팜",
+        4
+      ],
+      [
+        "뉴데일리 경제",
+        2
+      ],
+      [
+        "머니투데이 on MSN",
+        2
+      ],
+      [
+        "서울경제TV SEN on MSN",
+        2
+      ],
+      [
+        "히트뉴스",
+        1
+      ],
+      [
+        "e-science",
+        1
+      ],
+      [
+        "미디어펜 on MSN",
+        1
+      ],
+      [
+        "소비자경제",
+        1
+      ],
+      [
+        "재경일보",
+        1
+      ],
+      [
+        "메디칼업저버",
+        1
+      ],
+      [
+        "의학신문",
+        1
+      ],
+      [
+        "청년의사",
+        1
+      ],
+      [
+        "seoulilbo.co.kr",
+        1
+      ],
+      [
+        "뉴시스 on MSN",
+        1
+      ],
+      [
+        "글로벌이코노믹 on MSN",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 120,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 18,
+      "Traditional & Complementary Medicine": 2
+    },
+    "top_articles": [
+      {
+        "title": "As drug prices spiral higher, patients face sobering choices - NPR",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 10:00:00 GMT+5 | 키워드+30 | 순위:271위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5vbGdsODh2bmZBZ2psOThxZzZHQ0EzSkZNeXJxZnVJdWU2OWEzcnRJS3E3YmkwblpVdHpNUFdDaTV3cFdwZFlUQU03ajZxeGIwOVFWNzBHaE5yeFJySWM2c3piNDJIWEtsT2otcHFR?o",
+        "published_time": "Wed, 09 Dec 2026 10:00:00 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 10:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vbGdsODh2bmZBZ2psOThxZzZHQ0EzSkZNeXJxZnVJdWU2OWEzcnRJS3E3YmkwblpVdHpNUFdDaTV3cFdwZFlUQU03ajZxeGIwOVFWNzBHaE5yeFJySWM2c3piNDJIWEtsT2otcHFR?oc=5"
+      },
+      {
+        "title": "Brave New World: How MFN Can Reshape Global Drug Pricing and Market Access - PharmExec.com",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 16:07:17 GMT+5 | 키워드+30 | 순위:273위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNam9SM1FCV2FyaGtLbFdpbi1WNzNrdVNqbUswcFhncHZrV0g0UVdHemRubUZveXR1RFZzclZUUFZXOGdkUnB1ZURzWWVEX0N3bm4yNlhfV0ZZRHpqcGFpYy1Jd3g0UTdia2cwZVJSbU",
+        "published_time": "Wed, 09 Dec 2026 16:07:17 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 16:07:17 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNam9SM1FCV2FyaGtLbFdpbi1WNzNrdVNqbUswcFhncHZrV0g0UVdHemRubUZveXR1RFZzclZUUFZXOGdkUnB1ZURzWWVEX0N3bm4yNlhfV0ZZRHpqcGFpYy1Jd3g0UTdia2cwZVJSbUFmN1MxZG1Dc0ExWTZfS19lcmN1ZkRvczk5UmhiV1h0YVFlbDFwaDZIR25ObU16YU0xaU01blhEQQ?oc=5"
+      },
+      {
+        "title": "New Drug Review: Weekly Insulin Icodec-abae for Type 2 Diabetes Management - Drug Topics",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 19:00:00 GMT+5 | 키워드+30 | 순위:274위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRnV5VGpVNm5EbGxiSmtvSDU2ODcxQUpacmdOS1d3cGV1emlEOXRpNHhBVUxLUlUzaEg0em5wVGg4MjA3ekhvRzcycGkxZFBqcEhSWFlKSW5LclZvRHctUFF0VlRZMEJtOTNuSGJHUG",
+        "published_time": "Wed, 09 Dec 2026 19:00:00 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 19:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRnV5VGpVNm5EbGxiSmtvSDU2ODcxQUpacmdOS1d3cGV1emlEOXRpNHhBVUxLUlUzaEg0em5wVGg4MjA3ekhvRzcycGkxZFBqcEhSWFlKSW5LclZvRHctUFF0VlRZMEJtOTNuSGJHUGdLSlpGSTFMZ1c0RHdLdXJ4Rk5STjkyd2I2aENibV84SURyalByZkNVZFpHenZGWWRtajdGMlZHZlQ?oc=5"
+      },
+      {
+        "title": "New study reveals how heart disease drug improves heart muscle function within 12 weeks - Radcliffe Department of Medicine",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 13:34:31 GMT+5 | 키워드+30 | 순위:275위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlUyejA2TlhzV2N5eUR6MkZ4UGRsMTBPSW1WclBCQ0FCanlhX2pLeFZmSWRGdTFTQ212V2dMLWlBclpGZUVoX2pCRTVXR1d5V3RBZkgteFRXVWlKSHN0ZGI5UHFvUEtXcUxTWkc2cj",
+        "published_time": "Wed, 09 Dec 2026 13:34:31 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 13:34:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlUyejA2TlhzV2N5eUR6MkZ4UGRsMTBPSW1WclBCQ0FCanlhX2pLeFZmSWRGdTFTQ212V2dMLWlBclpGZUVoX2pCRTVXR1d5V3RBZkgteFRXVWlKSHN0ZGI5UHFvUEtXcUxTWkc2cjI2Zk5BRWVyVTZOVHlxYlpPY3Z1bGJqV1ZFc0pnaHowdmM4WVFONUtZVnh6akpVWnRBT1dsRnN4Y1FudmJiaTMzVEtQTjd5V0FH?oc=5"
+      },
+      {
+        "title": "Jordan Advances Regulatory Reliance Framework to Accelerate Drug Approvals - Fana News -",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 16:57:02 GMT+5 | 키워드+30 | 순위:277위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxONTFyQnplSkxWZzVrUUVCS09YYmY1ejdZMDRKdnpEMWNPMkhYZ2JMU1pZSU9lQlVHdndURXNQWWRJMnkzS0thTVRxY05jV01NMl9CM3EyUzlMcmpJaEhRb0dvMTMxYldEZEtXNk5hSD",
+        "published_time": "Wed, 09 Dec 2026 16:57:02 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 16:57:02 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONTFyQnplSkxWZzVrUUVCS09YYmY1ejdZMDRKdnpEMWNPMkhYZ2JMU1pZSU9lQlVHdndURXNQWWRJMnkzS0thTVRxY05jV01NMl9CM3EyUzlMcmpJaEhRb0dvMTMxYldEZEtXNk5hSDNMT1ZrZDdIcEUtWXhGWWF3UnNhSnk0WDhkT1B6ak5TTFBiYkFBNWl6b2J1M3ozXzc0VGJqY0FMSmkyNEo3NVpnR1Jn?oc=5"
+      },
+      {
+        "title": "New Insomnia Drug Dayvigo Targets Wakefulness Signals in South Korea - 조선일보",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 15:37:20 GMT+5 | 키워드+30 | 순위:280위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3JiY2FRZDRyQjhoc2tpZzhVRzhiSjN4NmV4STBhcWhYQnFKdkFRX0dITGR6TXZmeV9nLUY1VG9TdVRycXZTWEl1ZHVkTjN1LWRXWjU1SmtRV1pLWnAyWkZBbXdUS0wzbU16QkFGZD",
+        "published_time": "Wed, 09 Dec 2026 15:37:20 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 15:37:20 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3JiY2FRZDRyQjhoc2tpZzhVRzhiSjN4NmV4STBhcWhYQnFKdkFRX0dITGR6TXZmeV9nLUY1VG9TdVRycXZTWEl1ZHVkTjN1LWRXWjU1SmtRV1pLWnAyWkZBbXdUS0wzbU16QkFGZDNEYmNrVDkzdzhvN3pWZS1UNTU4b2lQQVRn?oc=5"
+      },
+      {
+        "title": "IBM Supports Wellcome Leap’s $40mn Quantum Drug Research Program - Quantum Zeitgeist",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 15:46:24 GMT+5 | 키워드+30 | 순위:281위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFB3YjVLVG9KRDRtVjA0WVptT0doVkRhdHAtN2UyLW9jZGJHTW8wZkgwbFlRSEc5SkhGdDA4dVhWZmRpbjVtMTBWMVlmUU5QLVFKQmRmRWE0UURlejRCbGpnWVFsbkdZVC1kRHNxSGpoSH",
+        "published_time": "Wed, 09 Dec 2026 15:46:24 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 15:46:24 GMT",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3YjVLVG9KRDRtVjA0WVptT0doVkRhdHAtN2UyLW9jZGJHTW8wZkgwbFlRSEc5SkhGdDA4dVhWZmRpbjVtMTBWMVlmUU5QLVFKQmRmRWE0UURlejRCbGpnWVFsbkdZVC1kRHNxSGpoSHBldHlQamR3?oc=5"
+      },
+      {
+        "title": "How biomarkers are reshaping precision medicine and drug development - News-Medical",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 11:45:00 GMT+5 | 키워드+30 | 순위:289위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPeGZIX0Q5dF9TNEVkUmdHQ01CSUczajhZVVNrNlpUX19vVi01cEtmRV91VXNJb3hKOG9qR0I0TFk3NS0tSzVRanY0YmJXRVpvWFFmT0RKTFFzNFNIVU9FX01EZ1VJVzdJM2YwaGhFWm",
+        "published_time": "Wed, 09 Dec 2026 11:45:00 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 11:45:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeGZIX0Q5dF9TNEVkUmdHQ01CSUczajhZVVNrNlpUX19vVi01cEtmRV91VXNJb3hKOG9qR0I0TFk3NS0tSzVRanY0YmJXRVpvWFFmT0RKTFFzNFNIVU9FX01EZ1VJVzdJM2YwaGhFWmpXd2FWZTJOeVFvUUwwd0xNUFVtTTdYcF9qdjEybnRMVWlFdVgyWkU2VFZhdDA0aWhseGtzTnllVGdvUU5tLUZhMFhveXFCRW8?oc=5"
+      },
+      {
+        "title": "Novartis CEO says deaths in CAR-T trials unlikely due to drug manufacturing process - STAT",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 18:56:35 GMT+5 | 키워드+30 | 순위:290위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQRlRPQm9FbDBlSEgxSWVsWU1PZzk2OC13MXE4OUMyYlFnQXJPV3hOSkQ1T0NZelRMQndXWVFielJQbFhWbm1WTHlydU82S3N4ZEh6S2loVjA4R01FQUJuUFBTLURFX3E5RHBFMU9RTV",
+        "published_time": "Wed, 09 Dec 2026 18:56:35 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 18:56:35 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRlRPQm9FbDBlSEgxSWVsWU1PZzk2OC13MXE4OUMyYlFnQXJPV3hOSkQ1T0NZelRMQndXWVFielJQbFhWbm1WTHlydU82S3N4ZEh6S2loVjA4R01FQUJuUFBTLURFX3E5RHBFMU9RTV9FakdVdjZ3N1E1VXpaeFpkeTl1ODVxUQ?oc=5"
+      },
+      {
+        "title": "ABBV vs. JNJ: Which Drugmaker Has the Edge Heading Into 2027? - The Globe and Mail",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 16:46:27 GMT+5 | 키워드+30 | 순위:296위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQTVsX2VuMkM1NTlqbF9GTFlwaTJ6ckdwNEJDMlFKNFpNejQtR0U3NThDV1dUWXAzQ2VrVXpqdW9GVXlvMXBsSE0tRXpTdnBwY1NMRlkyVWlXVWVzZTE4WS03cGdrM3ZocUg4bk9pV3",
+        "published_time": "Wed, 09 Dec 2026 16:46:27 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 16:46:27 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQTVsX2VuMkM1NTlqbF9GTFlwaTJ6ckdwNEJDMlFKNFpNejQtR0U3NThDV1dUWXAzQ2VrVXpqdW9GVXlvMXBsSE0tRXpTdnBwY1NMRlkyVWlXVWVzZTE4WS03cGdrM3ZocUg4bk9pV3ZrV1k4clZ0NWNiaDdjUkM4ZlN6cmVRVG45MnhkX1hacGpnN1RNdzFiMUh5Sk9jd19CNlFJOEViMHpTN1Q2NFJXRUJrX2JVdTFFY2djRklNSHktZXZzYXAzOU5vemFUdWhGeS1aRFBqUzBldDg?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        8
+      ],
+      [
+        "regulation",
+        6
+      ],
+      [
+        "pricing",
+        4
+      ],
+      [
+        "GLP-1",
+        3
+      ],
+      [
+        "approval",
+        3
+      ],
+      [
+        "manufacturing",
+        3
+      ],
+      [
+        "obesity",
+        2
+      ],
+      [
+        "shortage",
+        2
+      ],
+      [
+        "biosimilar",
+        2
+      ],
+      [
+        "clinical trial",
+        1
+      ],
+      [
+        "inspection",
+        1
+      ],
+      [
+        "patent",
+        1
+      ],
+      [
+        "quality",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 85,
+    "languages": {
+      "French / 프랑스어": 9,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 7,
+      "Portuguese / 포르투갈어": 0,
+      "Dutch / 네덜란드어": 5,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 1,
+      "Turkish / 터키어": 6,
+      "Russian / 러시아어": 10,
+      "Japanese / 일본어": 0,
+      "Chinese Simplified / 중국어": 3,
+      "Chinese Traditional / 대만": 1,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 1,
+      "Indonesian / 인도네시아어": 10,
+      "Hindi / 힌디어": 4,
+      "Arabic / 아랍어": 6,
+      "Hebrew / 히브리어": 2,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "L'Europe renforce son industrie pharmaceutique pour réduire la dépendance aux fournisseurs externes - Demócrata",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 09:32:00 GMT+5 | 키워드+20 | 순위:10위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWFFoZUphbmV1eS13ekMwckNmM3V0bnM0MFBEVDZtOENnY0FEZ09BTWZUTS1VZzVUWERZMWZzNjMzQ0FzNDhwS0pJOGdFVGg1UGUzQmw0UDJmaWZsbDZMQ3Jic1lBOUplYzQ4TWV4N0",
+        "published_time": "Wed, 09 Dec 2026 09:32:00 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 09:32:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWFFoZUphbmV1eS13ekMwckNmM3V0bnM0MFBEVDZtOENnY0FEZ09BTWZUTS1VZzVUWERZMWZzNjMzQ0FzNDhwS0pJOGdFVGg1UGUzQmw0UDJmaWZsbDZMQ3Jic1lBOUplYzQ4TWV4N0ZQcnZ5SnBLNkd3TWc5M2JhcGNfanpSSjdYNjBoQ0c1M1BxS0NmRXJrTEs3djBpdnRZZUZLUnQ0LURycmVWT3dfLXQ5bVl0cWx3dDMxeGZtbm1WS256d2JuV9IByAFBVV95cUxPWFFoZUphbmV1eS13ekMwckNmM3V0bnM0MFBEVDZtOENnY0FEZ09BTWZUTS1VZzVUWERZMWZzNjMzQ0FzNDhwS0pJOGdFVGg1UGUzQmw0UDJmaWZsbDZMQ3Jic1lBOUplYzQ4TWV4N0ZQcnZ5SnBLNkd3TWc5M2JhcGNfanpSSjdYNjBoQ0c1M1BxS0NmRXJrTEs3djBpdnRZZUZLUnQ0LURycmVWT3dfLXQ5bVl0cWx3dDMxeGZtbm1WS256d2JuVw?oc=5"
+      },
+      {
+        "title": "博瑞医药(688166):自愿披露关于子公司获得二十碳五烯酸乙酯软胶囊药品注册证书 - 中财网",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 11:02:11 GMT+5 | 키워드+20 | 순위:6위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jY3VyWTZ6WGhyS2M0NzZZTHlQaENLUnA2ZmRtbWw3SGROZnFOWVJMMmozS2c0czEtN0hyZzBfdlRWdV9JeHdwbXFVRlB0S1FQS3B0QUNB?oc=5\" target=\"_blank\">博瑞医药(688166",
+        "published_time": "Wed, 09 Dec 2026 11:02:11 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 11:02:11 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jY3VyWTZ6WGhyS2M0NzZZTHlQaENLUnA2ZmRtbWw3SGROZnFOWVJMMmozS2c0czEtN0hyZzBfdlRWdV9JeHdwbXFVRlB0S1FQS3B0QUNB?oc=5"
+      },
+      {
+        "title": "إن تطبيق العلوم والتكنولوجيا في المعالجة العميقة للأعشاب الطبية يخلق سبل عيش مستدامة. - Vietnam.vn",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 11:08:39 GMT+5 | 키워드+20 | 순위:9위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQV3pLaVFDdi04VEJBQzdFQUNYaDA2OGl5RGM0MXV5T3M4dk1MOEdvTUZjUnpxdWpXa0tIZHhuVFBuTFRscVRBRzlvUDloejk3N0ZLTDhXaF9CNXJpOUtxQmp5WHhkbVpSd3dCS2FLcX",
+        "published_time": "Wed, 09 Dec 2026 11:08:39 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 11:08:39 GMT",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3pLaVFDdi04VEJBQzdFQUNYaDA2OGl5RGM0MXV5T3M4dk1MOEdvTUZjUnpxdWpXa0tIZHhuVFBuTFRscVRBRzlvUDloejk3N0ZLTDhXaF9CNXJpOUtxQmp5WHhkbVpSd3dCS2FLcXRnajJsbDZHdHBFMnhMSzdLLXVuajVYSWtTME1LeEJvcWVtOXFmNy03VDFSMjJ3dw?oc=5"
+      },
+      {
+        "title": "Hoàn thiện chính sách, tạo động lực phát triển Y dược cổ truyền Việt Nam - Sức Khỏe Cộng Đồng",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 10:00:04 GMT+5 | 키워드+30 | 순위:49위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRWhZaUJBU2d1MXMzMHlEOHYtQThBMXAwOFNhVjFwdGtyX1pXNkFlZlFzUTRiYWNRWGZadXE0NFFMZkdWS1AzR0dvbV8yVVZfamhTc1Q2cFp0dVZlSWdhY2YtcUE1czhYbno1NzVSY0",
+        "published_time": "Wed, 09 Dec 2026 10:00:04 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 10:00:04 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRWhZaUJBU2d1MXMzMHlEOHYtQThBMXAwOFNhVjFwdGtyX1pXNkFlZlFzUTRiYWNRWGZadXE0NFFMZkdWS1AzR0dvbV8yVVZfamhTc1Q2cFp0dVZlSWdhY2YtcUE1czhYbno1NzVSY0NMWHhvbGpEX3BpYjZ0a1lzY1NoU1Y5RVRjbmJ0clAyV0dpU1VRZWszNEdaX1VoMWs1OFBxNlFmRFN5b01fVFctRzhVeEtJZklfSEJ3N2RucEZWaHJZZ2ZaU2J1ZzJkd0FiZk9KLTR3S0V5QlhpM1lUOE16bw?oc=5"
+      },
+      {
+        "title": "Des médicaments achetés directement auprès des laboratoires : la nouvelle stratégie des géants pharmaceutiques américains - franceinfo",
+        "source": "",
+        "importance": 45,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 09 Dec 2026 08:07:28 GMT+5 | 키워드+20 | 순위:11위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxNUzJiek0zQVZxczJ0NUIwLTRDdXYyNkJzaXVRYUQ0YlZyRU1sWG9ZRUZUWEtSeURlM1BSN2ZHbVR3S3VCLUV3anlJb2hDVzgtcWN6VU5TUE56YkVua0tGb20yZ29RMHJBY0hWU3dieG",
+        "published_time": "Wed, 09 Dec 2026 08:07:28 GMT",
+        "modified_time": "",
+        "time": "Wed, 09 Dec 2026 08:07:28 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUzJiek0zQVZxczJ0NUIwLTRDdXYyNkJzaXVRYUQ0YlZyRU1sWG9ZRUZUWEtSeURlM1BSN2ZHbVR3S3VCLUV3anlJb2hDVzgtcWN6VU5TUE56YkVua0tGb20yZ29RMHJBY0hWU3dieGxqcWZKOUFWQ1REenN0RXVZZGczMmNBMTdhQ21WZEZQWXVDaUYxRUZCa0JVMC1LbW91ZG5hcEZ4eFp6NjhQc1dnUlUxWjl1emFTQU1RVlBnMWpMM3c3V3F3VGgtd0VzWmh3aXdtMnNBUHNJSGVMVEZaUDRYaGV6ZzhjZXNid2FYNGpIdzA4dnYwb0FEdHVEQVppMVhXR05EU1YxR2xucW92cC1YMFA1SlE?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}
