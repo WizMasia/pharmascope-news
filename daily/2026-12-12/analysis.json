@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-12",
+  "total_articles": 385,
+  "language_breakdown": {"korean": 127, "english": 133, "multilingual": 125},
+  "issues": [
+    {
+      "topic": "약가 재평가·양도양수 예외와 제약사 재무 부담",
+      "domain": "policy",
+      "significance": "high",
+      "article_count": 15,
+      "avg_importance": 48,
+      "key_articles": [
+        {"title": "약가인하 앞둔 제약사 신용도, '재무여력' 관건", "importance": 66, "url": "https://www.medipana.com/news/articleView.html?idxno=423987"},
+        {"title": "재평가 대상 의약품 양도양수 때 45% 아닌 단계적 약가 인하", "importance": 46, "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81595"}
+      ],
+      "summary_kr": "국내 보도는 재평가 대상 약제의 양도·양수 때 약가 인하율을 즉시 적용하지 않고 단계적으로 반영하는 예외와, 향후 약가 인하 누적에 따른 제약사별 현금창출력·재무여력 차이를 조명했다. 영문권에서도 pricing이 최다 키워드(15건)로 나타나 약가와 산업 투자 유인의 긴장이 공통 관심사다.",
+      "summary_en": "Korean coverage focused on transitional pricing treatment for transferred products under reassessment and the accumulating credit impact of price cuts. English-language results also showed pricing as the leading keyword, reflecting the tension between affordability and pharmaceutical investment incentives."
+    },
+    {
+      "topic": "식약처 허가·심사와 의약품 안전관리",
+      "domain": "regulatory",
+      "significance": "high",
+      "article_count": 18,
+      "avg_importance": 41,
+      "key_articles": [
+        {"title": "식약처, 임신중지의약품 허가…의료기관 안전관리", "importance": 32, "url": "http://www.jonghapnews.com/news/articleView.html?idxno=498154"},
+        {"title": "오유경 식약처장, 2027년 상반기 신약 단축심사 첫 허가", "importance": 42, "url": "https://news.jkn.co.kr/post/1155131"}
+      ],
+      "summary_kr": "국내 결과에서 허가가 상위 키워드(7건)였으며, 미프지미소정 품목허가와 의료기관 중심의 투약·이상사례 관리가 보도됐다. 신약 단축심사와 AI 활용 정책도 함께 언급됐지만, 수집 데이터의 일부 관련 기사는 Google News 중간 URL이어서 직접 원문 링크를 검증한 자료만 핵심 기사로 제시했다.",
+      "summary_en": "Approval was a prominent cross-language keyword. Korean reports highlighted approval of mifegymiso and a healthcare-facility-centered safety framework, alongside plans for faster new-drug review and AI use."
+    },
+    {
+      "topic": "중국의 임상시험 비중 확대와 글로벌 신약개발 경쟁",
+      "domain": "clinical",
+      "significance": "medium",
+      "article_count": 5,
+      "avg_importance": 65,
+      "key_articles": [
+        {"title": "[100세 과학] 글로벌 임상시험, 中 주도… 신약 개발도 美와 격차 줄어", "importance": 65, "url": "https://biz.chosun.com/science-chosun/bio/2026/12/11/BN5YHN2VDNEK5K5WXJ4FVRP7CI/"}
+      ],
+      "summary_kr": "조선비즈 보도는 글로벌 임상시험에서 중국 비중이 22.5%로 확대되고 북미·유럽을 앞선 흐름과 미국과의 신약개발 격차 축소를 전했다. 중국의 환자 규모와 병원 네트워크가 임상 수행 경쟁력으로 작용할 수 있어 국내 개발사의 지역·환자 모집 전략을 점검할 필요가 있다.",
+      "summary_en": "A Korean report described China's growing share of global clinical trials and narrowing drug-development gap with the US. Scale of patient populations and hospital networks may strengthen China's trial execution capabilities."
+    },
+    {
+      "topic": "약국 유통·비대면진료 시행을 앞둔 현장 운영 기준",
+      "domain": "policy",
+      "significance": "medium",
+      "article_count": 8,
+      "avg_importance": 53,
+      "key_articles": [
+        {"title": "[단독] 태전, 일반약 '픽업서비스' 일시 중단…약국 참여 방식 바꾼다", "importance": 58, "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551184"},
+        {"title": "비대면진료 시행 코앞인데…약국 현장엔 여전히 '물음표'", "importance": 48, "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551217"}
+      ],
+      "summary_kr": "태전그룹은 약국 주문 없이 의약품이 배송된 사례 등 유통질서 우려에 픽업서비스를 일시 중단하고 절차를 재정비한다. 비대면진료 제도화 전 처방전 전달, 조제 제한, 의약품 인도 확인, 배송 사고 책임 등 약국 실무 기준이 남은 과제로 제기됐다.",
+      "summary_en": "A pharmacy pickup service was paused for operational redesign amid concerns about pharmacy autonomy and medicine distribution. Pharmacies also report unresolved practical rules for prescriptions, dispensing, handoff verification, and delivery liability ahead of telemedicine implementation."
+    }
+  ],
+  "cross_language_issues": [
+    {"keyword": "약가/pricing", "kr_count": 6, "en_count": 15, "significance": "high"},
+    {"keyword": "허가/approval", "kr_count": 7, "en_count": 11, "significance": "high"},
+    {"keyword": "임상/clinical", "kr_count": 5, "en_count": 1, "significance": "medium"},
+    {"keyword": "특허/patent", "kr_count": 3, "en_count": 2, "significance": "low"}
+  ],
+  "notable_absences": ["수집된 클러스터에서 전통의학 관련 단일 핵심 이슈는 확인되지 않음", "중국어 간체 수집은 7건이며 언어별 커버리지에 한계가 있음"],
+  "trend_shift": {"from_yesterday": ["약가·급여 정책 변화와 제약산업 대응이 지속적으로 부각", "신약 허가 및 임상 성과 보도 지속"], "changes": ["약가 재평가 대상 품목의 양도·양수 처리와 제약사 신용도 영향이 구체적으로 부각", "약국 픽업·비대면진료의 현장 운영 문제가 부각"]},
+  "connections": ["약가 인하의 예측 가능성과 예외 규정은 제약사 재무 안정성 및 R&D 투자 여력과 연결됨", "허가·심사 단축은 안전관리·시판 후 감시와 함께 설계되어야 함", "임상시험 유치 경쟁은 환자 접근성·병원 네트워크·규제 효율과 연동됨"],
+  "generated_at": "2026-12-13T07:30:00+09:00"
+}

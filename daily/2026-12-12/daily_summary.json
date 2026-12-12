@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-12",
+  "total": 385,
+  "version": 1,
+  "generated_at": "2026-12-12T06:30:44.546225+09:00",
+  "korean": {
+    "total": 127,
+    "categories": {
+      "의약품": 21,
+      "의약산업": 24,
+      "의약정책": 8,
+      "의약단체": 8,
+      "의약관련정부기관": 8,
+      "의료현장": 15,
+      "약국·약사": 3,
+      "의료정책·인력": 13,
+      "전통의학": 3,
+      "감염·보건": 24
+    },
+    "top_articles": [
+      {
+        "title": "약가인하 앞둔 제약사 신용도, '재무여력' 관건",
+        "source": "메디파나 뉴스",
+        "importance": 66,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:5시간+20 | 키워드+20 | 순위:134위+2",
+        "snippet": "국내 주요 신용평가사가 내년 약가인하를 앞둔 제약업계 신용도 차별화 변수로 영업현금창출력과 재무여력 변화에 주목하고 있다. 약가인하가 단계적으로 적용돼 당장 내년 실적에 미치는 영향은 제한적일 것으로 예상되지만, 인하 영향이 누적되는 과정에서 업체별 수익성 방어와 투자부담 관리 역량에 따라 신용도가 차별화될 것이라는 분석이다. 한국신용평가는 11일 산업 전",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=423987"
+      },
+      {
+        "title": "[100세 과학] 글로벌 임상시험, 中 주도… 신약 개발도 美와 격차 줄어",
+        "source": "조선비즈",
+        "importance": 65,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:조선비즈+28 | 최신:12시간+15 | 키워드+20 | 순위:126위+2",
+        "snippet": "100세 과학 글로벌 임상시험, 中 주도 신약 개발도 美와 격차 줄어 22.5% 차지, 북미&#183;유럽은 각각 19%대 그쳐 2018년 8.3%에서 3배 가까이 증가 막대한 인구와 병원 네트워크가 무기 간질환처럼 아시아인 다발 ...",
+        "published_time": "12시간",
+        "modified_time": "",
+        "time": "12시간",
+        "url": "https://biz.chosun.com/science-chosun/bio/2026/12/11/BN5YHN2VDNEK5K5WXJ4FVRP7CI/"
+      },
+      {
+        "title": "[100세 과학] 글로벌 임상시험, 中 주도… 신약 개발도 美와 격차 줄어",
+        "source": "조선비즈",
+        "importance": 65,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:조선비즈+28 | 최신:12시간+15 | 키워드+20 | 순위:141위+2",
+        "snippet": "100세 과학 글로벌 임상시험, 中 주도 신약 개발도 美와 격차 줄어 22.5% 차지, 북미&#183;유럽은 각각 19%대 그쳐 2018년 8.3%에서 3배 가까이 증가 막대한 인구와 병원 네트워크가 무기 간질환처럼 아시아인 다발 ...",
+        "published_time": "12시간",
+        "modified_time": "",
+        "time": "12시간",
+        "url": "https://biz.chosun.com/science-chosun/bio/2026/12/11/BN5YHN2VDNEK5K5WXJ4FVRP7CI/"
+      },
+      {
+        "title": "[단독] 태전, 일반약 '픽업서비스' 일시 중단…약국 참여 방식 바꾼다",
+        "source": "약사공론",
+        "importance": 58,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:9시간+15 | 키워드+20 | 순위:18위+5",
+        "snippet": "일반의약품 픽업서비스를 둘러싸고 약국의 구매&#183;판매 자율권과 의약품 유통질서에 대한 우려가 제기된 가운데 태전그룹이 서비스 운영을 일시 중단하고 운영 절차 재정비에 나섰다. 특히 약국의 주문 없이 의약품이 배송된 일부 사례가 ...",
+        "published_time": "9시간",
+        "modified_time": "",
+        "time": "9시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551184"
+      },
+      {
+        "title": "미 FDA 승인 열흘 앞둔 한사 바이오파마, 독일 위탁공장 경고장에 발목 잡히나",
+        "source": "글로벌이코노믹 on MSN",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:글로벌이코노믹 on MSN+10 | 최신:5시간+20 | 키워드+20 | 순위:47위+2",
+        "snippet": "미국 식품의약국(FDA)의 최종 승인 결정을 열흘 앞둔 스웨덴 제약사 한사 바이오파마가 유럽 위탁생산 공장의 규제 변수라는 암초를 만났다. 미국의 제약&#183;바이오 전문매체 바이오스페이스는 12월 9일(현지시각) 미국 투자은행 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.msn.com/ko-kr/news/other/%EB%AF%B8-fda-%EC%8A%B9%EC%9D%B8-%EC%97%B4%ED%9D%98-%EC%95%9E%EB%91%94-%ED%95%9C%EC%82%AC-%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8C%8C%EB%A7%88-%EB%8F%85%EC%9D%BC-%EC%9C%84%ED%83%81%EA%B3%B5%EC%9E%A5-%EA%B2%BD%EA%B3%A0%EC%9E%A5%EC%97%90-%EB%B0%9C%EB%AA%A9-%EC%9E%A1%ED%9E%88%EB%82%98/ar-AA2jkFfa?ocid=BingNewsVerp"
+      },
+      {
+        "title": "법무법인 케이비(KB), 현직 병원장&#183;전문의 자문 연계 ‘의료분쟁센터’ 출범",
+        "source": "잡포스트",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:잡포스트+10 | 최신:11시간+15 | 키워드+25 | 순위:86위+2",
+        "snippet": "[잡포스트] 김현수 기자 = 법무법인 케이비(법무법인 KB)가 현직 병원장 및 전문의와의 자문 협력체계를 기반으로 의료사고와 의료분쟁에 대응하는 ‘의료분쟁센터’를 출범했다고 밝혔다. 법무법인 케이비는 지난 12월 1일 ...",
+        "published_time": "11시간",
+        "modified_time": "",
+        "time": "11시간",
+        "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244561"
+      },
+      {
+        "title": "매출 2000억 돌파 알리코제약…2027년은 수익성 승부",
+        "source": "데일리팜",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:11시간+15 | 키워드+10 | 순위:142위+2",
+        "snippet": "알리코제약이 2027년을 제2의 도약 원년으로 삼고 수익성 중심의 사업구조 재편에 나선다. 지난 9월 이항구&#183;김대훈 각자대표 체제로 전환한 알리코제약은 기존 전문의약품 사업의 경쟁력을 강화하는 동시에 신사업을 실질적인 수익원으로 육성한다는 전략이다. 자사 제조 및 고수익 품목 중심의 포트폴리오 재편과 생산시설 가동률 제고, 영업&#183;유통 비용",
+        "published_time": "11시간",
+        "modified_time": "",
+        "time": "11시간",
+        "url": "https://www.dailypharm.com/user/news/345629"
+      },
+      {
+        "title": "&quot;한의원도 검체검사 위탁 허용해야&quot;…건보 적용기준 마련 촉구",
+        "source": "약업닷컴",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:6시간+20 | 키워드+5 | 순위:72위+2",
+        "snippet": "한의협은 한의원이 의료법 제3조에 따른 의원급 의료기관이자 국민건강보험법 제42조에 따른 요양기관이며, 현행 ‘검체검사 위탁에 관한 기준’ 역시 검체검사 의뢰 주체를 요양기관으로 규정하고 있다고 강조했다.",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=13&amp;cat3=0&amp;nid=336511"
+      },
+      {
+        "title": "비대면진료 시행 코앞인데…약국 현장엔 여전히 '물음표'",
+        "source": "약사공론",
+        "importance": 48,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:9시간+15 | 키워드+10 | 순위:17위+5",
+        "snippet": "오는 24일 비대면진료 제도화를 앞두고 약국 현장에서는 처방전 전달 경로의 적법성부터 처방 제한 의약품의 조제, 약국 외 의약품 인도 대상자 확인, 배송 사고에 따른 책임 소재까지 구체적인 업무 기준 마련이 필요하다는 목소리가 나오고 있다.",
+        "published_time": "9시간",
+        "modified_time": "",
+        "time": "9시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551217"
+      },
+      {
+        "title": "‘빅5’ 제약사 매출 10兆 시대 코앞…“연구개발 투자로 질적 도약해야”",
+        "source": "조선비즈 on MSN",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:조선비즈 on MSN+10 | 최신:23시간+10 | 키워드+25 | 순위:136위+2",
+        "snippet": "국내 제약사 '빅5' 매출이 9조7000억원에 달하며, 연구개발 투자 확대 필요성이 제기됐다. 바이오 기업도 초격차 경쟁력 확보가 요구된다.",
+        "published_time": "23시간",
+        "modified_time": "",
+        "time": "23시간",
+        "url": "https://www.msn.com/ko-kr/news/other/%EB%B9%855-%EC%A0%9C%EC%95%BD%EC%82%AC-%EB%A7%A4%EC%B6%9C-10%E5%85%86-%EC%8B%9C%EB%8C%80-%EC%BD%94%EC%95%9E-%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C-%ED%88%AC%EC%9E%90%EB%A1%9C-%EC%A7%88%EC%A0%81-%EB%8F%84%EC%95%BD%ED%95%B4%EC%95%BC/ar-AA2jiFDb?ocid=BingNewsVerp"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        8
+      ],
+      [
+        "허가",
+        7
+      ],
+      [
+        "약가",
+        6
+      ],
+      [
+        "임상",
+        5
+      ],
+      [
+        "식약처",
+        5
+      ],
+      [
+        "심사",
+        4
+      ],
+      [
+        "특허",
+        3
+      ],
+      [
+        "비만",
+        2
+      ],
+      [
+        "항암",
+        2
+      ],
+      [
+        "FDA",
+        2
+      ],
+      [
+        "R&D",
+        2
+      ],
+      [
+        "마운자로",
+        1
+      ],
+      [
+        "ADC",
+        1
+      ],
+      [
+        "수출",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "의학신문",
+        4
+      ],
+      [
+        "데일리팜",
+        3
+      ],
+      [
+        "약사공론",
+        3
+      ],
+      [
+        "조선비즈",
+        2
+      ],
+      [
+        "재경일보",
+        2
+      ],
+      [
+        "폴리뉴스",
+        2
+      ],
+      [
+        "paxmedicalnews",
+        2
+      ],
+      [
+        "와이드경제 on MSN",
+        2
+      ],
+      [
+        "메디파나 뉴스",
+        1
+      ],
+      [
+        "조선비즈 on MSN",
+        1
+      ],
+      [
+        "매일일보",
+        1
+      ],
+      [
+        "월요신문 on MSN",
+        1
+      ],
+      [
+        "시사저널e",
+        1
+      ],
+      [
+        "핀포인트뉴스",
+        1
+      ],
+      [
+        "베이비뉴스 on MSN",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 133,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 25,
+      "Traditional & Complementary Medicine": 8
+    },
+    "top_articles": [
+      {
+        "title": "How To Accelerate Drug Discovery for Rare Diseases - Harvard Medicine Magazine",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 17:05:57 GMT+5 | 키워드+30 | 순위:199위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQaEZuZ002b2diNXhWMjlaWTRobUtkQjMwbW1YQzgzS1NubmpHa0tQSWJneGNfM1ptV1NTQUtNb29hb3FhNXRpMkJTOURVUFhaME05OTllbi1FRXlvT21SeDVmUUR6Z0FOV3Z1SnctQk",
+        "published_time": "Fri, 11 Dec 2026 17:05:57 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 17:05:57 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaEZuZ002b2diNXhWMjlaWTRobUtkQjMwbW1YQzgzS1NubmpHa0tQSWJneGNfM1ptV1NTQUtNb29hb3FhNXRpMkJTOURVUFhaME05OTllbi1FRXlvT21SeDVmUUR6Z0FOV3Z1SnctQkI4bjdiQzNqV2k3Tnl3d3BYUkhMeDlWNklpREhIS0pn?oc=5"
+      },
+      {
+        "title": "New data in late-stage trial highlights success for Otsuka’s ALS drug - Drug Discovery News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 18:30:04 GMT+5 | 키워드+30 | 순위:200위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQRFlpSWJPLXFwU09OOFpwOV9IdEJLZm1MRzFabzRJYjJuLXVTOHExLWVwcXlOVGNzOVIySFFNX0lfWUU2c3lTeThvN0YxLUF1ZGhIQlBNNlNCbWdDMFdrMWdhOGpuRTFJY0ZEaXlhWm",
+        "published_time": "Fri, 11 Dec 2026 18:30:04 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 18:30:04 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRFlpSWJPLXFwU09OOFpwOV9IdEJLZm1MRzFabzRJYjJuLXVTOHExLWVwcXlOVGNzOVIySFFNX0lfWUU2c3lTeThvN0YxLUF1ZGhIQlBNNlNCbWdDMFdrMWdhOGpuRTFJY0ZEaXlhWm44R2hETDNub09jcWQ2VWhZQ3VEczlDRm5tQTBwMGRNT3BaTkhXd3FNQW9tbVV2RW9vR202aWFTU295anNuUVE?oc=5"
+      },
+      {
+        "title": "Future Trends in Cardiometabolic Care and Pharmacy Practice - Drug Topics",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 20:09:26 GMT+5 | 키워드+30 | 순위:203위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPV2wwaHAzTG5CdHFlUlF1a09NbFFxa1Zaam02WER4TTlYOGVRYWxWbEwxRFc3NW1wWG5obG9WX3lSb01nVEhkaGRfX0pCNjdNVWp5ZEJ0OW1IMlNTejBsbjg4Ri1adTJvUnREcDlGME",
+        "published_time": "Fri, 11 Dec 2026 20:09:26 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 20:09:26 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV2wwaHAzTG5CdHFlUlF1a09NbFFxa1Zaam02WER4TTlYOGVRYWxWbEwxRFc3NW1wWG5obG9WX3lSb01nVEhkaGRfX0pCNjdNVWp5ZEJ0OW1IMlNTejBsbjg4Ri1adTJvUnREcDlGMEZUT0Mtc2JyU1dmMG1SOUIyWGZNcjhpZXVENDZEY1VMbkotaFpzRkE?oc=5"
+      },
+      {
+        "title": "Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs - STAT",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 11:33:44 GMT+5 | 키워드+30 | 순위:204위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGJqSTdXQWRPSXY2MnpmUXBvRkdaX3I3VW1kTDhmVHU4am9jbVU4WWNhb1cyYm5XdlVFcFNsRkNaQ0pHZUstYVgtb1hGTVp4ZGtFMlFocVVtRFppd0tKUzM0Mml0dV9tc0lhVlpBQl",
+        "published_time": "Fri, 11 Dec 2026 11:33:44 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 11:33:44 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGJqSTdXQWRPSXY2MnpmUXBvRkdaX3I3VW1kTDhmVHU4am9jbVU4WWNhb1cyYm5XdlVFcFNsRkNaQ0pHZUstYVgtb1hGTVp4ZGtFMlFocVVtRFppd0tKUzM0Mml0dV9tc0lhVlpBQlYybHk0cVpzajNLVmhRcUxzTW5RbU94amxLZWROVEYyZG5VS1loTFhtNTZEXzhyZ25QNlE?oc=5"
+      },
+      {
+        "title": "What does it cost to develop a drug? - The Pharma Letter",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 10:24:19 GMT+5 | 키워드+30 | 순위:205위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOdDg2cVFkWTgxb0xYV0pjY182cDg4OHpZUlpwbHpxWmQtX3V0WXhfTkNpZXRlTDc0NG82NlRIdzZjZUk2bWZrZlNrdmdqN08zcVA4OVh2am42ZXpGNjNtVzM5RmFJUC0yS1NqeFUzQ0",
+        "published_time": "Fri, 11 Dec 2026 10:24:19 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 10:24:19 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdDg2cVFkWTgxb0xYV0pjY182cDg4OHpZUlpwbHpxWmQtX3V0WXhfTkNpZXRlTDc0NG82NlRIdzZjZUk2bWZrZlNrdmdqN08zcVA4OVh2am42ZXpGNjNtVzM5RmFJUC0yS1NqeFUzQ09YMmE0ZndHTDVMSFJfWUV5TC1R?oc=5"
+      },
+      {
+        "title": "Ascendis wins EU approval for once-weekly achondroplasia drug - MedWatch",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 09:05:24 GMT+5 | 키워드+30 | 순위:214위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9FV3VTb29fMzg3a21qazgtdjEzY0w4LWJZYXZITnBLdEJfTGFKeHRrMWE1cllPdklXV2pZR19WLTRtM3pndjN1dDNnMlJVVkpYLVE5cUNON1VvaFdqYWpLQ3VZY3NvTHUwUUtSRVp2aw",
+        "published_time": "Fri, 11 Dec 2026 09:05:24 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 09:05:24 GMT",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FV3VTb29fMzg3a21qazgtdjEzY0w4LWJZYXZITnBLdEJfTGFKeHRrMWE1cllPdklXV2pZR19WLTRtM3pndjN1dDNnMlJVVkpYLVE5cUNON1VvaFdqYWpLQ3VZY3NvTHUwUUtSRVp2aw?oc=5"
+      },
+      {
+        "title": "Pharma Pulse: Swiss Drug Pricing Proposals and PCMA Becomes Pharmacy Benefits Alliance - Pharmaceutical Commerce",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 14:26:34 GMT+5 | 키워드+30 | 순위:215위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdEE1b1k4ZWFhRG5oRU16UUpKRlRkZm9jM2VUX2FwTlZWSlhiTjhsdmU4bTFvZk5zejJmWGw0d2t2THFMOU9Ed09XUWstcXBPY1lNX0lYeEZhVVB2dC1LRlBJR2M3M1c0NEFUV2xOX2",
+        "published_time": "Fri, 11 Dec 2026 14:26:34 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 14:26:34 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdEE1b1k4ZWFhRG5oRU16UUpKRlRkZm9jM2VUX2FwTlZWSlhiTjhsdmU4bTFvZk5zejJmWGw0d2t2THFMOU9Ed09XUWstcXBPY1lNX0lYeEZhVVB2dC1LRlBJR2M3M1c0NEFUV2xOX2NaUUE5SmJZVnV1aWdDQUwyNHJQTGVocHBMSGd6S1gycnAzNnlhTjNYeHBKVy1wY1dOdjBvazY0SmNhOGk4NUczVDZOTmRPN3RxWTBlSWc1d2VyS1VUajNaNA?oc=5"
+      },
+      {
+        "title": "Swiss government considers drug pricing changes to protect pharma sector - SRN News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 13:33:15 GMT+5 | 키워드+30 | 순위:216위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ3ZZTFhIY202UFdyYlljUWJMYW51TE5HSkZ2VmZGdERNMElEMjhaSGRRTTkxYmt2d1FRUDhSVmkxVHliSXBsdEtyUnhCcWtncnFhTW1oVE1SdnUwMWZvNGI5R0xYQTBtSEhCNWZ6V2",
+        "published_time": "Fri, 11 Dec 2026 13:33:15 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 13:33:15 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ3ZZTFhIY202UFdyYlljUWJMYW51TE5HSkZ2VmZGdERNMElEMjhaSGRRTTkxYmt2d1FRUDhSVmkxVHliSXBsdEtyUnhCcWtncnFhTW1oVE1SdnUwMWZvNGI5R0xYQTBtSEhCNWZ6V2p1YTF0bHlMMHprOGZ4X3dKcDZSQ3lCYndTS280clNkbHBKRmpSZ0NWRA?oc=5"
+      },
+      {
+        "title": "EU drug panel backs Moderna mRNA flu shot, Merck and Regeneron drugs - MLQ.ai",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 13:32:30 GMT+5 | 키워드+30 | 순위:218위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxORzFhRXU3UXNOS3hUcmhLQjd4bDdFVWNYTVA5UHgyd29jYnd2T2ZUMjJwWm9CWFV0c1VXandLN3VaY1VnRUk5c2cxcGE2REdHZnFGYy1QdGJKWG9mRzBQZGp5UDVFQ0FJaERNR2xFd0",
+        "published_time": "Fri, 11 Dec 2026 13:32:30 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 13:32:30 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORzFhRXU3UXNOS3hUcmhLQjd4bDdFVWNYTVA5UHgyd29jYnd2T2ZUMjJwWm9CWFV0c1VXandLN3VaY1VnRUk5c2cxcGE2REdHZnFGYy1QdGJKWG9mRzBQZGp5UDVFQ0FJaERNR2xFd0RDU1ZRa1Z6aTdXc2ktUWhhZHlFUTZpMXFpOGp6Wm5yeGhNNnVKa0xyNENOcmUxbzlMa1JTVjVkM1I4SDQyVkVzSFV2cmE?oc=5"
+      },
+      {
+        "title": "Big Pharma Accelerates M&A Ahead of Major Patent Expirations, Targeting Respiratory and Cancer Drugs - 헬스조선",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 08:41:28 GMT+5 | 키워드+30 | 순위:219위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPSVd2Zk1oZ2ZyRlA4dlNydkZLYnYxaTNNVG5kLXJRNmVBdzVVbFIwOERmZVNpQnJ3Sk9aUk1EaUQ0bkMwcjA4WWZ0UXpxZnl3amxmTUtWYTNkb2M2MXFGSEg4dkZzM0ZMMzM2MXhSNF",
+        "published_time": "Fri, 11 Dec 2026 08:41:28 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 08:41:28 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSVd2Zk1oZ2ZyRlA4dlNydkZLYnYxaTNNVG5kLXJRNmVBdzVVbFIwOERmZVNpQnJ3Sk9aUk1EaUQ0bkMwcjA4WWZ0UXpxZnl3amxmTUtWYTNkb2M2MXFGSEg4dkZzM0ZMMzM2MXhSNFpadXFEc1QtcS1GbFBhWG00c2wyN2lPakcwNEE?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "pricing",
+        15
+      ],
+      [
+        "FDA",
+        11
+      ],
+      [
+        "approval",
+        11
+      ],
+      [
+        "manufacturing",
+        6
+      ],
+      [
+        "generic",
+        5
+      ],
+      [
+        "biosimilar",
+        4
+      ],
+      [
+        "patent",
+        2
+      ],
+      [
+        "recall",
+        2
+      ],
+      [
+        "safety",
+        2
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "GMP",
+        1
+      ],
+      [
+        "shortage",
+        1
+      ],
+      [
+        "clinical trial",
+        1
+      ],
+      [
+        "inspection",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 125,
+    "languages": {
+      "French / 프랑스어": 8,
+      "German / 독일어": 1,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 9,
+      "Portuguese / 포르투갈어": 10,
+      "Dutch / 네덜란드어": 8,
+      "Swedish / 스웨덴어": 4,
+      "Polish / 폴란드어": 2,
+      "Turkish / 터키어": 5,
+      "Russian / 러시아어": 5,
+      "Japanese / 일본어": 1,
+      "Chinese Simplified / 중국어": 7,
+      "Chinese Traditional / 대만": 5,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 8,
+      "Indonesian / 인도네시아어": 10,
+      "Hindi / 힌디어": 8,
+      "Arabic / 아랍어": 10,
+      "Hebrew / 히브리어": 4,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "AB ilaç krizine karşı harekete geçti: Antibiyotik ve insülin öncelikli - Howl.Link",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 10:51:06 GMT+5 | 키워드+25 | 순위:6위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWMC1OU1FJZUgwRUFrYjA3aVlyUFZlcUhsaUFxWUl4X2J5MUlBaTd2MUhsUzlTWDJyUzJr?oc=5\" target=\"_blank\">AB ilaç krizine karşı harekete geçti: Antibiyot",
+        "published_time": "Fri, 11 Dec 2026 10:51:06 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 10:51:06 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWMC1OU1FJZUgwRUFrYjA3aVlyUFZlcUhsaUFxWUl4X2J5MUlBaTd2MUhsUzlTWDJyUzJr?oc=5"
+      },
+      {
+        "title": "פיתוח תעשיית צמחי המרפא למגזר כלכלי אסטרטגי. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 14:54:13 GMT+5 | 키워드+25 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPWHVneC1UNWI5Q2dIQ3hyQWxvdmFvalFickQ3RkZvWDBId2VqNFpTMVBIU3BGZ3U4VVl0bm5WZV9PMmtzdVJ2U2xHc2RiTG90Q2t1VXdWejlDd3lvSjI5TlRxTS1fNUFsenN6T1RObj",
+        "published_time": "Fri, 11 Dec 2026 14:54:13 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 14:54:13 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWHVneC1UNWI5Q2dIQ3hyQWxvdmFvalFickQ3RkZvWDBId2VqNFpTMVBIU3BGZ3U4VVl0bm5WZV9PMmtzdVJ2U2xHc2RiTG90Q2t1VXdWejlDd3lvSjI5TlRxTS1fNUFsenN6T1RObjhiZTkweXFkaEJwbmNUSDdaQzZpUEJVcnhFOC1icWNKSlk1WXM?oc=5"
+      },
+      {
+        "title": "Schweiz överväger åtgärder för att stärka läkemedelsindustrin - Börsvärlden",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 15:16:00 GMT+5 | 키워드+20 | 순위:5위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQem52N1lMTDFGaDFodEhlOWtNaml0R0ZtLTBQeFVSNWZ6X2RZYnRSSVpFUEZuNnRBVlFIZmcwM0hKMzFSaXFGLWxFa01yZ0VEcjVzX2NEU05NdV91Y0FfelBGZXN6ZHVsZk5fMkRWQW",
+        "published_time": "Fri, 11 Dec 2026 15:16:00 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 15:16:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQem52N1lMTDFGaDFodEhlOWtNaml0R0ZtLTBQeFVSNWZ6X2RZYnRSSVpFUEZuNnRBVlFIZmcwM0hKMzFSaXFGLWxFa01yZ0VEcjVzX2NEU05NdV91Y0FfelBGZXN6ZHVsZk5fMkRWQWtpUHEtZWNYUzZPRXZSLXNhMk5xRkZGa1pWdWdySEVVYk83ZnNSZ3A0Tjdn?oc=5"
+      },
+      {
+        "title": "הכנסות שנתיות של יותר ממיליארד ד': חברת התרופות הוותיקה נחשפת - גלובס",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 09:56:09 GMT+5 | 키워드+20 | 순위:5위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kUlJXZGhFcF9mU1hUbVlLM0I3ZWtRZ1QxaG1QYl8xQ1puUnEwR0tPWkR6aEFMa09Jc3VaSnQtY2VtbU5rTVY3RUREMVE4WTV0a2oxRzVVRDU5ajNhbmJMVy1JbVhCdTQ3?oc=5\" tar",
+        "published_time": "Fri, 11 Dec 2026 09:56:09 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 09:56:09 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kUlJXZGhFcF9mU1hUbVlLM0I3ZWtRZ1QxaG1QYl8xQ1puUnEwR0tPWkR6aEFMa09Jc3VaSnQtY2VtbU5rTVY3RUREMVE4WTV0a2oxRzVVRDU5ajNhbmJMVy1JbVhCdTQ3?oc=5"
+      },
+      {
+        "title": "Rembourser les médicaments dès leur autorisation : les laboratoires pharmaceutiques veulent s'inspirer de l'Allemagne - Whatsupdoc-lemag.fr",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 11 Dec 2026 09:11:00 GMT+5 | 키워드+20 | 순위:9위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOXh6NjIyNHVjXzlJNFFESXJYbjByXzhCRkxic210cVJBRjI2OUpXeC1WWjVpQXB4bHZLbjFDeHZpNGl6cERiZXRXYnJfbGNpYV9lQUNmeTdETTVsWV81RWFVbWM1N1k3Qml2dXcza2",
+        "published_time": "Fri, 11 Dec 2026 09:11:00 GMT",
+        "modified_time": "",
+        "time": "Fri, 11 Dec 2026 09:11:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOXh6NjIyNHVjXzlJNFFESXJYbjByXzhCRkxic210cVJBRjI2OUpXeC1WWjVpQXB4bHZLbjFDeHZpNGl6cERiZXRXYnJfbGNpYV9lQUNmeTdETTVsWV81RWFVbWM1N1k3Qml2dXcza2tFNTR4VWxubUxYWW5JcHUzVTNLbzYzNmo5d0NZaDJQbi13dG5UTXZUekJvLWhYZ2NDanZrcm1IYXlrdWNla19kOGI3cUQxZGNBNHhqNlEwdENicF9ILWZweg?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}
