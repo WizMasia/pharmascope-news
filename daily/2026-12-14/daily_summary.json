@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-14",
+  "total": 290,
+  "version": 1,
+  "generated_at": "2026-12-14T06:30:46.260356+09:00",
+  "korean": {
+    "total": 127,
+    "categories": {
+      "의약품": 17,
+      "의약산업": 23,
+      "의약정책": 10,
+      "의약단체": 7,
+      "의약관련정부기관": 10,
+      "의료현장": 12,
+      "약국·약사": 10,
+      "의료정책·인력": 15,
+      "전통의학": 1,
+      "감염·보건": 22
+    },
+    "top_articles": [
+      {
+        "title": "수출 훈풍 타는 K의약품… 전통 제약사도 영토 확대",
+        "source": "머니투데이 on MSN",
+        "importance": 57,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:머니투데이 on MSN+10 | 최신:2시간+20 | 키워드+25 | 순위:136위+2",
+        "snippet": "올 전년비 15% 늘어 16조, 내년 17.3조 '사상 최대' 전망 대웅&#183;녹십자, 주력 품목 美시장 확대… HK이노엔도 채비 국내 의약품 수출이 내년 사상 최대치를 경신할 것으로 전망되는 가운데 전통 제약사도 주력품목을 ...",
+        "published_time": "2시간",
+        "modified_time": "",
+        "time": "2시간",
+        "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%88%98%EC%B6%9C-%ED%9B%88%ED%92%8D-%ED%83%80%EB%8A%94-k%EC%9D%98%EC%95%BD%ED%92%88-%EC%A0%84%ED%86%B5-%EC%A0%9C%EC%95%BD%EC%82%AC%EB%8F%84-%EC%98%81%ED%86%A0-%ED%99%95%EB%8C%80/ar-AA2jtooM?ocid=BingNewsVerp"
+      },
+      {
+        "title": "약가인하 앞둔 제약사 신용도, '재무여력' 관건",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:1일+10 | 키워드+20 | 순위:135위+2",
+        "snippet": "국내 주요 신용평가사가 내년 약가인하를 앞둔 제약업계 신용도 차별화 변수로 영업현금창출력과 재무여력 변화에 주목하고 있다. 약가인하가 단계적으로 적용돼 당장 내년 실적에 미치는 영향은 제한적일 것으로 예상되지만, 인하 영향이 누적되는 과정에서 업체별 수익성 방어와 투자부담 관리 역량에 따라 신용도가 차별화될 것이라는 분석이다. 한국신용평가는 11일 산업 전",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=423987"
+      },
+      {
+        "title": "12월 첫 주 독감 입원환자 7년 만에 '최다'…65세 이상이 68.4%",
+        "source": "동아사이언스",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:동아사이언스+28 | 최신:10시간+15 | 키워드+10 | 순위:128위+2",
+        "snippet": "12월 첫 주 인플루엔자(독감) 입원 환자가 1738명에 달했다. 인플루엔자 입원 환자 수가 1956명이었던 2020년 1월 둘째 주 이후 환자 수가 가장 많다. 전체 입원환자 중 65세 이상이 68.4%에 달한다.",
+        "published_time": "10시간",
+        "modified_time": "",
+        "time": "10시간",
+        "url": "https://www.dongascience.com/ko/news/81379"
+      },
+      {
+        "title": "급여재평가로 '반쪽 급여' 위기 실리마린… &quot;동네 의원선 사실상 끝장&quot;",
+        "source": "히트뉴스",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:5시간+20 | 키워드+5 | 순위:58위+2",
+        "snippet": "[히트뉴스=이은필 기자] 실리마린 성분 의약품의 건강보험 급여 범위 축소가 추진되면서 의원급 의료기관을 중심으로 처방 위축 우려가 커지고 있다. 제약 영업 현장에서는 &quot;로컬(1차 의료기관)에서는 사실상 끝났다&quot;는 반응이 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81624"
+      },
+      {
+        "title": "약사 숙원과제 입법성과로 잇따라 결실…&quot;한약사 문제, 이제 시작&quot;",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:5시간+20 | 키워드+10 | 순위:41위+2",
+        "snippet": "또한 한약사 제도로 인한 &quot;근본적인 문제 해결은 이제부터 시작&quot;이라고 강조했다. 법안 부대의견에 담긴 사회적 기구 구성에도 적극 참여해 약사와 한약사가 서로 대립하는 상황을 끝내고, 국민의 안전한 의약품 사용과 보건 향상에 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551312"
+      },
+      {
+        "title": "야간 약사 2명이 입원 조제 1845건…원내 조제 가산 신설 필요",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:5시간+20 | 키워드+10 | 순위:42위+2",
+        "snippet": "현행 건강보험 수가체계에서 지역약국은 평일 오후 6시부터 다음 날 오전 9시까지, 토요일 및 공휴일에 조제&#183;투약할 경우 조제기본료와 복약지도료, 조제료의 30%를 가산받는다. 반면 의료기관 원내 조제는 신생아중환자실과 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551241"
+      },
+      {
+        "title": "대구한의대, 경북 반려동물산업 기업 해외 판로 개척 지원",
+        "source": "경북매일",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:경북매일+10 | 최신:6시간+20 | 키워드+5 | 순위:6위+15",
+        "snippet": "대구한의대 앵커(ANCHOR)사업단은 최근 태국 방콕 국제무역전시센터에서 열린 ‘Pet Fair South East Asia 2026’에 참가해 지역기업의 해외 판로 개척을 지원했다. 이번 박람회에는 경북지역 펫테크(반려동물 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.kbmaeil.com/article/20261213500554"
+      },
+      {
+        "title": "청주시, 가축전염병 방역 두 달 넘게 지속…방역초소 14곳 출입 통제",
+        "source": "국제뉴스",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:국제뉴스+10 | 최신:10시간+15 | 키워드+20 | 순위:129위+2",
+        "snippet": "(청주=국제뉴스) 이인영 기자 = 충북 청주시가 경기 안성시 구제역 발생 농장과 역학적 연관성이 있는 농장에 이동 제한 조치를 적용하고 임상 예찰을 진행하고 있다.지역 내 구제역 유입을 막기 위한 대응이다.고병원성 ...",
+        "published_time": "10시간",
+        "modified_time": "",
+        "time": "10시간",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780312"
+      },
+      {
+        "title": "청주시, 쉼 없는 가축전염병 방역 실시",
+        "source": "금강일보",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:금강일보+10 | 최신:10시간+15 | 키워드+20 | 순위:131위+2",
+        "snippet": "청주시는 지난 10월 겨울철 특별방역에 돌입한 이후 두 달 넘게 가축전염병 유입 차단 활동을 쉼 없이 이어가고 있다고 13일 밝혔다.최근 전국 곳곳에서 고병원성 조류인플루엔자(AI)가 잇따르고 경기 안성시에서는 구제역까지 ...",
+        "published_time": "10시간",
+        "modified_time": "",
+        "time": "10시간",
+        "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199029"
+      },
+      {
+        "title": "매출 2000억 돌파 알리코제약…2027년은 수익성 승부",
+        "source": "데일리팜",
+        "importance": 46,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:1일+10 | 키워드+10 | 순위:138위+2",
+        "snippet": "알리코제약이 2027년을 제2의 도약 원년으로 삼고 수익성 중심의 사업구조 재편에 나선다. 지난 9월 이항구&#183;김대훈 각자대표 체제로 전환한 알리코제약은 기존 전문의약품 사업의 경쟁력을 강화하는 동시에 신사업을 실질적인 수익원으로 육성한다는 전략이다. 자사 제조 및 고수익 품목 중심의 포트폴리오 재편과 생산시설 가동률 제고, 영업&#183;유통 비용",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.dailypharm.com/user/news/345629"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        9
+      ],
+      [
+        "약가",
+        7
+      ],
+      [
+        "한약",
+        4
+      ],
+      [
+        "수출",
+        4
+      ],
+      [
+        "비만",
+        3
+      ],
+      [
+        "급여",
+        3
+      ],
+      [
+        "임상",
+        3
+      ],
+      [
+        "백신",
+        3
+      ],
+      [
+        "GMP",
+        2
+      ],
+      [
+        "허가",
+        2
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "FDA",
+        1
+      ],
+      [
+        "R&D",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "약사공론",
+        4
+      ],
+      [
+        "medicaldaily.co.kr",
+        2
+      ],
+      [
+        "조선비즈",
+        1
+      ],
+      [
+        "국민일보 on MSN",
+        1
+      ],
+      [
+        "머니투데이 on MSN",
+        1
+      ],
+      [
+        "메디파나 뉴스",
+        1
+      ],
+      [
+        "데일리팜",
+        1
+      ],
+      [
+        "히트뉴스",
+        1
+      ],
+      [
+        "팜뉴스",
+        1
+      ],
+      [
+        "미디어펜 on MSN",
+        1
+      ],
+      [
+        "메디포뉴스",
+        1
+      ],
+      [
+        "쿠키뉴스 on MSN",
+        1
+      ],
+      [
+        "경북매일",
+        1
+      ],
+      [
+        "동아사이언스",
+        1
+      ],
+      [
+        "국제뉴스",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 105,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 23,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 1,
+      "Traditional & Complementary Medicine": 6
+    },
+    "top_articles": [
+      {
+        "title": "Medpace (NDQ:MEDP): The Nasdaq Biotech Stock That Doesn't Need a Blockbuster Drug to Succeed - Stocks Down Under",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 18:29:09 GMT+5 | 키워드+30 | 순위:105위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aTHpkNF9CR2haaHdLaDNsUjRJeXREWEUyYkZZZW14aDV1c0NPTm56NmRqalJvQ3NPX2pSMlBKNm4yTmIxMk5WamJjTmVndXRQUGhV?oc=5\" target=\"_blank\">Medpace (NDQ:ME",
+        "published_time": "Sun, 13 Dec 2026 18:29:09 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 18:29:09 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aTHpkNF9CR2haaHdLaDNsUjRJeXREWEUyYkZZZW14aDV1c0NPTm56NmRqalJvQ3NPX2pSMlBKNm4yTmIxMk5WamJjTmVndXRQUGhV?oc=5"
+      },
+      {
+        "title": "EMA recommends 10 new drugs for approval - Indian Pharma Post",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 11:15:00 GMT+5 | 키워드+30 | 순위:107위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQblNaUm9UYm8yaXNvNXhRczZuQkxEZ0tMbTRfWkkybDRnYUZWYUJGMHFHbnVvODNtM1hVNDgwalgyem50TVotTnlpdzJMZ2NILWIwbG5DWFBOX0dseHI1RlBfY0pqaWxsRXdrMnQ3U2",
+        "published_time": "Sun, 13 Dec 2026 11:15:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 11:15:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQblNaUm9UYm8yaXNvNXhRczZuQkxEZ0tMbTRfWkkybDRnYUZWYUJGMHFHbnVvODNtM1hVNDgwalgyem50TVotTnlpdzJMZ2NILWIwbG5DWFBOX0dseHI1RlBfY0pqaWxsRXdrMnQ3U2JqTEFsYl9HVG9ZQllqb1hUem01MXV5M2JLQXJJcWs4SmlKZnlO0gGbAUFVX3lxTE9idTYtNmZnWGRZN3NvbmhxYjdmMjR3SmpDSFlnbU9rX2k4WFNKTDEzQjlYLXl0UURjaDFPd0EwVnNGMTJOYUFDNnVQam1vck8tZGZGYnJJTnBzY29RWDRrbE82QVRQeE85bVN4T0h2YUljZ3ZELUgxa01JaThjYVllczJ1VDBXenR0cDhOT3k0bmpJemFjR01hVGs0?oc=5"
+      },
+      {
+        "title": "Glenmark's IGI, AbbVie eye Phase III trials after blood cancer drug success - Business Standard",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 08:18:31 GMT+5 | 키워드+30 | 순위:108위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTdESFJadUtoRjJySmVjY0dPZFYxeE05cHdUeE1RdmlLelh6NFBUdDNvdk55ZzBpVUdJLTFUSEQ4Ym9FRkxlREF4LU1CNlc5QVlBeE5zcEU1V2FVOGE0RlVtWERSaTZRUm91WUhZdW",
+        "published_time": "Sun, 13 Dec 2026 08:18:31 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 08:18:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTdESFJadUtoRjJySmVjY0dPZFYxeE05cHdUeE1RdmlLelh6NFBUdDNvdk55ZzBpVUdJLTFUSEQ4Ym9FRkxlREF4LU1CNlc5QVlBeE5zcEU1V2FVOGE0RlVtWERSaTZRUm91WUhZdWdlQ3lHdk5NTU9ocENWMlhxUXM4SXFySDN1blRsNE4tNWhZaWlkNDNaWHFEMmZmWEh5U0JIVFI4Wk0yNzJvaHZnajkxakJZdzhER3B5ODhqbmVlYVRqbGZ5WjlzOUx4UmYwRE1j0gHYAUFVX3lxTE5pMWRidkN6SGhYRm1OQ19tWXFiMldkY3BMQkNORGNRbmplWUh0dUxGVmlHaWk3NEY2SDROYURuNWRGRU53bUJ3Rnk4WFotUmxZWjlyR2ZKby10S21xUTFMNjhMb3BFSnQ4RVBnazBnVVNtUFRxQTRCUmtoT0ZVajFkX25qV1llWjhsenQ2cDZvclN0bjRLOWxCdDhYUTFzWkh0TElVRFJKb2xxTTZSUFBEM1RwRDZJRHZkaXppSG1CTW9UZHVmdWJTNHhib1pGZ3VseUJ1S24zbg?oc=5"
+      },
+      {
+        "title": "5 Small Drug Stocks to Buy as Sector Recovery Gains Strength - The Globe and Mail",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 11:30:29 GMT+5 | 키워드+30 | 순위:109위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdmZabExLYy1ONmtzY1JTbHYzNU9ZRWpuUHpFSVNKQXNFTDFTSGV5Z1NXVXlzYjlraHJ5LU5IN1k3d0V6WWhrVlNTWUltQjNPZFRRaWZKZmo3T3NqbHotc2t2RldDdjVkZVlUelR3N0",
+        "published_time": "Sun, 13 Dec 2026 11:30:29 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 11:30:29 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdmZabExLYy1ONmtzY1JTbHYzNU9ZRWpuUHpFSVNKQXNFTDFTSGV5Z1NXVXlzYjlraHJ5LU5IN1k3d0V6WWhrVlNTWUltQjNPZFRRaWZKZmo3T3NqbHotc2t2RldDdjVkZVlUelR3N0tnRFlIaEl0dGJBZnpRVEZwb25PVFhsOXlwdHp6MktUUThudTR1Vmd1amM4VUNMMVR4a29EZC1VNG1JTVpHUExOOVVYeWZ2RE5WS1dycHV1Mmc0aVJLLUsyUU9lRDNSUmVxV0RYOVZvc2c1MXZhWHc?oc=5"
+      },
+      {
+        "title": "South Korea's Hanmi Pharmaceutical to Replace CEO Again After 9 Months; Drug Development Chief Choi In-young Seen as Frontrunner - BigGo Finance",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 18:05:00 GMT+5 | 키워드+30 | 순위:110위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE02SGlyajlwbnUzbUM0YnF6STBPdUZmUzZnRjVodGRUMUo1blhKSEFCUW9PTndEdkx2Vl9CNU1YTVg4cTJGbUZhYmRRMUZFVjBPbDhscXZTbHJRU1NfamJCMjhLQ1UtQ0p6MmVoV0ZFaD",
+        "published_time": "Sun, 13 Dec 2026 18:05:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 18:05:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02SGlyajlwbnUzbUM0YnF6STBPdUZmUzZnRjVodGRUMUo1blhKSEFCUW9PTndEdkx2Vl9CNU1YTVg4cTJGbUZhYmRRMUZFVjBPbDhscXZTbHJRU1NfamJCMjhLQ1UtQ0p6MmVoV0ZFaDZWS25BbEE?oc=5"
+      },
+      {
+        "title": "Prevent businesses from exploiting the voluntary drug recall mechanism. - Vietnam.vn",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 15:02:02 GMT+5 | 키워드+30 | 순위:111위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQThkTm5nQzVzU0gtM2o5SVI1TlMyN1FHTE5vMm9kVlM4cGlIa0R5dFc2aG92NGQyVE5uNXNydEJ4bzBCZVRyVUMxSlJtOUZZT0dCM3Z5N05vWnJVVHZLdkFISmJsZVRoa0VfVFNGdF",
+        "published_time": "Sun, 13 Dec 2026 15:02:02 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 15:02:02 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQThkTm5nQzVzU0gtM2o5SVI1TlMyN1FHTE5vMm9kVlM4cGlIa0R5dFc2aG92NGQyVE5uNXNydEJ4bzBCZVRyVUMxSlJtOUZZT0dCM3Z5N05vWnJVVHZLdkFISmJsZVRoa0VfVFNGdFcxTWtFVjd3LXlIclEwcEp2aVVBdzEwWF9XLVZJ?oc=5"
+      },
+      {
+        "title": "Eton Pharmaceuticals (NDQ:ETON): This Rare Disease Drug Stock Has Surged 275%, But Could There Be More To Come? - Stocks Down Under",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 18:51:33 GMT+5 | 키워드+30 | 순위:113위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PZl9NbVpTVjBEdzU4VUJRV1ZwSk45azFOSUR0eGYzdGxVaEtEbG8yVjlKVTdIZ3lmN2tqWnQ1R2NxcGV1YXFxQ1U2bmVRNnBLWDVILWFjel90UXZlS3c?oc=5\" target=\"_blank\">",
+        "published_time": "Sun, 13 Dec 2026 18:51:33 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 18:51:33 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PZl9NbVpTVjBEdzU4VUJRV1ZwSk45azFOSUR0eGYzdGxVaEtEbG8yVjlKVTdIZ3lmN2tqWnQ1R2NxcGV1YXFxQ1U2bmVRNnBLWDVILWFjel90UXZlS3c?oc=5"
+      },
+      {
+        "title": "Transparent drug pricing, increased benefits for patients. - Vietnam.vn",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 15:42:08 GMT+5 | 키워드+30 | 순위:121위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9zTkJIZlktTGVMbjFsQlhGNWR3bndhMkNmaWpVd3EzdldFUjc5OEJXekdrX294TXpNd0hKQjMxb2tscXM1SjBGYWQ1N0QwRUVUV2h3dEJ0MVhUMlBvUlRud1BMMmJYWlBSVGpuMEU3WU",
+        "published_time": "Sun, 13 Dec 2026 15:42:08 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 15:42:08 GMT",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zTkJIZlktTGVMbjFsQlhGNWR3bndhMkNmaWpVd3EzdldFUjc5OEJXekdrX294TXpNd0hKQjMxb2tscXM1SjBGYWQ1N0QwRUVUV2h3dEJ0MVhUMlBvUlRud1BMMmJYWlBSVGpuMEU3WUlvVnJZUjQ1dUxGSQ?oc=5"
+      },
+      {
+        "title": "Ichnos Glenmark drug shows up to 100% response in blood cancer trial - The Economic Times",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 19:21:54 GMT+5 | 키워드+30 | 순위:122위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMm1fOUtOZ2dFUDRmWE9VbUVTSTNpUHVFdUF3LWFTRlZ5UlBWWTl0Nl9oWVIyU0dnUEwyS3BGeklLWWNJazFVaUtkTHR4S3FtekE5SEJRLU9EUGJ6bGlVM2d0dEMweEpkZkFHOHZIVE",
+        "published_time": "Sun, 13 Dec 2026 19:21:54 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 19:21:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMm1fOUtOZ2dFUDRmWE9VbUVTSTNpUHVFdUF3LWFTRlZ5UlBWWTl0Nl9oWVIyU0dnUEwyS3BGeklLWWNJazFVaUtkTHR4S3FtekE5SEJRLU9EUGJ6bGlVM2d0dEMweEpkZkFHOHZIVEIzMkg0T2Y1SVAwaW9fNWxMS3kydW5HUFRldDF4NXplNlVNOWd2Mi1mdDVid3R5MF9TYTdXdHBWTXQ0c29pcVp0Sk12UHhraFIySWNzM1FWd3g5bE5JM1BTSkZJV2Z0R0lGUG9fcWtEUWxDTFlvaE0wNm9XSVJpaHZkUTg3ZmpFNVpsSDY4NXhJLdIB_gFBVV95cUxNWEdBS1V4emZCRWdQQXpXXzN6TEhXLWxIYUEzX3Bzbnkxa3BHU0hWVVlhWUYzYnRtQ1M0WjRQb0wzUlhzeUVBbHViVFE3WllWalo3NDNiWDlFLU1uVzRTWDJLS1hITmtTelZiRlJXQ1N5R01zSG5QZEQwZW9LRUZKM19iN1BIVWNCVDA4UmYxTWdTb3k1QVNMWjVacUt2bld3Q21fTjdad01PbG5mM1dmbnFqeENSVlZWTkM2X2doX3A0ODlWRlNFUFZwZmFhZ1pJTjh4TkllVWZXUG5RRXdzTmVKVkdQNDBMMXhNcjNfRjFoSS01cVdKVy01TkNldw?oc=5"
+      },
+      {
+        "title": "AstraZeneca’s $10 billion bet on biotech firm Rhythm: How a rare obesity drug could deliver $4.3 billion in sales - Livemint",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 10:57:58 GMT+5 | 키워드+30 | 순위:123위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxOd1FWeEdTRkhVZG1nbldTNzVabmJhdzJCay11bldkaU83djBQUFo4NU9GXzlYWUxHVXdSN2diNk9xSk9UUlYyc2ZSaFlqX05ZYjVjSHJwTkkxTFI4UFNhX3l1R1dIbmxzWmw2Q19DS1",
+        "published_time": "Sun, 13 Dec 2026 10:57:58 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 10:57:58 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOd1FWeEdTRkhVZG1nbldTNzVabmJhdzJCay11bldkaU83djBQUFo4NU9GXzlYWUxHVXdSN2diNk9xSk9UUlYyc2ZSaFlqX05ZYjVjSHJwTkkxTFI4UFNhX3l1R1dIbmxzWmw2Q19DS1Z3bzhuT3lCT2pPbDZPNHhKX1FkRlJadUc1UEI0NDFSVDhuMTl4TTVSTWh5MlpSRWdDNGp4emlqbmg0eWVxNGw0c3BXT1U5cG1kWnNaVFRxanh4Sjl1VmRYNzd5eXRoZ2Q0MzNJc0ZFZWpwNlRveWRnQVgyNlFNSVBGaGxaTmZKWGt2dUdlS2tjRWdtanlza3VG0gGGAkFVX3lxTFA5bmJteWoxSFItY2lRV2gweFZCSUc4Q0RxY1JvbEhoSnlKNEk2ZEVlZUtidGU1UXY4NmZZSmhicDRFVDAxUzhzc2l4RlNmd3k0cTV2RTdfc2N1ZUd6Y0htTnBydlpKYUNYbzh0QmltWExEMnlDRVdnZ3RTRjF0TFVlQi1rVXp3UEdLS3NnaTVld0FyWU54VWhLVjd5RDdnVlJXQTNpSWRNeXMzQWN1UHNHc2xHSDB0T2xBc0t2WV9tcXVaT29UWkxtRTlzd0xkSVZkcms1em1MZTRnSWlGeEZpd2Z2ZTN6SFdBU0tSOWUtWmNta1hPWFFoRXlKM3c5TC1kTFk3dlE?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "obesity",
+        7
+      ],
+      [
+        "FDA",
+        3
+      ],
+      [
+        "approval",
+        3
+      ],
+      [
+        "pricing",
+        2
+      ],
+      [
+        "manufacturing",
+        2
+      ],
+      [
+        "quality",
+        1
+      ],
+      [
+        "recall",
+        1
+      ],
+      [
+        "safety",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 58,
+    "languages": {
+      "French / 프랑스어": 1,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 2,
+      "Italian / 이탈리아어": 2,
+      "Portuguese / 포르투갈어": 3,
+      "Dutch / 네덜란드어": 5,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 0,
+      "Turkish / 터키어": 2,
+      "Russian / 러시아어": 8,
+      "Japanese / 일본어": 0,
+      "Chinese Simplified / 중국어": 1,
+      "Chinese Traditional / 대만": 0,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 2,
+      "Indonesian / 인도네시아어": 10,
+      "Hindi / 힌디어": 6,
+      "Arabic / 아랍어": 4,
+      "Hebrew / 히브리어": 2,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "İşletmelerin gönüllü ilaç geri çağırma mekanizmasını kötüye kullanmasını önleyin. - Vietnam.vn",
+        "source": "",
+        "importance": 58,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 15:02:00 GMT+5 | 키워드+25 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSmd6RDByazV1clNsTllrcE5oc1hxa29aNmhTYTBTeDYtODBLeGFGRk9mM0JDdlY3NFVLUWQtRkFpSmtnUTJsSERmbG5QdDdUcmZnbmxDVk1JZ2FtRC1aS3QyTy1CVGx1VFpHQjZqaF",
+        "published_time": "Sun, 13 Dec 2026 15:02:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 15:02:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSmd6RDByazV1clNsTllrcE5oc1hxa29aNmhTYTBTeDYtODBLeGFGRk9mM0JDdlY3NFVLUWQtRkFpSmtnUTJsSERmbG5QdDdUcmZnbmxDVk1JZ2FtRC1aS3QyTy1CVGx1VFpHQjZqaFp6RWx2b2Z4ZjFpV0JFdEZzYnlqWGU3RXRRVUNJ?oc=5"
+      },
+      {
+        "title": "Matute defiende el rol de la farmacia comunitaria y readaptar la Ley del Medicamento - Diariofarma",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 16:57:52 GMT+5 | 키워드+20 | 순위:3위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQempKSk55MGFTNWFSMW9oSE1KVXJBdXRoWUM0SnJkbEd4RlhuekctNXd4VGFYRVBibW1IT3laOVZiV0xtc0M3ZWxCUTVBSFIxNHZtZF90VnNvTjJqSUpWZ1JyMEZsZjhkTENtQkdaR0",
+        "published_time": "Sun, 13 Dec 2026 16:57:52 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 16:57:52 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQempKSk55MGFTNWFSMW9oSE1KVXJBdXRoWUM0SnJkbEd4RlhuekctNXd4VGFYRVBibW1IT3laOVZiV0xtc0M3ZWxCUTVBSFIxNHZtZF90VnNvTjJqSUpWZ1JyMEZsZjhkTENtQkdaR0ZzUDRrQVhReGNabzQyVTU2UmJIZVRZZ2w3ajExbzM1NGotYjl3b2FZRHJjTjJKdXN1T1BPUU9JczZRQ091U19nZng3SEJpdHFCR3Zj?oc=5"
+      },
+      {
+        "title": "Geleneksel tıp, sağlık sigortası sağlık sisteminde kendine yer bulmakta zorlanıyor. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 13:59:34 GMT+5 | 키워드+20 | 순위:3위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFJwN1hiLTF3WjdFd3ZtOE5ZTG92clhtQldCWVJGbUpxYWNVZWpSZ2hqaUxMcXZyQnNtVzJVcmRRNWxsS1JPZDBzTUcxYndjdi1uTUVsQXp3NjVRZV9JN05uOGY3MkVaYmVLQkJqQn",
+        "published_time": "Sun, 13 Dec 2026 13:59:34 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 13:59:34 GMT",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFJwN1hiLTF3WjdFd3ZtOE5ZTG92clhtQldCWVJGbUpxYWNVZWpSZ2hqaUxMcXZyQnNtVzJVcmRRNWxsS1JPZDBzTUcxYndjdi1uTUVsQXp3NjVRZV9JN05uOGY3MkVaYmVLQkJqQnpBcndpX3N3MDFKM1U5OUpzd0xiZGp2blU3S0t2SGNfQnhZRDZmazBtQW16REY2WkNn?oc=5"
+      },
+      {
+        "title": "“当下医保政策释放的信号很清晰” - 上观新闻",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 09:36:00 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE96MWFJdjY4RVdSSWdQQS1YT0dQNUJDVjFBdVZaZVZPaGxOMVRVZzZ5aG1YWFFLdjZBZy1CdUxta3FlbGN2ZFpkRmhTR3A3RHBEMURRS0xxTGMzVVZaTVE?oc=5\" target=\"_blank\">",
+        "published_time": "Sun, 13 Dec 2026 09:36:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 09:36:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96MWFJdjY4RVdSSWdQQS1YT0dQNUJDVjFBdVZaZVZPaGxOMVRVZzZ5aG1YWFFLdjZBZy1CdUxta3FlbGN2ZFpkRmhTR3A3RHBEMURRS0xxTGMzVVZaTVE?oc=5"
+      },
+      {
+        "title": "Moçambique Procura Experiência Egípcia Para Instalar Indústria Farmacêutica no País - www.diarioeconomico.co.mz",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 13 Dec 2026 18:40:06 GMT+5 | 키워드+20 | 순위:5위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdzkwWHRIWXBhcGZYR2RJVlVUNldXMjBJMG5qUERTdzdBSXZpLXVTMG12OU9jZ1VtbVFETjBZWm53SVdhT2xrUTZOMkpidmdGbWliSEg0ZUt1TkI0a0tzM01Lcm5QR0FKaTl4dWtXen",
+        "published_time": "Sun, 13 Dec 2026 18:40:06 GMT",
+        "modified_time": "",
+        "time": "Sun, 13 Dec 2026 18:40:06 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdzkwWHRIWXBhcGZYR2RJVlVUNldXMjBJMG5qUERTdzdBSXZpLXVTMG12OU9jZ1VtbVFETjBZWm53SVdhT2xrUTZOMkpidmdGbWliSEg0ZUt1TkI0a0tzM01Lcm5QR0FKaTl4dWtXenc0VEZjVXlJLUVreGZwZDBMVHFYZVEyd05BQmVTS1pkRUh5Qjh0ZGJlVDRRY1NQWHpPSW1randtWVpaR0xBY3l5cjl6RVpaQUYwRTlzSUpNa3JsNXhvNERfWXdaX2o3aG1PWGFrLWpHTGd2SEd1RGdrT05R?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}

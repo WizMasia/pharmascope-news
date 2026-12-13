@@ -1,0 +1,552 @@
+{
+  "date": "2026-12-06",
+  "total": 288,
+  "version": 1,
+  "generated_at": "2026-12-06T06:30:44.722646+09:00",
+  "korean": {
+    "total": 127,
+    "categories": {
+      "의약품": 19,
+      "의약산업": 20,
+      "의약정책": 17,
+      "의약단체": 16,
+      "의약관련정부기관": 9,
+      "의료현장": 7,
+      "약국·약사": 3,
+      "의료정책·인력": 10,
+      "전통의학": 3,
+      "감염·보건": 23
+    },
+    "top_articles": [
+      {
+        "title": "알보테크, 아일리아 바이오시밀러 FDA 승인..美 4분기 출시",
+        "source": "매일경제 증권",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:매일경제 증권+28 | 최신:1일+10 | 키워드+20 | 순위:53위+2",
+        "snippet": "아일리아 바이오시밀러가 상호교환 가능 제품으로 FDA 승인을 받아 미국 매출 확대 기대가 커졌어요. 리제네론과의 합의로 올해 4분기 진입이 가능하고, AVT05&#183;AVT03 승인 기대도 있어요. 다만 출시 일정과 매출 규모가 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://stock.mk.co.kr/news/view/1211789"
+      },
+      {
+        "title": "교차고용법 후폭풍…'약사&#183;한약사&#183;국회&#183;정부 논의기구' 삐걱",
+        "source": "데일리팜",
+        "importance": 59,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:1일+10 | 키워드+20 | 순위:18위+5",
+        "snippet": "대한한약사회가 약사&#183;한약사 교차고용 금지법(약사법 개정안)의 국회 보건복지위 법안심사소위원회 통과와 관련해 법안은 물론 부대의견에도 합의한 사실이 없다는 입장을 내놓으면서 후속 조치로 추진돼야 할 사회적 논의기구 출범이 시작부터 장벽을 맞이하게 됐다. 3일 한약사회는 교차고용법 소위 통과로 인한 후폭풍으로 직능 내부 의견충돌을 겪고 있는 모양새다.",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.dailypharm.com/user/news/345345"
+      },
+      {
+        "title": "식품의약품안전처(처장 오유경)가 ‘임상시험용의약품 GMP 평가 운영지침(공무원 지침서)’을 개정했다고 밝혔다.",
+        "source": "medicalworldnews.co.kr",
+        "importance": 57,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:medicalworldnews.co.kr+10 | 최신:6시간+20 | 키워드+25 | 순위:49위+2",
+        "snippet": "식품의약품안전처(처장 오유경)가 ‘임상시험용의약품 GMP 평가 운영지침(공무원 지침서)’을 개정했다고 밝혔다.◆제출자료 4종으로 줄이고 현장 실태조사 원칙이번 개정의 핵심은 임상시험용의약품 GMP 평가에도 ‘의약품등 품목별 사전 GMP 평가 운영지침’을 적용해 평가 체계를 정비한 것이다.먼저 제출자료가 간소화됐다. 기존 11종이던 GMP 평가 자료는 ‘의약",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.medicalworldnews.co.kr/news/view.php?idx=1510978825"
+      },
+      {
+        "title": "AI로 제약사 일하는 방식 바꾼다…보령의 경영 혁신 실험",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:1일+10 | 키워드+20 | 순위:115위+2",
+        "snippet": "보령이 인공지능(AI)을 신약개발뿐 아니라 허가와 품질관리, 생산, 사업 운영 등 기업 활동 전반에 적용하는 경영 혁신에 나선다. 미국 AI 전문기업의 플랫폼을 전사적으로 도입하는 동시에 지분 투자까지 단행하며 기술과 자본을 아우르는 전략적 협력관계를 구축한다. 보령(대표이사 김정균)은 제약기업에 특화된 AI 네이티브 운영체제를 개발하는 미국 케이론(Che",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=423344"
+      },
+      {
+        "title": "먹는 궤양성대장염 신약 '벨시피티', 공단 약가협상 돌입",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:15시간+10 | 키워드+20 | 순위:98위+2",
+        "snippet": "궤양성대장염 신약 ‘벨시피티정2mg(에트라시모드)’이 급여 등재 마지막 절차인 국민건강보험공단과의 약가협상에 들어갔다. 급여 등재가 이뤄지면 제포시아와 젤잔즈, 린버크 등이 진입한 경구용 궤양성대장염 치료제 시장에 새로운 선택지가 추가될 전망이다. 4일 업계에 따르면, 에베레스트메디신코리아는 벨시피티의 건강보험 등재를 위한 공단 협상을 시작했다. 지난 10",
+        "published_time": "15시간",
+        "modified_time": "",
+        "time": "15시간",
+        "url": "https://www.dailypharm.com/user/news/345403"
+      },
+      {
+        "title": "식약처, 임상시험용의약품 GMP 평가 지침 개정…제출자료 11종서 4종으로",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:1일+10 | 키워드+20 | 순위:47위+2",
+        "snippet": "식품의약품안전처가 임상시험용의약품 제조 및 품질관리기준(GMP) 평가 체계를 정비했다. 현행 규정에 맞춰 평가 제출자료를 기존 11종에서 4종으로 간소화하는 한편, 현장 실태조사를 평가 원칙으로 적용하고 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=11&amp;cat3=0&amp;nid=336139"
+      },
+      {
+        "title": "식약처 신속심사 4년간 의약품 62개 허가…84% 중증&#183;희귀질환 치료제",
+        "source": "광주매일신문 on MSN",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:광주매일신문 on MSN+10 | 최신:5시간+20 | 키워드+20 | 순위:109위+2",
+        "snippet": "-평균 심사 기간 66근무일…법정 처리 기한의 73% 수준 -기존 치료제 없는 질환 대상 의약품 35개 -국산 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.msn.com/ko-kr/%EA%B3%BC%ED%95%99/%EC%83%9D%EB%AC%BC%ED%95%99/%EC%8B%9D%EC%95%BD%EC%B2%98-%EC%8B%A0%EC%86%8D%EC%8B%AC%EC%82%AC-4%EB%85%84%EA%B0%84-%EC%9D%98%EC%95%BD%ED%92%88-62%EA%B0%9C-%ED%97%88%EA%B0%80-84-%EC%A4%91%EC%A6%9D-%ED%9D%AC%EA%B7%80%EC%A7%88%ED%99%98-%EC%B9%98%EB%A3%8C%EC%A0%9C/ar-AA2iW1Xj?ocid=BingNewsVerp"
+      },
+      {
+        "title": "[제약공시 책갈피] 12월 1주차 - SK바이오팜&#183;휴온스 外",
+        "source": "메디파나 뉴스",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:5시간+20 | 키워드+5 | 순위:117위+2",
+        "snippet": "[메디파나뉴스 = 이정수 기자] 2026년 12월 1주차(11.30~12.4)에는 SK바이오팜이 미국 바이오헤이븐과 체결한 뇌전증 신약 후보물질 '오파칼림'에 대한 독점 권리 양수 거래를 마무리했다. 지난 9월 미국 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=423452"
+      },
+      {
+        "title": "한약&#183;생약제제 허가심사 달라진다…'복합성분' 특성 반영 규제 재정비",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:1일+10 | 키워드+20 | 순위:54위+2",
+        "snippet": "기사의 본문 내용은 이 글자크기로 변경됩니다. 식품의약품안전처(처장 오유경)가 한약(생약)제제의 특성을 반영한 허가&#183;심사체계 재정비에 속도를 내고 있다. 다양한 성분이 복합적으로 작용하고 원생약에 따라 품질 편차가 발생할 수 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550683"
+      },
+      {
+        "title": "한국제약바이오협회, 무균의약품 GMP 이행 기술 자료집 2종 발간",
+        "source": "MEDI:GATE NEWS",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:MEDI:GATE NEWS+10 | 최신:12시간+15 | 키워드+20 | 순위:94위+2",
+        "snippet": "[메디게이트뉴스 이지원 기자] 한국제약바이오협회가 무균의약품 제조&#183;품질관리 분야의 개정 GMP 기준 이행을 지원하기 위해 '필터 사용 전 멸균 후 완전성 시험(PUPSIT) 기술 자료집'과 '동결건조공정 중 배리어 기술&#183;이송 시스템 기술 자료집' 2종을 마련해 배포했다고 4일 밝혔다. 식품의약품안전처는 지난달 27일 무균의약품 GMP 기준",
+        "published_time": "12시간",
+        "modified_time": "",
+        "time": "12시간",
+        "url": "https://www.medigatenews.com/news/2595882580"
+      }
+    ],
+    "top_keywords": [
+      [
+        "GMP",
+        14
+      ],
+      [
+        "신약",
+        10
+      ],
+      [
+        "급여",
+        9
+      ],
+      [
+        "약가",
+        7
+      ],
+      [
+        "허가",
+        6
+      ],
+      [
+        "임상",
+        6
+      ],
+      [
+        "제네릭",
+        4
+      ],
+      [
+        "한약",
+        4
+      ],
+      [
+        "백신",
+        4
+      ],
+      [
+        "심사",
+        3
+      ],
+      [
+        "FDA",
+        3
+      ],
+      [
+        "식약처",
+        3
+      ],
+      [
+        "수출",
+        3
+      ],
+      [
+        "마운자로",
+        2
+      ],
+      [
+        "바이오시밀러",
+        2
+      ],
+      [
+        "ADC",
+        2
+      ],
+      [
+        "특허",
+        2
+      ],
+      [
+        "비만",
+        1
+      ],
+      [
+        "위고비",
+        1
+      ],
+      [
+        "생약",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "데일리팜",
+        5
+      ],
+      [
+        "medicaldaily.co.kr",
+        5
+      ],
+      [
+        "메디파나 뉴스",
+        5
+      ],
+      [
+        "메디포뉴스",
+        5
+      ],
+      [
+        "약업닷컴",
+        4
+      ],
+      [
+        "의학신문",
+        4
+      ],
+      [
+        "약사공론",
+        4
+      ],
+      [
+        "팜뉴스 on MSN",
+        4
+      ],
+      [
+        "nursenews",
+        3
+      ],
+      [
+        "MEDI:GATE NEWS",
+        2
+      ],
+      [
+        "더바이오",
+        2
+      ],
+      [
+        "머니투데이",
+        2
+      ],
+      [
+        "청년의사",
+        2
+      ],
+      [
+        "광주매일신문 on MSN",
+        1
+      ],
+      [
+        "이포커스",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 109,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 24,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 8,
+      "Traditional & Complementary Medicine": 2
+    },
+    "top_articles": [
+      {
+        "title": "Could Traditional Herbs Point to New Parkinson's Treatments? - Dr. Axe",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 17:03:05 GMT+5 | 키워드+25 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPcTFMSnQ2V3RPM0xrZThhQWRkVDNhN2tBWC1jNEM1cmEzMWlmX2lvOXFPSDI1b0JtRW81c211UTFDX2J6cHJWdHRkODdKRmc5Z2FQX05rMW95NHRfVjJ6NWpCcG9SOEdtSC15OGI2RT",
+        "published_time": "Sat, 05 Dec 2026 17:03:05 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 17:03:05 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcTFMSnQ2V3RPM0xrZThhQWRkVDNhN2tBWC1jNEM1cmEzMWlmX2lvOXFPSDI1b0JtRW81c211UTFDX2J6cHJWdHRkODdKRmc5Z2FQX05rMW95NHRfVjJ6NWpCcG9SOEdtSC15OGI2RTFrVG9XNG43bzVqSG0wbU52VW9TN2RPOXZobncteW9BZHIwX0E1OFdqTDZMZk4xTVZ1UnBTRjh3?oc=5"
+      },
+      {
+        "title": "Allergy Drug Pipeline 2026: Top 5 FDA, Clinical Trial Updates in Anaphylaxis, HAE - HCPLive",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 16:04:40 GMT+5 | 키워드+30 | 순위:109위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuVjhLaGQ0aFpUMkNKVHBfUHFvYmF0UkN3QUkwTkFvSm1BSXlwWC1YZndpZm9EWU9mT0h6UjFPa1g4eUJhaGRobHJ4bFR4MDdvLS1HT2hBNEhXRTNfWHR3ZVNTSEcxVktSYj",
+        "published_time": "Sat, 05 Dec 2026 16:04:40 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 16:04:40 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuVjhLaGQ0aFpUMkNKVHBfUHFvYmF0UkN3QUkwTkFvSm1BSXlwWC1YZndpZm9EWU9mT0h6UjFPa1g4eUJhaGRobHJ4bFR4MDdvLS1HT2hBNEhXRTNfWHR3ZVNTSEcxVktSYjZBWV8yRkliOVJuU2NfMTF2WmlrVHU5VVoyaXVuSDJWcw?oc=5"
+      },
+      {
+        "title": "FDA approves breakthrough drug to treat advanced pancreatic cancer - ABC News - Breaking News, Latest News and Videos",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 11:29:50 GMT+5 | 키워드+30 | 순위:110위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzVOaEFzN0VYZFQ1VGFmaFZsVUNRTmg5TGhOTk1MVDBSVENmejFfQmJta29jaDJ4Qk5NWTkxc2QzRUhpRDJleU9BZTkxYUV4YzZDRnNIY2tkeHJMcTF5S0ZKV3lGVFAwTXlGYkE4QX",
+        "published_time": "Sat, 05 Dec 2026 11:29:50 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 11:29:50 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzVOaEFzN0VYZFQ1VGFmaFZsVUNRTmg5TGhOTk1MVDBSVENmejFfQmJta29jaDJ4Qk5NWTkxc2QzRUhpRDJleU9BZTkxYUV4YzZDRnNIY2tkeHJMcTF5S0ZKV3lGVFAwTXlGYkE4QXRna1VOQ2RmVXE4eTl6TjdRS09XUFlqaFBOQmN2aDN0d3E1Y1pvZDlfcmJSVlF0dVZwbFpUamhBLWIyUTVJVFHSAbMBQVVfeXFMUFFHQm1SOGhLWmFEZ29HVmNYSnEzcnAwZjdvMXhwT2pWbkhTMzY4ZkUxT1IwYlFVZy1oSXl6a0E0V3I1czJKdko2SHJaWUZSNU5OaDU5b1BfNkVRNjJ4aHFzN3NRYnNPZndPQmhoVXpOZEhmY0JvbmVKSWNaRnkxdlVNWHdoazhGY2lMSnpXZnZ4YTJ0Z19RNDdSQ0VsM3hoUm1YWjJuN0ZMdlphSkZNWWNGUmM?oc=5"
+      },
+      {
+        "title": "Out With the Mice, In With the Chips: The Future of Drug Testing Is Here - Barron's",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 10:30:00 GMT+5 | 키워드+30 | 순위:112위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNT2JnSXViWURkQmFlLVpKd2JVWTdLd1VMUVpEV0Z1QVE4OWxOMXR6ZEZtVzU3N3VvWnZZcWd5MlZBWE84UHE0d3NQMjNEUWQzVWJHbWZCWjFoVXlTMjNGWUVlVkJjalBHYzQxVFdJal",
+        "published_time": "Sat, 05 Dec 2026 10:30:00 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 10:30:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT2JnSXViWURkQmFlLVpKd2JVWTdLd1VMUVpEV0Z1QVE4OWxOMXR6ZEZtVzU3N3VvWnZZcWd5MlZBWE84UHE0d3NQMjNEUWQzVWJHbWZCWjFoVXlTMjNGWUVlVkJjalBHYzQxVFdJalJaVHJXVUpoLVBiVkZ6T1hzeTJzQXcyUldmaXVwdXFGU2ZBS0lHNHFmWlpIckFKc0g3c0liMklfbUZzcVdMOF8xTQ?oc=5"
+      },
+      {
+        "title": "A Miami-developed test can screen more than 150 drugs on a child's own cancer cells—but it is not FDA-approved yet - Medical Daily",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 17:00:12 GMT+5 | 키워드+30 | 순위:113위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNeE5aNXhiRnpKeXB3Y2Z5VllsdjdldElESUlYdVZkclF0VW56T3VJcEJrTU1SamN3R2VvZWJLTVV5QUl3MzgybUVpalRjQ1BBZ2hVbzRvMXllYnRwVmIwQUwzYktpdDZZQjlVT2RrLT",
+        "published_time": "Sat, 05 Dec 2026 17:00:12 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 17:00:12 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeE5aNXhiRnpKeXB3Y2Z5VllsdjdldElESUlYdVZkclF0VW56T3VJcEJrTU1SamN3R2VvZWJLTVV5QUl3MzgybUVpalRjQ1BBZ2hVbzRvMXllYnRwVmIwQUwzYktpdDZZQjlVT2RrLTZNNVhRSWRfOGlBNkd4X1hBWTdPSQ?oc=5"
+      },
+      {
+        "title": "Regulating prices of life-saving drugs urgent - The Financial Express",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 18:14:13 GMT+5 | 키워드+30 | 순위:121위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxONW5laDF0Qi1PQkUtYzZYa3h4dkI4ei1RNWpCZWNyY3dJRVV5cnMyZjA1N0c2eWpHNkhxQUFqNVNsaXAwTzhZSXQ1Q1ZlUVAybWxEblFnU244S2pUWFY1cGFkaWVocFYwNlJPUTRPQW",
+        "published_time": "Sat, 05 Dec 2026 18:14:13 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 18:14:13 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONW5laDF0Qi1PQkUtYzZYa3h4dkI4ei1RNWpCZWNyY3dJRVV5cnMyZjA1N0c2eWpHNkhxQUFqNVNsaXAwTzhZSXQ1Q1ZlUVAybWxEblFnU244S2pUWFY1cGFkaWVocFYwNlJPUTRPQW5kaHlCbWJydFFyQTBlZlN0VHZkbENWNmxCb3FyY09sWVQtWEk?oc=5"
+      },
+      {
+        "title": "Colorectal Cancer Drugs Market to Reach US$19.96 Billion by 2033 - openPR.com",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 17:55:25 GMT+5 | 키워드+30 | 순위:127위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOVklCbkhLM1JHaS1tVlRTcVFuUUJJVnpGMlNMVFpzLWNTOXF0cXh1WDV6RngySHpOb3F0aDhsYWZ4ZEVuYWgzSmRCeVlxNlVNSGNMVHp6ZW5wRVhpUWtKeDA2OWJpb280UkozbTllc2",
+        "published_time": "Sat, 05 Dec 2026 17:55:25 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 17:55:25 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVklCbkhLM1JHaS1tVlRTcVFuUUJJVnpGMlNMVFpzLWNTOXF0cXh1WDV6RngySHpOb3F0aDhsYWZ4ZEVuYWgzSmRCeVlxNlVNSGNMVHp6ZW5wRVhpUWtKeDA2OWJpb280UkozbTllc2JJZ0dMc0piTlE4UVB2d2pYVWl2aFhhUVAwRC1hTldHTmVZenUtQzk0WVJlbXBaU1Z2bHc?oc=5"
+      },
+      {
+        "title": "Oral Velexbru Becomes First FDA-Approved Brain Lymphoma Drug, With 68% Responding - inkl",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 13:00:33 GMT+5 | 키워드+30 | 순위:128위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHNZNFFKMVBEZDZZY0hDYTdkZFliTE1BTFpwUE1sZDFxdUNfLUtJTGFySzhuWF9tZjZVdVplTjVqV3ROcWdiY0tZMV91dEZWWlBGQ1FiN0wyUHhiaHBleFJ3R2JPUVRYZldOMTRoZ0",
+        "published_time": "Sat, 05 Dec 2026 13:00:33 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 13:00:33 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHNZNFFKMVBEZDZZY0hDYTdkZFliTE1BTFpwUE1sZDFxdUNfLUtJTGFySzhuWF9tZjZVdVplTjVqV3ROcWdiY0tZMV91dEZWWlBGQ1FiN0wyUHhiaHBleFJ3R2JPUVRYZldOMTRoZ01TLUFCUDBWSEt5aHBuRGZsSDZXeVd0emw0a1MzWkt4V1d5azZMMkgzT0hPVmZ2bGx1cndSNUpIOGc?oc=5"
+      },
+      {
+        "title": "Only 35% Of New Drug Prescriptions Result In Patient Treatment, Sparking Debate Over Pharma's Measurement Problem - London Insider",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 14:16:19 GMT+5 | 키워드+30 | 순위:132위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV21JSmxWRWE4d1dQWEVvY3NhbEtmdXBUS2lLNi03aUVBbmc0dUdkSTZscW5qOWdud0VNQWVWSENkRDJQMFdaUlVRNzctT0NCSkFFcEQ4UndNV1RZQUtTTjJfZXZySnBWRVVFSXZuMW",
+        "published_time": "Sat, 05 Dec 2026 14:16:19 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 14:16:19 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV21JSmxWRWE4d1dQWEVvY3NhbEtmdXBUS2lLNi03aUVBbmc0dUdkSTZscW5qOWdud0VNQWVWSENkRDJQMFdaUlVRNzctT0NCSkFFcEQ4UndNV1RZQUtTTjJfZXZySnBWRVVFSXZuMWk4OEdRSGpidlBFdFB6M21HLXRhMVQ3VGxIZmhhZGxxS2tjM1RHUkFDaVZVZERrcENnX3NCbHB5THBCYUZCNDdTY1NzNlNuMWJGV3lKdzFuYXZYVzJqYlBmUkUydThsSU0tTmswNnlB?oc=5"
+      },
+      {
+        "title": "Patient-derived cancer models mirror drug response rates in human clinical trials - Florida Hospital News and Healthcare Report",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 14:23:26 GMT+5 | 키워드+30 | 순위:133위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQd3RYdTJEalk0a2lidGtzLVc0SHhkbzdsb2hWTmZtWW1nUVgwaWF2YnotbjNTM0IzOUpJeEFibmVpN2VpT2FMenY5MkFRbW9kMkZMcm9DLU1WWDA4V1ZfckVoVkpIUGJrNGxteUdlal",
+        "published_time": "Sat, 05 Dec 2026 14:23:26 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 14:23:26 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd3RYdTJEalk0a2lidGtzLVc0SHhkbzdsb2hWTmZtWW1nUVgwaWF2YnotbjNTM0IzOUpJeEFibmVpN2VpT2FMenY5MkFRbW9kMkZMcm9DLU1WWDA4V1ZfckVoVkpIUGJrNGxteUdlalcyS05mU3lsazA4YWxGUTVieV9LRkVockRKQ1hCZUJNdnp5Zy1udzY0Q2gzLXg2aDBjNnoxTkxzUDB1bmF2QjlyU0JEZjVzN0g5TzZqMDZuSkoxVTRDZW04SUZR?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        14
+      ],
+      [
+        "biosimilar",
+        3
+      ],
+      [
+        "clinical trial",
+        2
+      ],
+      [
+        "manufacturing",
+        2
+      ],
+      [
+        "obesity",
+        1
+      ],
+      [
+        "approval",
+        1
+      ],
+      [
+        "regulation",
+        1
+      ],
+      [
+        "pricing",
+        1
+      ],
+      [
+        "recall",
+        1
+      ],
+      [
+        "safety",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 52,
+    "languages": {
+      "French / 프랑스어": 2,
+      "German / 독일어": 1,
+      "Spanish / 스페인어": 4,
+      "Italian / 이탈리아어": 7,
+      "Portuguese / 포르투갈어": 0,
+      "Dutch / 네덜란드어": 2,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 1,
+      "Turkish / 터키어": 1,
+      "Russian / 러시아어": 6,
+      "Japanese / 일본어": 0,
+      "Chinese Simplified / 중국어": 0,
+      "Chinese Traditional / 대만": 0,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 1,
+      "Indonesian / 인도네시아어": 9,
+      "Hindi / 힌디어": 4,
+      "Arabic / 아랍어": 4,
+      "Hebrew / 히브리어": 0,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "L'industrie pharmaceutique trouve des moteurs de croissance dans la réforme et l'innovation. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 18:18:17 GMT+5 | 키워드+20 | 순위:3위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPU0VNdlRRYm5SMEREa0ZZSW1aUVZpampWZUJDak9Pd2RvNjVqT2VMaXhoRDNSRGRUVndSbTktUWtWREprUWk1WEZTMkJzSkRzWkh4eWhxS3dQbGNIWnNmNC1BM1V6aFptSGFsMzlTWS",
+        "published_time": "Sat, 05 Dec 2026 18:18:17 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 18:18:17 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU0VNdlRRYm5SMEREa0ZZSW1aUVZpampWZUJDak9Pd2RvNjVqT2VMaXhoRDNSRGRUVndSbTktUWtWREprUWk1WEZTMkJzSkRzWkh4eWhxS3dQbGNIWnNmNC1BM1V6aFptSGFsMzlTWS1SVHY2TnduT3pZYUZmNTc3SFVhd3IwUkdVRmxsNw?oc=5"
+      },
+      {
+        "title": "De farmaceutische industrie vindt groeistimulansen in hervormingen en innovatie. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 14:49:12 GMT+5 | 키워드+20 | 순위:3위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPTVZHU29UcWdMSGI1X0ZEcGJ6SG5zM1ZsZ1E0b29OUGhOUWtqejBkc045c2VjN0h6aEhCQ3ZpRUU4UDB2ZG5rZ3hBQ1hDR3oyRTJJeFUzME83eEdfOHc3ZDd3azB6aWdGeTBHRTQ0T0",
+        "published_time": "Sat, 05 Dec 2026 14:49:12 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 14:49:12 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTVZHU29UcWdMSGI1X0ZEcGJ6SG5zM1ZsZ1E0b29OUGhOUWtqejBkc045c2VjN0h6aEhCQ3ZpRUU4UDB2ZG5rZ3hBQ1hDR3oyRTJJeFUzME83eEdfOHc3ZDd3azB6aWdGeTBHRTQ0T01rS3RJMXU3Vk5TU3BTcWpZampJb2xxT2JTaW9hMw?oc=5"
+      },
+      {
+        "title": "Tańsze leki i mniej braków w aptekach? UE chce zmienić rynek farmaceutyczny - Newsmax Polska",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 15:34:00 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE9XcEFfQWZpZFg5TmVWa2JDanlqM0tGZ0ktQ2FLQVhyNTNmMVFrTDJSUjREOVR3aC1ZME8ySEJ4VU1sV0J6U1hFQkpyakJuU3cwcTNoOHZreWE1V3lLZlFmQ3FTaFBuWEZYUFR5S2",
+        "published_time": "Sat, 05 Dec 2026 15:34:00 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 15:34:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE9XcEFfQWZpZFg5TmVWa2JDanlqM0tGZ0ktQ2FLQVhyNTNmMVFrTDJSUjREOVR3aC1ZME8ySEJ4VU1sV0J6U1hFQkpyakJuU3cwcTNoOHZreWE1V3lLZlFmQ3FTaFBuWEZYUFR5S25za3BaWml5OHlsOEQycGFBZzB6dno5RDhQU0hWRWlCX0lBUXp4Wjc0cUdrWE5nSzI2ek1UX1hkQVpQbXVtNUpBZGUtczI5QQ?oc=5"
+      },
+      {
+        "title": "อุตสาหกรรมยาพบว่าการปฏิรูปและนวัตกรรมเป็นปัจจัยขับเคลื่อนการเติบโต - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 14:47:14 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOQXMzdE9FdEFYSC1aSWdPNTFKOS1BVjJ2TTduNENTS0NFejBGajRNRXY1Sm9wNUZaams3X2hUOU5zdlVfWWZMeWFiLTlGMWhNM0ZVSkJIcUE0UkJXMVo0VXJhUFVBMFdhNlFjbVRMWW",
+        "published_time": "Sat, 05 Dec 2026 14:47:14 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 14:47:14 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQXMzdE9FdEFYSC1aSWdPNTFKOS1BVjJ2TTduNENTS0NFejBGajRNRXY1Sm9wNUZaams3X2hUOU5zdlVfWWZMeWFiLTlGMWhNM0ZVSkJIcUE0UkJXMVo0VXJhUFVBMFdhNlFjbVRMWWpsRS1ra2ZwMm1wbm9LWFlkdkliMU1pWEZ3OGtZZg?oc=5"
+      },
+      {
+        "title": "Industri farmasi menemukan pendorong pertumbuhan dalam reformasi dan inovasi. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 05 Dec 2026 15:27:21 GMT+5 | 키워드+25 | 순위:10위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3YycGlnZTV5STJZMUF2NVN3Q3BXOFhub3VfZ0lQeldheV9tcWd4R1hUYTBmSk5peVhRUDZ0ZG12d3ZKZmlsTnRFVFRlNUljRXlCM3ZPVXpjVDI5T01SWmxKSlQ4VldReGJyUFpNYU",
+        "published_time": "Sat, 05 Dec 2026 15:27:21 GMT",
+        "modified_time": "",
+        "time": "Sat, 05 Dec 2026 15:27:21 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3YycGlnZTV5STJZMUF2NVN3Q3BXOFhub3VfZ0lQeldheV9tcWd4R1hUYTBmSk5peVhRUDZ0ZG12d3ZKZmlsTnRFVFRlNUljRXlCM3ZPVXpjVDI5T01SWmxKSlQ4VldReGJyUFpNYURHRFpaNUxLaTg1X1hYTGtTYi15cUtMTlFXNTcyQQ?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}

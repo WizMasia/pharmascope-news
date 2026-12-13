@@ -1,0 +1,568 @@
+{
+  "date": "2026-12-05",
+  "total": 400,
+  "version": 1,
+  "generated_at": "2026-12-05T06:30:46.098340+09:00",
+  "korean": {
+    "total": 192,
+    "categories": {
+      "의약품": 23,
+      "의약산업": 25,
+      "의약정책": 21,
+      "의약단체": 20,
+      "의약관련정부기관": 23,
+      "의료현장": 24,
+      "약국·약사": 7,
+      "의료정책·인력": 25,
+      "전통의학": 3,
+      "감염·보건": 21
+    },
+    "top_articles": [
+      {
+        "title": "알보테크, 아일리아 바이오시밀러 FDA 승인..美 4분기 출시",
+        "source": "매일경제 증권",
+        "importance": 70,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:매일경제 증권+28 | 최신:30분+20 | 키워드+20 | 순위:136위+2",
+        "snippet": "아일리아 바이오시밀러가 상호교환 가능 제품으로 FDA 승인을 받아 미국 매출 확대 기대가 커졌어요. 리제네론과의 합의로 올해 4분기 진입이 가능하고, AVT05&#183;AVT03 승인 기대도 있어요. 다만 출시 일정과 매출 규모가 ...",
+        "published_time": "30분",
+        "modified_time": "",
+        "time": "30분",
+        "url": "https://stock.mk.co.kr/news/view/1211789"
+      },
+      {
+        "title": "먹는 궤양성대장염 신약 '벨시피티', 공단 약가협상 돌입",
+        "source": "데일리팜",
+        "importance": 66,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+20 | 순위:122위+2",
+        "snippet": "[데일리팜=정흥준 기자] 궤양성대장염 신약 ‘벨시피티정2mg(에트라시모드)’이 급여 등재 마지막 절차인 국민건강보험공단과의 약가협상에 들어갔다. 급여 등재가 이뤄지면 제포시아와 젤잔즈 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.dailypharm.com/user/news/345403"
+      },
+      {
+        "title": "'FDA 심사자료' 해외 공유…K-바이오 진출 탄력?",
+        "source": "뉴시스",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:뉴시스+28 | 최신:1일+10 | 키워드+20 | 순위:135위+2",
+        "snippet": "[서울=뉴시스]황재희 기자 = 미국 식품의약국(FDA)이 신약을 심사한 상세 심사 자료를 다른 국가도 활용할 수 있도록 하는 제도를 마련하면서 글로벌 시장 진출에 탄력이 붙을 수 있을지 주목된다. 3일 관련 업계에 따르면, ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.newsis.com/view/NISX20261203_0003894115"
+      },
+      {
+        "title": "&quot;상급종합병원은 중증 진료에 집중&quot;…의료질평가 13년 만에 전면 개편",
+        "source": "아시아경제",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:아시아경제+28 | 최신:1일+10 | 키워드+20 | 순위:138위+2",
+        "snippet": "정부가 의료기관의 기능과 역할에 맞춰 의료질평가 체계를 13년 만에 전면 개편한다. 상급종합병원은 중증&#183;고난도 진료에, 종합병원은 지역 거점병원으로서의 역할에 집중하도록 평가 기준을 분리하고 보상체계도 단계적으로 바꾼다. 보건복지부는 3일 열린 '제3차 의료질평가심의위원회'에서 이 같은 내용의 2028년도 의료질평가 지표안을 심의&#183;의결했다",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://view.asiae.co.kr/article/2026120309162000366"
+      },
+      {
+        "title": "교차고용법 후폭풍…'약사&#183;한약사&#183;국회&#183;정부 논의기구' 삐걱",
+        "source": "데일리팜",
+        "importance": 59,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:15시간+10 | 키워드+20 | 순위:18위+5",
+        "snippet": "대한한약사회가 약사&#183;한약사 교차고용 금지법(약사법 개정안)의 국회 보건복지위 법안심사소위원회 통과와 관련해 법안은 물론 부대의견에도 합의한 사실이 없다는 입장을 내놓으면서 후속 조치로 추진돼야 할 사회적 논의기구 출범이 시작부터 장벽을 맞이하게 됐다. 3일 한약사회는 교차고용법 소위 통과로 인한 후폭풍으로 직능 내부 의견충돌을 겪고 있는 모양새다.",
+        "published_time": "15시간",
+        "modified_time": "",
+        "time": "15시간",
+        "url": "https://www.dailypharm.com/user/news/345345"
+      },
+      {
+        "title": "실패 딛고 다시 미국행…K신약의 끝나지 않은 허가 전쟁",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+10 | 순위:132위+2",
+        "snippet": "국내 제약바이오기업들이 임상 실패와 개발 중단, 허가 신청 철회 등의 시행착오를 딛고 미국 신약 허가에 도전하고 있다. 국내 상업화에 성공한 신약을 앞세워 미국 후기 임상에 나서는 기업도 등장했다. 비보존은 비마약성 진통제 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://m.dailypharm.com/user/news/345398"
+      },
+      {
+        "title": "한미약품, '아이커비스' 첫 제네릭 허가&#183;우판권 동시 획득",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+10 | 순위:133위+2",
+        "snippet": "한미약품이 한국산텐제약의 안구건조증 치료제 아이커비스점안액0.1%(성분명 시클로스포린)의 첫 제네릭 품목허가와 우선판매품목허가(우판권)를 동시에 획득했다. 식품의약품안전처는 4일 한미약품의 아이포린디점안액0.1%(시클로스포린 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.dailypharm.com/user/news/345406"
+      },
+      {
+        "title": "제약바이오협회, 무균의약품 개정 GMP 이행 지원 기술 자료집 2종 배포",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:5시간+20 | 키워드+10 | 순위:104위+2",
+        "snippet": "한국제약바이오협회 (회장 노연홍)는 무균의약품 제조&#183;품질관리 분야의 개정 GMP 기준 이행을 지원하기 위해 「필터 사용 전 멸균 후 완전성 시험 (PUPSIT) 기술 자료집」과 「동결건조공정 중 배리어 기술&#183;이송 시스템 기술 자료집」 등 기술 자료집 2종을 마련해 배포했다.",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=all&amp;nid=336179"
+      },
+      {
+        "title": "식약처, 임상시험용의약품 GMP 평가 지침 개정…제출자료 11종서 4종으로",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:23시간+10 | 키워드+20 | 순위:130위+2",
+        "snippet": "식품의약품안전처가 임상시험용의약품 제조 및 품질관리기준(GMP) 평가 체계를 정비했다. 현행 규정에 맞춰 평가 제출자료를 기존 11종에서 4종으로 간소화하는 한편, 현장 실태조사를 평가 원칙으로 적용하고 ...",
+        "published_time": "23시간",
+        "modified_time": "",
+        "time": "23시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=11&amp;cat3=0&amp;nid=336139"
+      },
+      {
+        "title": "부작용 예측부터 의약품 개발&#183;규제까지…K-PREDICT 시범 시작",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:5시간+20 | 키워드+10 | 순위:134위+2",
+        "snippet": "보건당국이 약물 부작용 예측 플랫폼 시범운영을 시작했다. 약을 복용하는 한국인 만성질환자 진료&#183;검사 기록과 유전체&#183;단백체&#183;대사체 데이터를 연계해 부작용 예측 연구에 활용한다. 향후 의약품 안전성 평가에 활용할 규제기술까지 개발한다는 구상이다. 식품의약품안전처 식품의약품안전평가원은 4일 서울 중구 프레지던트호텔에서 'Beyond O",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=423437"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        26
+      ],
+      [
+        "GMP",
+        18
+      ],
+      [
+        "급여",
+        14
+      ],
+      [
+        "심사",
+        9
+      ],
+      [
+        "허가",
+        8
+      ],
+      [
+        "약가",
+        7
+      ],
+      [
+        "식약처",
+        6
+      ],
+      [
+        "한약",
+        5
+      ],
+      [
+        "임상",
+        5
+      ],
+      [
+        "FDA",
+        4
+      ],
+      [
+        "마운자로",
+        2
+      ],
+      [
+        "바이오시밀러",
+        2
+      ],
+      [
+        "백신",
+        2
+      ],
+      [
+        "비만",
+        1
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "제네릭",
+        1
+      ],
+      [
+        "생약",
+        1
+      ],
+      [
+        "ADC",
+        1
+      ],
+      [
+        "CDMO",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "약사공론",
+        8
+      ],
+      [
+        "데일리팜",
+        7
+      ],
+      [
+        "약업닷컴",
+        7
+      ],
+      [
+        "의학신문",
+        5
+      ],
+      [
+        "팜뉴스 on MSN",
+        5
+      ],
+      [
+        "메디포뉴스",
+        4
+      ],
+      [
+        "medicaldaily.co.kr",
+        3
+      ],
+      [
+        "뉴데일리 경제",
+        3
+      ],
+      [
+        "nursenews",
+        3
+      ],
+      [
+        "메디파나 뉴스",
+        3
+      ],
+      [
+        "조선비즈 on MSN",
+        2
+      ],
+      [
+        "스페셜타임스",
+        2
+      ],
+      [
+        "biobookmedia",
+        2
+      ],
+      [
+        "더바이오",
+        2
+      ],
+      [
+        "머니투데이",
+        2
+      ]
+    ]
+  },
+  "english": {
+    "total": 111,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 6,
+      "Traditional & Complementary Medicine": 5
+    },
+    "top_articles": [
+      {
+        "title": "Approval Is Just One Piece of the Specialty Drug Pie - AJMC",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 14:00:00 GMT+5 | 키워드+30 | 순위:268위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUZiX2MtMVlvbjFhOTF6aTNmeG9RN1N0bGdkRmZkajVsVk00RkhxUVhqdnJ2anlpbExxVTBjRXdGT0t3YnlVS1E0andNUk55QzI1a2ZYS1pFUHUwVWJKcEtmVnM5X2JRQk1sNmdmTm",
+        "published_time": "Fri, 04 Dec 2026 14:00:00 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 14:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUZiX2MtMVlvbjFhOTF6aTNmeG9RN1N0bGdkRmZkajVsVk00RkhxUVhqdnJ2anlpbExxVTBjRXdGT0t3YnlVS1E0andNUk55QzI1a2ZYS1pFUHUwVWJKcEtmVnM5X2JRQk1sNmdmTmJvQlF4TXRGT2FnNjMyZE1wQzMwVzg?oc=5"
+      },
+      {
+        "title": "IDEAYA Biosciences Announces FDA Acceptance of New Drug Application for Darovasertib in Combination with Crizotinib for Patients with Metastatic Uveal Melanoma - AIM at Melanoma Foundation",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 20:17:25 GMT+5 | 키워드+30 | 순위:269위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimgJBVV95cUxQX09GcnVNa2JNT21HUWlxdnJ1VVRiTnRSbWstUnBUVFNYbnZ1cU5MWTdldGZRd0NRamNoR2MxVDhMQXRXRFdKdmxULS1Jdjl4enVXZGVPSjd2Mk52XzBWUDEwazVPSGFZNGs0cExTUz",
+        "published_time": "Fri, 04 Dec 2026 20:17:25 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 20:17:25 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQX09GcnVNa2JNT21HUWlxdnJ1VVRiTnRSbWstUnBUVFNYbnZ1cU5MWTdldGZRd0NRamNoR2MxVDhMQXRXRFdKdmxULS1Jdjl4enVXZGVPSjd2Mk52XzBWUDEwazVPSGFZNGs0cExTUzVTcWF6bUJ5R2kzdGdEOERzbDdSMmlKTlM3a2ZDdlZ5NEY5aERKU1FzcFVfNklDTXVVWTlxOThlVVdOY1RYV3B4Uzhta185ZWtBbVZZUjJmZjZpWWduLUFZbXZoN2NQSjRmZzZadnVGTFNaZXU3WkFTcFFreEQyeHF5dmxBcTMwNTE1dFhhUXFRZXB5THM3ZFJ6YjdSR0JiajBUWklIS2VkalNRb05LNUY0R3c?oc=5"
+      },
+      {
+        "title": "Deciphera, Ono Pharma Drug Becomes First FDA-Approved Therapy for Rare Brain Cancer - MedCity News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 20:31:13 GMT+5 | 키워드+30 | 순위:270위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQNU9jY290WS0yajBnM0YwWVlrSWR1bVhTeTRNaGZOeU1lbVQxWWNpX1BCd2NoYnJrYXd1VmdhdTVlSWZpVlU1b3Fhd3JGbHlvMzAwZ0huMGpnNC1BM0JYTlcwVUdPV0lJelFJa0xORF",
+        "published_time": "Fri, 04 Dec 2026 20:31:13 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 20:31:13 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNU9jY290WS0yajBnM0YwWVlrSWR1bVhTeTRNaGZOeU1lbVQxWWNpX1BCd2NoYnJrYXd1VmdhdTVlSWZpVlU1b3Fhd3JGbHlvMzAwZ0huMGpnNC1BM0JYTlcwVUdPV0lJelFJa0xORFM1YnB0a0Yzd2xsd05LeVd0RzBlUG4xY3hQLTNpaUdDYlhPSy1TeWROTFdIQ2NSTm0zQ0hpc2Z6RHRxLTJGNWlSaXNFTW8?oc=5"
+      },
+      {
+        "title": "Gilead expands $1.3B deal with Genesis - Drug Discovery News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 18:18:04 GMT+5 | 키워드+30 | 순위:276위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQd0xPM3dXRUZEWWlCakFTbnk4aXNHNWJkZUlYMmdZa09TU0F4N19OSkYtN09weXJsMm4xclRkUzlSaWsyXzJsblpvWjhoZXNTSl9BWU1zdW1ONnp4SzVGTE9uUi1Cb0xkMEVkWXd6dl",
+        "published_time": "Fri, 04 Dec 2026 18:18:04 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 18:18:04 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd0xPM3dXRUZEWWlCakFTbnk4aXNHNWJkZUlYMmdZa09TU0F4N19OSkYtN09weXJsMm4xclRkUzlSaWsyXzJsblpvWjhoZXNTSl9BWU1zdW1ONnp4SzVGTE9uUi1Cb0xkMEVkWXd6dlBqd0R5aFBfelg0UGpGQ2FVaEFXWQ?oc=5"
+      },
+      {
+        "title": "EU Pharma Law Cuts Drug Reviews to 180 Days - PharmTech.com",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 15:21:50 GMT+5 | 키워드+30 | 순위:278위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1ta2tsT2lwV0h2ektONDN4eGxpa1pjSWtLbXhBWEVrWTAtOFFxSHNWQnREdVk1TmhwaTJiLTdoZ092S2xxWDFSeHI3elMzQ09PMDhuOHpnOVlwU05CdzJWRndTMHBwZ3Q3emhHRGg3M3",
+        "published_time": "Fri, 04 Dec 2026 15:21:50 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 15:21:50 GMT",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ta2tsT2lwV0h2ektONDN4eGxpa1pjSWtLbXhBWEVrWTAtOFFxSHNWQnREdVk1TmhwaTJiLTdoZ092S2xxWDFSeHI3elMzQ09PMDhuOHpnOVlwU05CdzJWRndTMHBwZ3Q3emhHRGg3M3dMWTFUTGc1OGlWM0Ita3c?oc=5"
+      },
+      {
+        "title": "EU overhauls drug rules to speed reviews, revamp exclusivity and stimulate innovation - Fierce Pharma",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 18:57:00 GMT+5 | 키워드+30 | 순위:284위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWZZdWtaWXlMZk9ZTkxCNEpPcFplQXhVNHAxUTh3NXdUekxUMGVGck04MUFrTFpmRGpHZnRJaVdlbllrRUhaTEpSQTJDSUxhQV9yd2t5cWk3cDBNa21kM1ZmUVBtOTM3dDNTcGxRVU",
+        "published_time": "Fri, 04 Dec 2026 18:57:00 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 18:57:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWZZdWtaWXlMZk9ZTkxCNEpPcFplQXhVNHAxUTh3NXdUekxUMGVGck04MUFrTFpmRGpHZnRJaVdlbllrRUhaTEpSQTJDSUxhQV9yd2t5cWk3cDBNa21kM1ZmUVBtOTM3dDNTcGxRVU1KeDA0QzJXbXRIZzlFT1prMGhhbVRvaDhXOExncm9aNTVHZy1VcDdLYmRaYTFVN1hGMWVNNUtWdi14Q0UyTE1BYlhYOUh4UDh3?oc=5"
+      },
+      {
+        "title": "The $200-million market in faster FDA drug reviews - The Pharma Letter",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 11:07:17 GMT+5 | 키워드+30 | 순위:286위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNZm1TSFRzQlBtQXdkdUlPUDlSazN1OFBsTVFxdjVERXhHYWpIRV9tSWdaaTY2WDdFZW9PVEUwR1ZPTU90YzJ5RlhXVlhTa2RXV0RrSG9hNEJQVjM3N3ZNaXlyckl0ZzZQZ2QxRkl4YX",
+        "published_time": "Fri, 04 Dec 2026 11:07:17 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 11:07:17 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZm1TSFRzQlBtQXdkdUlPUDlSazN1OFBsTVFxdjVERXhHYWpIRV9tSWdaaTY2WDdFZW9PVEUwR1ZPTU90YzJ5RlhXVlhTa2RXV0RrSG9hNEJQVjM3N3ZNaXlyckl0ZzZQZ2QxRkl4YXprR0RTVGN3aU1ia2RVWTFfUVg2M21nek8xQWFndDFZVzhvZ01H?oc=5"
+      },
+      {
+        "title": "The 1983 law that reshaped rare disease drug development - The Pharma Letter",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 10:16:36 GMT+5 | 키워드+30 | 순위:287위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQSWQtZTVhUXVNZzE0WjRnWUtSVkI5U24wRW9VcjMxd0xGN19PcFRNd0xyaHpxM205cVFuYzBPOHo4NXdscFIxcGl1VGtPRlc4dzcyZi1vN09saE1rRWc4ZjdHQTlaQlUtSWRDQnM3Y1",
+        "published_time": "Fri, 04 Dec 2026 10:16:36 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 10:16:36 GMT",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSWQtZTVhUXVNZzE0WjRnWUtSVkI5U24wRW9VcjMxd0xGN19PcFRNd0xyaHpxM205cVFuYzBPOHo4NXdscFIxcGl1VGtPRlc4dzcyZi1vN09saE1rRWc4ZjdHQTlaQlUtSWRDQnM3Y1ktQVB6VGtOTUczVE9vOVkydDJvNjQ2Y1hRemFzd3BackpBdjRESkVhUXdJVzlwZw?oc=5"
+      },
+      {
+        "title": "Generic Drugmakers Set to Launch Cheaper Cancer Pill - ETPharma",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 14:18:06 GMT+5 | 키워드+30 | 순위:293위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOai1kQkRDV2pyVU1iRkszNkZUSnMxblhhUF83Qmc4cUJzSWtXS3pWUWw1Ri1DV3ZIUlV1dVVCVlZ3ZUc4TTlkWHAzbzNiXzd3dG1VSG9GbFR6V3JOYWpYYTRzNDN2TGZOY2huUnlwa2",
+        "published_time": "Fri, 04 Dec 2026 14:18:06 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 14:18:06 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOai1kQkRDV2pyVU1iRkszNkZUSnMxblhhUF83Qmc4cUJzSWtXS3pWUWw1Ri1DV3ZIUlV1dVVCVlZ3ZUc4TTlkWHAzbzNiXzd3dG1VSG9GbFR6V3JOYWpYYTRzNDN2TGZOY2huUnlwa2ZVMTJqLWZ6TE11VWdTaExXaFJJOWoxUEY2NTliclpyeGhZYjJQcjVqMXo3NzhxNjByOGFqamtfdU1acmpqSlVlVDM3Wi1GYlRCUWdYaU5oN1lkUllOTVHSAcsBQVVfeXFMTVA2U2UybmQwa084TTlLZjdCRjlMM2thRmlxVF8tajdjSVVKTS05OEhZT3JjZFZkTjVKcnF2RGFOVDZqVmRTd1RpTGdJNVQ4RmF0QjViYmpNc29vd0thNzR1QURZRWUtTF9qWWUzbjR5azBXWmotbTI4ZmxHaXlFdDFjUV9lcVM0UWs5LU10Z1hnc0xHUFI1WmdxQXJTcW5lMVlLNGJtQlY0bnpQNVpONTVmSWlnMW9Va1E1d1Q0WXd1NUo3TDVzX01uMWs?oc=5"
+      },
+      {
+        "title": "FDA approves first drug for CNS lymphoma - STAT",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 17:39:48 GMT+5 | 키워드+30 | 순위:295위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNS2t2TjctV2lqLW9oa0FtT0tURnBZT3JLZGQxeHBjd2lWQWRGaFdfNTFrTXdYZ2lCMWhHcXJxRXo2dnZtZW1YREZFaVhwRU45S0tqNnprRC14Vkd0cmVBQUhGYzRlcmFnaTRqbXpxUW",
+        "published_time": "Fri, 04 Dec 2026 17:39:48 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 17:39:48 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS2t2TjctV2lqLW9oa0FtT0tURnBZT3JLZGQxeHBjd2lWQWRGaFdfNTFrTXdYZ2lCMWhHcXJxRXo2dnZtZW1YREZFaVhwRU45S0tqNnprRC14Vkd0cmVBQUhGYzRlcmFnaTRqbXpxUWNKTFNERzFvVDJTZnVVa1JyX3pLSWREbmc4aWczdHBubVRwbG5O?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        16
+      ],
+      [
+        "manufacturing",
+        9
+      ],
+      [
+        "generic",
+        6
+      ],
+      [
+        "biosimilar",
+        4
+      ],
+      [
+        "approval",
+        4
+      ],
+      [
+        "recall",
+        3
+      ],
+      [
+        "GLP-1",
+        2
+      ],
+      [
+        "clinical trial",
+        2
+      ],
+      [
+        "quality",
+        2
+      ],
+      [
+        "obesity",
+        1
+      ],
+      [
+        "GMP",
+        1
+      ],
+      [
+        "vaccine",
+        1
+      ],
+      [
+        "regulation",
+        1
+      ],
+      [
+        "pricing",
+        1
+      ],
+      [
+        "patent",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 97,
+    "languages": {
+      "French / 프랑스어": 4,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 8,
+      "Portuguese / 포르투갈어": 10,
+      "Dutch / 네덜란드어": 1,
+      "Swedish / 스웨덴어": 2,
+      "Polish / 폴란드어": 3,
+      "Turkish / 터키어": 4,
+      "Russian / 러시아어": 9,
+      "Japanese / 일본어": 1,
+      "Chinese Simplified / 중국어": 8,
+      "Chinese Traditional / 대만": 5,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 0,
+      "Indonesian / 인도네시아어": 10,
+      "Hindi / 힌디어": 6,
+      "Arabic / 아랍어": 5,
+      "Hebrew / 히브리어": 1,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "भारत और अमेरिका मिलकर आयुर्वेद और योग को देंगे बढ़ावा, डॉक्टरों के समूह में हुआ समझौता - दैनिक भास्कर हिन्दी",
+        "source": "",
+        "importance": 63,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+28 | 최신:Fri, 04 Dec 2026 17:28:54 GMT+5 | 키워드+20 | 순위:12위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcDVsa3VfQWZiYnVxVmlZWElhUGRLSG9YN1BMVmxoRkZzdERiSHA2Q3BTYnBqYlZxUkRIZ2xYODlUeWFOSXFRV2dfdTF5Rzd0MzZ0LUlvTU1MSVg0WV9nVlVhQjBjaUtMcmpFalpwY1",
+        "published_time": "Fri, 04 Dec 2026 17:28:54 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 17:28:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcDVsa3VfQWZiYnVxVmlZWElhUGRLSG9YN1BMVmxoRkZzdERiSHA2Q3BTYnBqYlZxUkRIZ2xYODlUeWFOSXFRV2dfdTF5Rzd0MzZ0LUlvTU1MSVg0WV9nVlVhQjBjaUtMcmpFalpwY1Vvd1R3WXRMTV8zSENYQlQtRFJ4M0JyeFBvYU5oM01BQjhCbUQtTkhaNF9UU25OLW5OS3daYzNZRUk5RDEyUkJVZ3B1Y3VaNXBzRW9TemJrbEw1UQ?oc=5"
+      },
+      {
+        "title": "Avrupa, yeni ilaç geliştirme yarışında geriliyor - Medimagazin",
+        "source": "",
+        "importance": 58,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 09:45:37 GMT+5 | 키워드+25 | 순위:5위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmhjSHVzajBEZWhSQ3JpSkVkOXpZLWtzdVg4NVhuRFVDbjRtaFdKVHI0U3lmT0VZSXBtZFdHQTE1dUFUMmFKV3JOR3ZzXzNuYmZ0UTJOcmU4R29FZnBsY015UzV2alpPNld6MU1TaE",
+        "published_time": "Fri, 04 Dec 2026 09:45:37 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 09:45:37 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmhjSHVzajBEZWhSQ3JpSkVkOXpZLWtzdVg4NVhuRFVDbjRtaFdKVHI0U3lmT0VZSXBtZFdHQTE1dUFUMmFKV3JOR3ZzXzNuYmZ0UTJOcmU4R29FZnBsY015UzV2alpPNld6MU1TaEJGVXM2amx3a3g4VC04Rk1SdkszNVZCcWpiWDVhYkl1SHNCNHBZVGhRWA?oc=5"
+      },
+      {
+        "title": "Stroomlijn de vergunningsprocedures en verhoog de normen voor marktbeheer in de farmaceutische industrie. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 11:27:44 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeXdBb2xSaGNrWWM1S0R3M1JKQmpOaC01cnpONTUxWDA5M0dLQ1MzSlNCMUxLNWMtRXJrOURrcEFNdTAzSUwxWXBDSk1uek56Rjd5UUh1WHRSbzhZcVlpZ0VZODBOUThHaGhJRnI2aD",
+        "published_time": "Fri, 04 Dec 2026 11:27:44 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 11:27:44 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeXdBb2xSaGNrWWM1S0R3M1JKQmpOaC01cnpONTUxWDA5M0dLQ1MzSlNCMUxLNWMtRXJrOURrcEFNdTAzSUwxWXBDSk1uek56Rjd5UUh1WHRSbzhZcVlpZ0VZODBOUThHaGhJRnI2aDBUcExDSnk1V2s5V1ZwMVNyRFRkaFp4VHROYkhj?oc=5"
+      },
+      {
+        "title": "2026年の漢方トレンドは『五苓散』と『半夏厚朴湯』　クラシエ薬品が市場動向と「かぜの初期対処」を解説 - ｄメニューニュース",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 09:35:00 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPRFU2azR4dDJ6UFZQbkw2S1BCckhNZmxLNWJBelIzZ1cwMUkxcDNZNXgtYldPRndQVU81ZDNua3VReHBoWUJZZWgzWDRJb2JqdHFicWp5RnJ6TjNzT29kQWVLTHpDVTNQMFdZWVFYU2",
+        "published_time": "Fri, 04 Dec 2026 09:35:00 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 09:35:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRFU2azR4dDJ6UFZQbkw2S1BCckhNZmxLNWJBelIzZ1cwMUkxcDNZNXgtYldPRndQVU81ZDNua3VReHBoWUJZZWgzWDRJb2JqdHFicWp5RnJ6TjNzT29kQWVLTHpDVTNQMFdZWVFYU2VwSnE0Uk43ZjZscGs0Wk1fdTg4SXBaWHg1Y0k2dkZEXzI5Z9IBkgFBVV95cUxPRFU2azR4dDJ6UFZQbkw2S1BCckhNZmxLNWJBelIzZ1cwMUkxcDNZNXgtYldPRndQVU81ZDNua3VReHBoWUJZZWgzWDRJb2JqdHFicWp5RnJ6TjNzT29kQWVLTHpDVTNQMFdZWVFYU2VwSnE0Uk43ZjZscGs0Wk1fdTg4SXBaWHg1Y0k2dkZEXzI5Zw?oc=5"
+      },
+      {
+        "title": "סמינר מדעי על פיתוח הרפואה המסורתית הוייטנאמית. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 04 Dec 2026 13:26:14 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNUXIyOGFReXZ5RzRmYWlRN0xSNmdiNVk0am5MdmhTNll2VmN0NW9QLXYwXzhicHE1VDlDcTFEZ0NHUjhaM0QzdlpBS1ZOdlBKSVp0Q29MSFItX2VldTBxdkt3SEE2Slo5WEpGS1gxVF",
+        "published_time": "Fri, 04 Dec 2026 13:26:14 GMT",
+        "modified_time": "",
+        "time": "Fri, 04 Dec 2026 13:26:14 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUXIyOGFReXZ5RzRmYWlRN0xSNmdiNVk0am5MdmhTNll2VmN0NW9QLXYwXzhicHE1VDlDcTFEZ0NHUjhaM0QzdlpBS1ZOdlBKSVp0Q29MSFItX2VldTBxdkt3SEE2Slo5WEpGS1gxVFlwWWd2aEFHYzM3TWlpZEtybzFIQ0l1THVIVkE?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}

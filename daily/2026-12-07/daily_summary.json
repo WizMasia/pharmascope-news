@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-07",
+  "total": 258,
+  "version": 1,
+  "generated_at": "2026-12-07T06:30:44.467045+09:00",
+  "korean": {
+    "total": 141,
+    "categories": {
+      "의약품": 24,
+      "의약산업": 21,
+      "의약정책": 20,
+      "의약단체": 11,
+      "의약관련정부기관": 11,
+      "의료현장": 8,
+      "약국·약사": 2,
+      "의료정책·인력": 24,
+      "전통의학": 1,
+      "감염·보건": 19
+    },
+    "top_articles": [
+      {
+        "title": "먹는 궤양성대장염 신약 '벨시피티', 공단 약가협상 돌입",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:1일+10 | 키워드+20 | 순위:119위+2",
+        "snippet": "궤양성대장염 신약 ‘벨시피티정2mg(에트라시모드)’이 급여 등재 마지막 절차인 국민건강보험공단과의 약가협상에 들어갔다. 급여 등재가 이뤄지면 제포시아와 젤잔즈, 린버크 등이 진입한 경구용 궤양성대장염 치료제 시장에 새로운 선택지가 추가될 전망이다. 4일 업계에 따르면, 에베레스트메디신코리아는 벨시피티의 건강보험 등재를 위한 공단 협상을 시작했다. 지난 10",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.dailypharm.com/user/news/345403"
+      },
+      {
+        "title": "오유경 식약처장 &quot;신약 240일 내 허가, 내년 상반기 1호 탄생 기대&quot;",
+        "source": "히트뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:5시간+20 | 키워드+10 | 순위:66위+2",
+        "snippet": "[히트뉴스=최선재 기자] 식품의약품안전처가 의약품 허가&#183;심사 혁신과 바이오의약품 위탁개발생산(CDMO) 산업 지원, 국가필수의약품 공급 안정에 주력한다. 또 신약 허가 기간 단축과 허가 전 제조 의약품 판매를 위한 제도 개선을 추진할 계획이다.오유경 식약처장은 4일 식약처 전문지 기자단과의 간담회에서 내년에 추진될 주요 정책 방향과 구체적인 목표를",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81408"
+      },
+      {
+        "title": "美 FDA 고위직 잦은 교체, 제약바이오 규제 환경 불확실성 증폭",
+        "source": "medicaldaily.co.kr",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:medicaldaily.co.kr+10 | 최신:4시간+20 | 키워드+20 | 순위:65위+2",
+        "snippet": "바이오파마다이브(BioPharma Dive)가 최근 시각화 리포트를 통해 미국 식품의약국(FDA) 고위직의 유례없는 인적 교체 현상을 집중 조명했다. 잦은 리더십 변화가 신약 승인 및 규제 방향성에 미칠 파급력과 산업계가 ...",
+        "published_time": "4시간",
+        "modified_time": "",
+        "time": "4시간",
+        "url": "https://www.medicaldaily.co.kr/post/126223"
+      },
+      {
+        "title": "여수시, 독감 환자 4주 연속 증가…예방접종 참여 당부",
+        "source": "전남일보",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:전남일보+10 | 최신:6시간+20 | 키워드+20 | 순위:114위+2",
+        "snippet": "전남광주통합특별시 여수시는 최근 독감 (인플루엔자) 환자가 늘어남에 따라 고위험군을 비롯한 시민들의 예방접종 참여를 당부한다고 7일 밝혔다. 질병관리청에 따르면 독감 환자는 최근 4주 연속 증가세를 이어가고 있으며 어린이와 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089899"
+      },
+      {
+        "title": "10년 기다린 IPF 치료옵션 '오페브', 신년 급여 확대 기대",
+        "source": "데일리팜",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+5 | 순위:118위+2",
+        "snippet": "10년 동안 비급여로 머물렀던 오페브의 특발성폐섬유증 보험급여 확대에 대한 기대감이 상승하고 있다. 취재 결과, 최근 한국베링거인겔하임과 국민건강보험공단은 오페브의 특발성폐섬유증(IPF, Idiopathic Pulmonary ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.dailypharm.com/user/news/345416"
+      },
+      {
+        "title": "“국민과 함께하는 K-제약바이오”…‘기술수출’ 넘어 ‘국민 일상’ 속으로",
+        "source": "약업닷컴",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:5시간+20 | 키워드+5 | 순위:61위+2",
+        "snippet": "&#169;약업신문=김홍식 기자한국제약바이오협회가 유튜브와 인스타그램 등 주요 SNS를 전면에 내세워 대국민 소통 방식의 체질 개선에 나섰다.난해한 의약학 전문 용어와 기업 중심의 실적 발표에서 벗어나, 국민이 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=12&amp;nid=336189"
+      },
+      {
+        "title": "AI시대 변화하는 약국…약사의 새로운 역할 모색",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:2시간+20 | 키워드+10 | 순위:63위+2",
+        "snippet": "대한약국학회 (회장 주상훈)는 지난 6일 대한약사회관 4층 대강당에서 '변화하는 치료, 진화하는 약국: AI시대, 약사의 새로운 역할'을 주제로 2026년도 정기총회 및 정기학술대회를 개최했다.",
+        "published_time": "2시간",
+        "modified_time": "",
+        "time": "2시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550788"
+      },
+      {
+        "title": "&quot;AI 경고 없어도 처방 검토는 약사 몫…약무 실무 지침 필요&quot;",
+        "source": "메디파나 뉴스",
+        "importance": 49,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:1일+10 | 키워드+5 | 순위:12위+10",
+        "snippet": "약국 실무에 인공지능(AI)이 자리잡으면, 과연 편리해지기만 하는 것일까. 업무는 편리해지지만 약사가 추가로 검증해야 할 사항도 생긴다. 이에 처방 검토와 복약지도에서 약사의 확인 의무와 책임 범위를 지침으로 명확히 해야 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=423429"
+      },
+      {
+        "title": "[글로벌 바이오워치]中 우시, 제조시설 인수…CDMO 역량 강화",
+        "source": "비즈워치",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:비즈워치+10 | 최신:11시간+15 | 키워드+20 | 순위:126위+2",
+        "snippet": "글로벌 바이오의약품 위탁개발생산(CDMO) 기업 우시바이오로직스가 중국 내 바이오의약품 생산시설 인수를 추진한다. 기존 생산거점에 신규 시설을 추가해 원료의약품(DS)부터 완제의약품(DP)까지 아우르는 제조 ...",
+        "published_time": "11시간",
+        "modified_time": "",
+        "time": "11시간",
+        "url": "https://news.bizwatch.co.kr/article/healthcare/2026/12/04/0017"
+      },
+      {
+        "title": "부작용 예측부터 의약품 개발&#183;규제까지…K-PREDICT 시범 시작",
+        "source": "메디파나 뉴스",
+        "importance": 46,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:1일+10 | 키워드+10 | 순위:63위+2",
+        "snippet": "보건당국이 약물 부작용 예측 플랫폼 시범운영을 시작했다. 약을 복용하는 한국인 만성질환자 진료&#183;검사 기록과 유전체&#183;단백체&#183;대사체 데이터를 연계해 부작용 예측 연구에 활용한다. 향후 의약품 안전성 평가에 활용할 규제기술까지 개발한다는 구상이다. 식품의약품안전처 식품의약품안전평가원은 4일 서울 중구 프레지던트호텔에서 'Beyond O",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=423437"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        15
+      ],
+      [
+        "허가",
+        14
+      ],
+      [
+        "급여",
+        11
+      ],
+      [
+        "식약처",
+        11
+      ],
+      [
+        "약가",
+        8
+      ],
+      [
+        "백신",
+        6
+      ],
+      [
+        "FDA",
+        5
+      ],
+      [
+        "수출",
+        5
+      ],
+      [
+        "마운자로",
+        4
+      ],
+      [
+        "GMP",
+        3
+      ],
+      [
+        "임상",
+        3
+      ],
+      [
+        "R&D",
+        3
+      ],
+      [
+        "GLP-1",
+        2
+      ],
+      [
+        "심사",
+        2
+      ],
+      [
+        "위고비",
+        1
+      ],
+      [
+        "공급망",
+        1
+      ],
+      [
+        "CRO",
+        1
+      ],
+      [
+        "CDMO",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "medicaldaily.co.kr",
+        6
+      ],
+      [
+        "의학신문",
+        3
+      ],
+      [
+        "데일리팜",
+        2
+      ],
+      [
+        "메디칼업저버",
+        2
+      ],
+      [
+        "메디파나 뉴스",
+        2
+      ],
+      [
+        "더바이오",
+        1
+      ],
+      [
+        "비즈워치",
+        1
+      ],
+      [
+        "조선비즈 on MSN",
+        1
+      ],
+      [
+        "한국스포츠통신",
+        1
+      ],
+      [
+        "메디컬투데이 on MSN",
+        1
+      ],
+      [
+        "약업닷컴",
+        1
+      ],
+      [
+        "약사공론",
+        1
+      ],
+      [
+        "theggnews",
+        1
+      ],
+      [
+        "메트로신문",
+        1
+      ],
+      [
+        "히트뉴스",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 68,
+    "categories": {
+      "Drugs & Therapies": 13,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 0,
+      "Regulatory Agencies": 5,
+      "Traditional & Complementary Medicine": 0
+    },
+    "top_articles": [
+      {
+        "title": "FDA Issues Revised Draft Guidance on Electronic Postmarketing Drug Safety Reports via ESG NextGen - CASRAI",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 11:37:36 GMT+5 | 키워드+30 | 순위:16위+5",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmhaZG8yTkJ0bmdDX09iTFFxUFotb2xnSkN6a0ZsSk1vQkttZkJzZEk0Q3hsdl90MnNBT3hZV29zT041a1pPOHhwNm1tTWs1Q1l3N19uR09WanVfaDVuQTVZLW9MMUt1SUs4M2JyY2",
+        "published_time": "Sun, 06 Dec 2026 11:37:36 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 11:37:36 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmhaZG8yTkJ0bmdDX09iTFFxUFotb2xnSkN6a0ZsSk1vQkttZkJzZEk0Q3hsdl90MnNBT3hZV29zT041a1pPOHhwNm1tTWs1Q1l3N19uR09WanVfaDVuQTVZLW9MMUt1SUs4M2JyY2c3dkJHR0UtSldUS1RyQXVWV3VLd2tfcE1ucEpJcnMzSGdwNmgyXzA0VGRwVWtKNzFOSGN0LWxET2JsVHM?oc=5"
+      },
+      {
+        "title": "Common Cancer Drug Linked to a Rare and Unexpected Skin Reaction - SciTechDaily",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 16:21:18 GMT+5 | 키워드+30 | 순위:40위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPWF85U2ZaQ1BnT3cyYVQ2U01kamFwRlZaNGY1b0hjSFdKZ09TakNpMzFZSnpXUTNpYkxzNjNYd1pFZktabENGYU5LX2ZRMnRYTDlxQ3ZXWnFyVEtZY292aUJoVWZCazJQVDVsVDZqZ0",
+        "published_time": "Sun, 06 Dec 2026 16:21:18 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 16:21:18 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWF85U2ZaQ1BnT3cyYVQ2U01kamFwRlZaNGY1b0hjSFdKZ09TakNpMzFZSnpXUTNpYkxzNjNYd1pFZktabENGYU5LX2ZRMnRYTDlxQ3ZXWnFyVEtZY292aUJoVWZCazJQVDVsVDZqZ0J1c2F6VEdwWUR5cHd4MG5lS09iUDJZWFJkMWZ2RFBmd0ZoZXVs?oc=5"
+      },
+      {
+        "title": "CatalYm Collects €140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug - MedCity News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 15:21:04 GMT+5 | 키워드+30 | 순위:41위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBwbmp6M3dTM3RVY0p1MWRMcUpqNzBKMnJvWnZZZl9MTkEtQnMzeFBwRHJhMVJlWmYxR2xVRVNEZEdpekswdWhITlQ5R09RWVdBUC1adEY5ajNsV2hheHVLeGJCTkJQck00d1NNVExJV2",
+        "published_time": "Sun, 06 Dec 2026 15:21:04 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 15:21:04 GMT",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwbmp6M3dTM3RVY0p1MWRMcUpqNzBKMnJvWnZZZl9MTkEtQnMzeFBwRHJhMVJlWmYxR2xVRVNEZEdpekswdWhITlQ5R09RWVdBUC1adEY5ajNsV2hheHVLeGJCTkJQck00d1NNVExJV2tKVTJaRFJDOFF4NVlfWDg?oc=5"
+      },
+      {
+        "title": "FDA Approves First Drug for Rare Brain Lymphoma - Eastern Shore Undercover",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 12:46:31 GMT+5 | 키워드+30 | 순위:42위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOeXNjbDgtU0VWRFcwcVFNN3pJY3ZiejdKRVFmTlhoX0s3VTg4Z0w3anAzT2lMdlZ2T3RiWjRHRjYwakQxQTFrWWp5TmU0RnZ4YXFqMWJCTFY4eDhiREZzU2oyVHZsVzhObWljQUJFem",
+        "published_time": "Sun, 06 Dec 2026 12:46:31 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 12:46:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeXNjbDgtU0VWRFcwcVFNN3pJY3ZiejdKRVFmTlhoX0s3VTg4Z0w3anAzT2lMdlZ2T3RiWjRHRjYwakQxQTFrWWp5TmU0RnZ4YXFqMWJCTFY4eDhiREZzU2oyVHZsVzhObWljQUJFemZwRTJka2YyQWlKZHNFYTV0Tnp1RzRPVEtVYlMtU2w2dWlwVTZncnpzcU0wVV9PYTQ?oc=5"
+      },
+      {
+        "title": "‘I feel I’ve let him down’: Father devastated after HSE group rejects funding for son’s drug - BreakingNews.ie",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 10:27:27 GMT+5 | 키워드+30 | 순위:45위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUERTZi1QUjl1MjZxWjZ1QUd5cldPYlY3RXE2YU05dU1DQ2VTTU1vNUhvcTN4elNDLWRiTkhlRkRXWDA5dTNRU0tqekhnaWxRNW5EbXh2dVYtc0E2clVYd0I2VEVxQUFkTjc0UkRFR0",
+        "published_time": "Sun, 06 Dec 2026 10:27:27 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 10:27:27 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUERTZi1QUjl1MjZxWjZ1QUd5cldPYlY3RXE2YU05dU1DQ2VTTU1vNUhvcTN4elNDLWRiTkhlRkRXWDA5dTNRU0tqekhnaWxRNW5EbXh2dVYtc0E2clVYd0I2VEVxQUFkTjc0UkRFR0VrOVVmRW8xRWpiR09ST2tpMDY3OGMtTTVzSmhGNG83dUM2b3J0UU8tZlJCRGJCclRzNl9sT2xxRWF3eGJ4MTRpOVg0R2FRSFBWbU10MUZ4RXdKRFdYaEkwUWkweE9haVFuQnc?oc=5"
+      },
+      {
+        "title": "Engineers uncover how some cancer drugs accidentally help cancer cells survive - Medical Xpress",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 17:00:01 GMT+5 | 키워드+30 | 순위:48위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzVpVVdtd19UcnV0d3plSG5SNzNUWjJlQWxRTmdzNjNlNjBmZzNuNFdaaDRlLVdCd0g2TklMOXBaMEJjaE5xdkZWNGZ2UGh2b1JpQk45czNvWklpNHBPbW9SUU9PT25DX0hHU0s3R2",
+        "published_time": "Sun, 06 Dec 2026 17:00:01 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 17:00:01 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzVpVVdtd19UcnV0d3plSG5SNzNUWjJlQWxRTmdzNjNlNjBmZzNuNFdaaDRlLVdCd0g2TklMOXBaMEJjaE5xdkZWNGZ2UGh2b1JpQk45czNvWklpNHBPbW9SUU9PT25DX0hHU0s3R2pWamFNbFVGN3k5cENpMzRlNUJENjRWVWRVSDVJ?oc=5"
+      },
+      {
+        "title": "Thailand seeks Oxford partnership to become global drug and vaccine discovery hub - Khaosod English",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 09:29:57 GMT+5 | 키워드+30 | 순위:51위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOFR1OWZ0dUZrNUExMTRQYUlpWXBMcWdBVHlpaWlIYW01YkZSUV9YbDVQd283VVNZSGFsYndKZkl5bENQNElOaktGNjYzdm9ZQzBhQkdhTDVVWUw2N1FyVlltRHFDNkR0VGxmVEk1YV",
+        "published_time": "Sun, 06 Dec 2026 09:29:57 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 09:29:57 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOFR1OWZ0dUZrNUExMTRQYUlpWXBMcWdBVHlpaWlIYW01YkZSUV9YbDVQd283VVNZSGFsYndKZkl5bENQNElOaktGNjYzdm9ZQzBhQkdhTDVVWUw2N1FyVlltRHFDNkR0VGxmVEk1YVBHZGZnQlJjWG9mTThoTWxHWXB2MjNsdTQ5cFZlM0NBSlJqY0cxakpQYnpncTduY3Q0NngxV1o0SGhlN3dtSnZobmZIN0xwUzdjTktCQUdDYmE3SklnNzA5QTV5dE5JcDRXMlBJ0gHTAUFVX3lxTFA4VHU5ZnR1Rms1QTExNFBhSWlZcExxZ0FUeWlpaUhhbTViRlJRX1hsNVB3bzdVU1lIYWxid0pmSXlsQ1A0SU5qS0Y2NjN2b1lDMGFCR2FMNVVZTDY3UXJWWW1EcUM2RHRUbGZUSTVhUEdkZmdCUmNYb2ZNOGhNbEdZcHYyM2x1NDlwVmUzQ0FKUmpjRzFqSlBiemdxN25jdDQ2eDFXWjRIaGU3d21KdmhuZkg3THBTN2NOS0JBR0NiYTdKSWc3MDlBNXl0TklwNFcyUEk?oc=5"
+      },
+      {
+        "title": "Phages Target Drug-Resistant Enterococcus Faecalis - Wisevoter",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 09:46:00 GMT+5 | 키워드+30 | 순위:52위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQWnkzN25GNWpIRjF3U1JzZXdFY1pqUXprTm8zbmRTcjR0RVNHblhDVjg5d3Z6UHh5aGxyamlHT3hpaGlGTk52bmlzWGdHQ05tQk0ta0VOeG9KbkljQ0NBOG05Xy0tWGdJTU9wMjl0ak",
+        "published_time": "Sun, 06 Dec 2026 09:46:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 09:46:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWnkzN25GNWpIRjF3U1JzZXdFY1pqUXprTm8zbmRTcjR0RVNHblhDVjg5d3Z6UHh5aGxyamlHT3hpaGlGTk52bmlzWGdHQ05tQk0ta0VOeG9KbkljQ0NBOG05Xy0tWGdJTU9wMjl0akd0LTY3dVNkakFnN2ZzdXJHdm5LLWRpUVlvUEVsVVpRYi13bE11cXc?oc=5"
+      },
+      {
+        "title": "Chugai Pharmabody Research CEO Futa Mimoto: Singapore is the region’s best base for drug R&D - 联合早报",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 11:59:53 GMT+5 | 키워드+30 | 순위:142위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYzd3cU9sU1h0SElfa1Q5eGpZUlhDdzdnUUhQb0FycUlxOU9jR0FTT21qWjQxZk5CbTRsTHlQckdiYkZQNkQ5LWsyOWVHSHhpNFJQN2lyVjZoRUVNSHNJUTAyblkzdVdTTXdjQ2hubz",
+        "published_time": "Sun, 06 Dec 2026 11:59:53 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 11:59:53 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYzd3cU9sU1h0SElfa1Q5eGpZUlhDdzdnUUhQb0FycUlxOU9jR0FTT21qWjQxZk5CbTRsTHlQckdiYkZQNkQ5LWsyOWVHSHhpNFJQN2lyVjZoRUVNSHNJUTAyblkzdVdTTXdjQ2hubzRmWTJHWThIM3kybzl6ZEVTRDdCamtPT2p1dDcyNGt5RThGQW9QM2NUeU56ZzdqcktYRTBaQ3g4Sk1Dd3ZJU0ZjNE9mT2NuMElKUFI3ZS1lWnJtbGM?oc=5"
+      },
+      {
+        "title": "India seeks shift from drug exports to local manufacturing partnerships - Business & Financial Times",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 13:23:21 GMT+5 | 키워드+30 | 순위:177위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzFkdGhJaG5waERsMHlyRng1dlpheGltcmJfRF9Idl9RUlBkRmJ0NW95cjE1TWhGbXZoVU10UTJBeXlDeFB0Qkl5UlFQZHZ5TlFXYVY3Sm1SQjVxdU9hZFRKYjZFZDEtNTdYMVRzRm",
+        "published_time": "Sun, 06 Dec 2026 13:23:21 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 13:23:21 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzFkdGhJaG5waERsMHlyRng1dlpheGltcmJfRF9Idl9RUlBkRmJ0NW95cjE1TWhGbXZoVU10UTJBeXlDeFB0Qkl5UlFQZHZ5TlFXYVY3Sm1SQjVxdU9hZFRKYjZFZDEtNTdYMVRzRmlqekZLaVVqZlRmbDVlZXpPdkhWTTNnOWZkMWtBS0RoaTBJTFRZelJEYzdRWkw5aGRodXcwVGNEYw?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        3
+      ],
+      [
+        "pricing",
+        3
+      ],
+      [
+        "GLP-1",
+        2
+      ],
+      [
+        "generic",
+        2
+      ],
+      [
+        "vaccine",
+        2
+      ],
+      [
+        "patent",
+        2
+      ],
+      [
+        "obesity",
+        1
+      ],
+      [
+        "GMP",
+        1
+      ],
+      [
+        "manufacturing",
+        1
+      ],
+      [
+        "safety",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 49,
+    "languages": {
+      "French / 프랑스어": 4,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 2,
+      "Italian / 이탈리아어": 1,
+      "Portuguese / 포르투갈어": 2,
+      "Dutch / 네덜란드어": 2,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 0,
+      "Turkish / 터키어": 2,
+      "Russian / 러시아어": 8,
+      "Japanese / 일본어": 1,
+      "Chinese Simplified / 중국어": 2,
+      "Chinese Traditional / 대만": 0,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 4,
+      "Indonesian / 인도네시아어": 6,
+      "Hindi / 힌디어": 2,
+      "Arabic / 아랍어": 2,
+      "Hebrew / 히브리어": 1,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "Moduclick, caneta emagrecedora da Althaia, deve chegar às farmácias entre dezembro e janeiro - O Cafezinho",
+        "source": "",
+        "importance": 61,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+28 | 최신:Sun, 06 Dec 2026 10:30:00 GMT+5 | 키워드+10 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa3VPelEzWmQza2wwU3JjTzBwTGg5Z2FxeS1QdlhsLUtGdTlyaGphc0RfRFhxWUY2X1lRZm5xNVhrR0ZjTFB4a0RmdUZOT09rLWI1LVhsZEdPQ0ViRXp1YTAwbGhzSU96YW8wX1VpZE",
+        "published_time": "Sun, 06 Dec 2026 10:30:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 10:30:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa3VPelEzWmQza2wwU3JjTzBwTGg5Z2FxeS1QdlhsLUtGdTlyaGphc0RfRFhxWUY2X1lRZm5xNVhrR0ZjTFB4a0RmdUZOT09rLWI1LVhsZEdPQ0ViRXp1YTAwbGhzSU96YW8wX1VpZEdfTS1haGp2d0lNQjk2UG9LaTFZYWJ1ajZMenRsc0N2dk1VNHRKRXdaVGJZWURxQ2w1NlBRcWV0OF9OVTM4elFwRHNaZVdHeG5vZGhPT0dqeHMxMHA0T3FhaNIBzgFBVV95cUxQRXc0UWg3X1NScnJ3c0NHN0hFX0kwLWhHZHlWSXViU0NoNHVKazdKZ25nU1pGTjE0aWRfTWhIeGFENjZKb05QaWFZWk1HOWt4UVdmMFFxaVYyWkpxLXAxSGhiYVRxY05NeHBXSFNKYkhvckN0ZmM3QXRlX1BIM2gwbUY3Y1JFQU9zLUVtN0hIQmYxbTA1ekxhXy1INVJKd3YyOFM5TjFIZHFwYVdWd29ZeFNLT2JCN25rSWlSMjBVcjBwblpVQWtpcjNMVlN1Zw?oc=5"
+      },
+      {
+        "title": "De l'élaboration à la décision de remboursement : le travail de l'industrie pharmaceutique pour concevoir et vendre des médicaments - JeChange",
+        "source": "",
+        "importance": 58,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 15:21:00 GMT+5 | 키워드+25 | 순위:5위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdwUE5LNjBab3FPa1pKN3FJdHhYWlNpT1p1NGMteUhnNl9yQW5wcTgxVWd4T2c5Y1RRXzFiT3RWSjdhQVJOcTRnUVREUkVySkxXaXp5aWhkNXVhb09ZanJtc1gyLTd2VHh0NkkweW",
+        "published_time": "Sun, 06 Dec 2026 15:21:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 15:21:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdwUE5LNjBab3FPa1pKN3FJdHhYWlNpT1p1NGMteUhnNl9yQW5wcTgxVWd4T2c5Y1RRXzFiT3RWSjdhQVJOcTRnUVREUkVySkxXaXp5aWhkNXVhb09ZanJtc1gyLTd2VHh0NkkweW1CbENNU2hRTVdKOFkwQUpvbENid2gyWExHSk1iTlAwU2hGZ0ZUYTh4elpraklpQzRFQ25TeTRLLUZpbi1KZGt5eENGOVdBWXg0OUE4SktSX2tmY2Q4bzROUjF3?oc=5"
+      },
+      {
+        "title": "تعمل شركة ها تينه على تطوير منظومة متكاملة من المنتجات الطبيعية والأعشاب الطبية التقليدية من خلال العلوم والتكنولوجيا والتحول الرقمي. - Vietnam.vn",
+        "source": "",
+        "importance": 58,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 09:23:38 GMT+5 | 키워드+25 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXhxZUtvV1Zaa1BrMVFOSXhyN1lhUUM0WjdjZm9fZWpuaTI1Q09HR296aFVDSTNHN28ta0w5dEZOYjJBQ3ZYV0hZTURiVzlFV0lXa1JyUTVtTzVnVURoSC1nWl9fbW13UlJsZWpkSU",
+        "published_time": "Sun, 06 Dec 2026 09:23:38 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 09:23:38 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXhxZUtvV1Zaa1BrMVFOSXhyN1lhUUM0WjdjZm9fZWpuaTI1Q09HR296aFVDSTNHN28ta0w5dEZOYjJBQ3ZYV0hZTURiVzlFV0lXa1JyUTVtTzVnVURoSC1nWl9fbW13UlJsZWpkSUpYOVF3ZDMxekgwZ2ItV1JYNWlQdEUxNHJ5RUVCNGRFbkZscFdRZHZ6U3gzUlFwRWU5aEhzZXlyUUp1MTdUMVNxUk51WmlLVlB0eHVzME1ZZXJ1a0k?oc=5"
+      },
+      {
+        "title": "Canetas de GLP-1 redesenham a disputa na indústria farmacêutica - Exame",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 10:03:24 GMT+5 | 키워드+20 | 순위:3위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkE1a3NTUk8tcWRoQlJ1dVJTTlp0bktCRDlZbDVlMVpOT1BUcnBkM3JWY2Z4RUlxNHZyVUFRUGF5NTdiQ09zQzIxd05BZkFXMG1IUkJKOUZqTFdFZ1FKUzlfa29vY1JrbDVjUWlZbU",
+        "published_time": "Sun, 06 Dec 2026 10:03:24 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 10:03:24 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkE1a3NTUk8tcWRoQlJ1dVJTTlp0bktCRDlZbDVlMVpOT1BUcnBkM3JWY2Z4RUlxNHZyVUFRUGF5NTdiQ09zQzIxd05BZkFXMG1IUkJKOUZqTFdFZ1FKUzlfa29vY1JrbDVjUWlZbUxBZDNhSGZCTm9telY4T1lVUWpWTFprc05jOGdPUEJFdWtnVW96QnUzNHZpUW4?oc=5"
+      },
+      {
+        "title": "Kolaborasi ABG Jadi Kunci, BPOM Dorong Herbal Maluku Jadi Produk Farmasi Unggulan - RRI.co.id",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 06 Dec 2026 10:19:00 GMT+5 | 키워드+25 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNdWlvN3ZZUjZvT2tMQTl1aDhaX3lQUkV5Q25GeEFiSXZoeGotYVNUdjhCWEJVSWJ3cW5GbHBDTDcxSGZWa1ZIMHd1M3BLRThlUmNSTGF2RlNhSjN2Y1hTWkZ3Z1pCRUZ4M2lzZTJzaX",
+        "published_time": "Sun, 06 Dec 2026 10:19:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 06 Dec 2026 10:19:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdWlvN3ZZUjZvT2tMQTl1aDhaX3lQUkV5Q25GeEFiSXZoeGotYVNUdjhCWEJVSWJ3cW5GbHBDTDcxSGZWa1ZIMHd1M3BLRThlUmNSTGF2RlNhSjN2Y1hTWkZ3Z1pCRUZ4M2lzZTJzaXVHUW9pUjVXenBFSlRBRVpiTjRiVEwxM2RTMzlBSGd0OGF4V0lPTHFfbFRMamJMUkZHSHlqbmh5M2FYTE9PQS01V1NBaDV5OFlTQmJvV3dB?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}

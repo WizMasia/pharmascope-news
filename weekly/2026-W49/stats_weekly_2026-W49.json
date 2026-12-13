@@ -1,0 +1,250 @@
+{
+  "pipeline": "pharmascope-v2-aggregate",
+  "period": "weekly",
+  "label": "Week 50",
+  "folder": "2026-W49",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "total_articles": 2424,
+  "total_days": 7,
+  "dates_covered": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "korean": {
+    "total": 1085,
+    "categories": {
+      "의약산업": 167,
+      "의약품": 165,
+      "감염·보건": 164,
+      "의료정책·인력": 143,
+      "의약정책": 110,
+      "의료현장": 100,
+      "의약단체": 95,
+      "의약관련정부기관": 94,
+      "약국·약사": 27,
+      "전통의학": 20
+    },
+    "top_keywords": [
+      [
+        "신약",
+        101
+      ],
+      [
+        "허가",
+        71
+      ],
+      [
+        "약가",
+        59
+      ],
+      [
+        "식약처",
+        40
+      ],
+      [
+        "임상",
+        33
+      ],
+      [
+        "급여",
+        31
+      ],
+      [
+        "FDA",
+        24
+      ],
+      [
+        "항암",
+        23
+      ],
+      [
+        "수출",
+        21
+      ],
+      [
+        "심사",
+        21
+      ],
+      [
+        "비만",
+        17
+      ],
+      [
+        "마운자로",
+        15
+      ],
+      [
+        "백신",
+        11
+      ],
+      [
+        "특허",
+        9
+      ],
+      [
+        "한약",
+        7
+      ],
+      [
+        "GMP",
+        6
+      ],
+      [
+        "R&D",
+        6
+      ],
+      [
+        "CDMO",
+        5
+      ],
+      [
+        "ADC",
+        5
+      ],
+      [
+        "제네릭",
+        5
+      ],
+      [
+        "GLP-1",
+        3
+      ],
+      [
+        "위고비",
+        3
+      ],
+      [
+        "공급망",
+        1
+      ],
+      [
+        "CRO",
+        1
+      ],
+      [
+        "바이오시밀러",
+        1
+      ],
+      [
+        "천연물",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 794,
+    "categories": {
+      "Pharma Industry": 175,
+      "Pharma Policy": 175,
+      "Drugs & Therapies": 152,
+      "Regulatory Agencies": 138,
+      "Pharma Associations": 130,
+      "Traditional & Complementary Medicine": 24
+    },
+    "top_keywords": [
+      [
+        "FDA",
+        82
+      ],
+      [
+        "approval",
+        41
+      ],
+      [
+        "pricing",
+        30
+      ],
+      [
+        "manufacturing",
+        23
+      ],
+      [
+        "GLP-1",
+        14
+      ],
+      [
+        "obesity",
+        14
+      ],
+      [
+        "clinical trial",
+        14
+      ],
+      [
+        "biosimilar",
+        11
+      ],
+      [
+        "patent",
+        10
+      ],
+      [
+        "safety",
+        10
+      ],
+      [
+        "generic",
+        9
+      ],
+      [
+        "regulation",
+        8
+      ],
+      [
+        "vaccine",
+        5
+      ],
+      [
+        "inspection",
+        5
+      ],
+      [
+        "recall",
+        4
+      ],
+      [
+        "shortage",
+        4
+      ],
+      [
+        "GMP",
+        3
+      ],
+      [
+        "quality",
+        1
+      ]
+    ]
+  },
+  "multilingual": {
+    "total": 545,
+    "languages": {
+      "Vietnamese / 베트남어": 70,
+      "Indonesian / 인도네시아어": 63,
+      "Russian / 러시아어": 56,
+      "Portuguese / 포르투갈어": 46,
+      "Spanish / 스페인어": 40,
+      "Arabic / 아랍어": 38,
+      "French / 프랑스어": 33,
+      "Italian / 이탈리아어": 32,
+      "Hindi / 힌디어": 28,
+      "Dutch / 네덜란드어": 26,
+      "Chinese Simplified / 중국어": 26,
+      "Thai / 태국어": 21,
+      "Turkish / 터키어": 19,
+      "Hebrew / 히브리어": 19,
+      "Chinese Traditional / 대만": 11,
+      "Japanese / 일본어": 9,
+      "Swedish / 스웨덴어": 4,
+      "Polish / 폴란드어": 3,
+      "German / 독일어": 1,
+      "Persian / 페르시아어": 0
+    }
+  }
+}
