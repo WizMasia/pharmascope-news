@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-13",
+  "total_articles": 278,
+  "language_breakdown": {"korean": 101, "english": 109, "multilingual": 68},
+  "issues": [
+    {
+      "topic": "약가 재평가·인하와 제약사 재무 부담",
+      "domain": "policy",
+      "significance": "high",
+      "article_count": 7,
+      "avg_importance": 46,
+      "key_articles": [
+        {"title": "약가인하 앞둔 제약사 신용도, '재무여력' 관건", "importance": 56, "url": "https://www.medipana.com/news/articleView.html?idxno=423987"},
+        {"title": "약가 인하 파고 넘을 제약사, '재무 체력'이 신용도 가른다", "importance": 52, "url": "https://www.medicaldaily.co.kr/post/127026"},
+        {"title": "재평가 대상 의약품 양도양수 때 45% 아닌 단계적 약가 인하", "importance": 46, "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81595"}
+      ],
+      "summary_kr": "내년 약가 인하·재평가를 앞두고 제약사의 영업현금흐름과 재무 완충력이 신용도 차별 변수로 지목됐다. 양도·양수 품목은 개편 산정률을 일괄 즉시 적용하지 않고 단계적으로 인하하는 예외 방향이 함께 보도됐다.",
+      "summary_en": "Upcoming Korean drug-price reductions are drawing attention to companies’ cash generation and financial resilience. Coverage also describes a phased reduction approach for transferred products subject to reassessment."
+    },
+    {
+      "topic": "중국 임상시험 점유율 확대와 한국의 경쟁력 과제",
+      "domain": "clinical",
+      "significance": "high",
+      "article_count": 10,
+      "avg_importance": 45,
+      "key_articles": [
+        {"title": "中, 상업 임상 점유율 22.5%로 세계 1위 굳혀…신약 지형도 변화", "importance": 40, "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551274"},
+        {"title": "[100세 과학] 글로벌 임상시험, 中 주도… 신약 개발도 美와 격차 줄어", "importance": 60, "url": "https://biz.chosun.com/science-chosun/bio/2026/12/11/BN5YHN2VDNEK5K5WXJ4FVRP7CI/"},
+        {"title": "中은 임상 세계 1위 도약했는데… 의료 강국 한국은 2·3상 10위권 밖", "importance": 37, "url": "https://www.msn.com/ko-kr/money/topstories/%E4%B8%AD%EC%9D%80-%EC%9E%84%EC%83%81-%EC%84%B8%EA%B3%84-1%EC%9C%84-%EB%8F%84%EC%95%BD%ED%96%88%EB%8A%94%EB%8D%B0-%EC%9D%98%EB%A3%8C-%EA%B0%95%EA%B5%AD-%ED%95%9C%EA%B5%AD%EC%9D%80-2-3%EC%83%81-10%EC%9C%84%EA%B6%8C-%EB%B0%96/ar-AA2jpOFw?ocid=BingNewsVerp"}
+      ],
+      "summary_kr": "수집 데이터에는 중국의 상업 임상시험 비중이 2025년 22.5%로 확대됐다는 보도가 다수 포함됐다. 한국의 2·3상 경쟁력 약화와 신약개발 격차 축소가 함께 거론되지만, 이를 뒷받침하는 기사 간 중복 가능성이 있어 단일 통계의 독립 검증은 필요하다.",
+      "summary_en": "Collected coverage reports China’s commercial-trial share reaching 22.5% in 2025 and frames this as a challenge to Korea’s later-phase trial competitiveness. The repeated reports may share an underlying source, so the statistic warrants independent confirmation."
+    },
+    {
+      "topic": "약국 의약품 유통·비대면진료 운영 기준",
+      "domain": "policy",
+      "significance": "medium",
+      "article_count": 5,
+      "avg_importance": 48,
+      "key_articles": [
+        {"title": "[단독] 태전, 일반약 '픽업서비스' 일시 중단…약국 참여 방식 바꾼다", "importance": 53, "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551184"},
+        {"title": "비대면진료 시행 코앞인데…약국 현장엔 여전히 '물음표'", "importance": 43, "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551217"}
+      ],
+      "summary_kr": "약국 주문 없이 의약품이 배송된 사례를 둘러싼 유통질서 우려로 태전그룹이 일반약 픽업서비스를 일시 중단하고 절차를 재정비한다. 비대면진료 제도화를 앞두고 처방전 전달, 조제 제한, 수령자 확인, 배송 책임 등 현장 업무기준의 구체화 요구도 나타났다.",
+      "summary_en": "A pharmacy pickup service was reportedly paused for operational review amid concerns about medicine delivery without pharmacy orders. Pharmacies are also seeking clearer rules for prescriptions, dispensing limits, patient handoff and delivery liability ahead of telemedicine changes."
+    },
+    {
+      "topic": "국내 바이오헬스 성장 전망과 기업 수익성·R&D 과제",
+      "domain": "industry",
+      "significance": "medium",
+      "article_count": 6,
+      "avg_importance": 43,
+      "key_articles": [
+        {"title": "매출 2000억 돌파 알리코제약…2027년은 수익성 승부", "importance": 46, "url": "https://www.dailypharm.com/user/news/345629"},
+        {"title": "BIO CHINA 2027 참가 지원…국내 제약바이오기업 22일까지 모집", "importance": 37, "url": "https://www.medifonews.com/news/article.html?no=220459"}
+      ],
+      "summary_kr": "바이오헬스 수출 확대 전망과 별개로 투자심리 위축 및 임상·기술이전 불확실성이 부각됐다. 개별 기업의 수익성 중심 사업 재편, 제약바이오 R&D 투자, 해외 전시·진출 지원이 당면 대응축으로 보도됐다.",
+      "summary_en": "Coverage juxtaposes expected biohealth export growth with weaker investor sentiment and uncertainty around clinical development and licensing. Company-level profitability measures, sustained R&D and international market access remain prominent response themes."
+    }
+  ],
+  "cross_language_issues": [
+    {"keyword": "허가", "kr_count": 5, "en_count": 11, "significance": "medium"},
+    {"keyword": "임상", "kr_count": 9, "en_count": 1, "significance": "medium"},
+    {"keyword": "약가", "kr_count": 7, "en_count": 1, "significance": "medium"}
+  ],
+  "notable_absences": ["전통의학 관련 국내 기사와 규제기관의 구체적 신규 조치 보도는 이번 분석 자료에서 제한적으로 나타남"],
+  "trend_shift": {"from_yesterday": ["약가 재평가·양도양수 예외와 제약사 재무 부담이 이어짐", "중국 임상시험 비중 확대가 전일 이슈에서 재확인됨"], "changes": ["태전 일반약 픽업서비스 중단 및 비대면진료 관련 약국 실무 쟁점이 부각됨"]},
+  "connections": ["약가 인하는 제네릭 의존도, 현금흐름, R&D 투자 여력과 맞물려 업체별 신용도 차별화로 이어질 가능성이 있음", "임상시험 경쟁력은 국내 신약개발·해외 허가 전략 및 산업 투자심리와 연결됨"],
+  "generated_at": "2026-12-14T07:30:00+09:00"
+}
