@@ -1,0 +1,540 @@
+{
+  "date": "2026-12-15",
+  "total": 325,
+  "version": 1,
+  "generated_at": "2026-12-15T06:30:44.694154+09:00",
+  "korean": {
+    "total": 163,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 13,
+      "의약단체": 14,
+      "의약관련정부기관": 25,
+      "의료현장": 17,
+      "약국·약사": 7,
+      "의료정책·인력": 8,
+      "전통의학": 4,
+      "감염·보건": 25
+    },
+    "top_articles": [
+      {
+        "title": "[기자의 눈] 273원 옥시토신주와 약가개편의 또 다른 과제",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+10 | 순위:75위+2",
+        "snippet": "앰플 하나에 273원. 분만 필수약인 JW중외제약 중외옥시토신주의 건강보험 상한금액이다. 그나마 3년 전 195원에서 40% 인상된 가격인데, 이마저도 생산원가를 감당하기 어려운 수준이 됐다. 최근 위탁생산업체인 휴온스가 제조원가 상승을 이유로 생산단가 인상을 통보하자 JW중외제약은 지난달 건강보험심사평가원에 원가보전을 신청했다. 이달 7일엔 식품의약품안전",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://m.dailypharm.com/user/news/345718"
+      },
+      {
+        "title": "경기도약, 비대면진료 시행 임박…약국 현장 실무지침 마련 촉구",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:6시간+20 | 키워드+10 | 순위:38위+2",
+        "snippet": "비대면진료 제도 시행을 앞두고 환자 자격 확인과 처방전 전달, 의약품 조제&#183;배송 등 약국 업무 전반에 걸친 혼선이 우려되면서 구체적인 현장 운영기준과 실무지침을 조속히 마련해야 한다는 목소리가 나왔다.",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=17&amp;cat3=0&amp;nid=336591"
+      },
+      {
+        "title": "부산대병원, 지역 필수의료 협력체계 논의…16일 심포지엄",
+        "source": "뉴시스",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:뉴시스+28 | 최신:11시간+15 | 키워드+10 | 순위:43위+2",
+        "snippet": "[부산=뉴시스]진민현 기자 = 부산대병원은 오는 16일 오후 2시 병원 응급의료센터 9층 대강당에서 '부산 지역완결형 필수의료 협력체계 구축 심포지엄'을 개최한다고 14일 밝혔다.이번 심포지엄은 내년 3월 지역필수의료법 ...",
+        "published_time": "11시간",
+        "modified_time": "",
+        "time": "11시간",
+        "url": "https://www.newsis.com/view/NISX20261214_0003907351"
+      },
+      {
+        "title": "약가제도 바뀔 때마다 CRO 실적 출렁…정부 정책에 제약사는 소모전",
+        "source": "한국스포츠통신",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:한국스포츠통신+10 | 최신:5시간+20 | 키워드+20 | 순위:72위+2",
+        "snippet": "보건당국의 약가 규제가 바뀔 때마다 임상시험수탁기관 (CRO)의 실적이 출렁이는 현상이 반복되고 있다. 2020년 약가개편 이후 진행된 제네릭 약가 재평가로 CRO 실적이 뛰었고 또다시 제도 개편에 따른 재평가로 실적 개선 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.apsk.co.kr/news/articleView.html?idxno=541323"
+      },
+      {
+        "title": "해외 제조소 시대...FDA가 보여준 규제 혁신의 방향",
+        "source": "팜뉴스",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:팜뉴스+10 | 최신:5시간+20 | 키워드+20 | 순위:149위+2",
+        "snippet": "글로벌 바이오산업의 경쟁 기준이 생산시설 확보에서 글로벌 제조 네트워크의 효율적 운영으로 확장되고 있다. 해외 생산거점을 확보한 기업이 이를 실제 의약품 공급 경쟁력으로 연결하려면 생산 역량과 함께 국가별 허가&#183;심사체계의 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.pharmnews.com/news/articleView.html?idxno=307954"
+      },
+      {
+        "title": "[신간] 간호사가 위험을 말할 수 있는 병원…‘환자 인문학’",
+        "source": "nursenews",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:nursenews+10 | 최신:5시간+20 | 키워드+20 | 순위:100위+2",
+        "snippet": "환자 안전을 지키려면 의료진이 위계에 눌리지 않고 위험을 말할 수 있어야 한다는 문제의식을 담은 책이 나왔다. 신간 ‘환자 인문학’은 병원 안의 대화와 의사결정 방식을 살피며 환자와 의료진이 함께 참여하는 의료 문화를 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.nursenews.co.kr/news/articleView.html?idxno=48636"
+      },
+      {
+        "title": "겨울철 불청객 가축 전염병… 한파 전 방역 빈틈 점검해야",
+        "source": "한국영농신문",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:한국영농신문+10 | 최신:1시간+20 | 키워드+20 | 순위:156위+2",
+        "snippet": "농촌진흥청은 겨울철 가축전염병을 예방할 수 있도록 축산농가에 한파 전 소독시설을 점검하고, 사람과 차량 출입 시 방역 수칙을 철저히 지켜 달라고 당부했다. 일부 가축전염병 바이러스는 낮은 온도에서 더 오래 살아남을 수 있다.",
+        "published_time": "1시간",
+        "modified_time": "",
+        "time": "1시간",
+        "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72688"
+      },
+      {
+        "title": "심평원, 약제 업무 이원화 추진…신약&#183;산정약제 분리 전망",
+        "source": "히트뉴스",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:5시간+20 | 키워드+5 | 순위:76위+2",
+        "snippet": "[히트뉴스=이현주 기자] 건강보험심사평가원이 약제 관련 업무를 신약과 산정약제 중심으로 이원화하는 조직개편을 검토 중인 것으로 알려졌다. 확정될 경우 약제관리실의 신약등재 및 항암제 급여기준 업무는 희귀&#183;중증질환성과평가실로 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81663"
+      },
+      {
+        "title": "의약품안전원&#183;대한치의학회, 치과 임상 의약품 안전관리 강화 맞손",
+        "source": "약업닷컴",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:12시간+15 | 키워드+10 | 순위:146위+2",
+        "snippet": "한국의약품안전관리원 손수정 원장은 &quot;이번 협약은 치과 임상 현장의 의약품 안전관리 강화를 위해 양 기관의 전문성과 경험을 공유하는 계기가 될 것&quot;이라며 &quot;앞으로도 의료 현장의 목소리에 귀 기울이고 의약품 안전사용 및 부작용 보고 활성화를 위한 지원과 협력을 지속해 나갈 계획&quot;이라고 밝혔다.",
+        "published_time": "12시간",
+        "modified_time": "",
+        "time": "12시간",
+        "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=all&amp;nid=336555"
+      },
+      {
+        "title": "의약품안전원&#183;치의학회, 치과 의약품 안전관리 협력",
+        "source": "메디파나 뉴스",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:12시간+15 | 키워드+10 | 순위:148위+2",
+        "snippet": "한국의약품안전관리원과 대한치의학회가 치과 진료 현장의 의약품 안전관리를 강화하기 위해 업무협약을 체결했다. 두 기관은 치과에서 진정&#183;마취와 통증 조절에 쓰이는 의료용 마약류의 안전사용을 지원하고, 의약품 부작용 피해구제 ...",
+        "published_time": "12시간",
+        "modified_time": "",
+        "time": "12시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424027"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        13
+      ],
+      [
+        "식약처",
+        9
+      ],
+      [
+        "약가",
+        7
+      ],
+      [
+        "허가",
+        6
+      ],
+      [
+        "FDA",
+        6
+      ],
+      [
+        "임상",
+        5
+      ],
+      [
+        "CRO",
+        4
+      ],
+      [
+        "R&D",
+        4
+      ],
+      [
+        "심사",
+        3
+      ],
+      [
+        "제네릭",
+        3
+      ],
+      [
+        "바이오시밀러",
+        3
+      ],
+      [
+        "한약",
+        3
+      ],
+      [
+        "비만",
+        1
+      ],
+      [
+        "급여",
+        1
+      ],
+      [
+        "항암",
+        1
+      ],
+      [
+        "공급망",
+        1
+      ],
+      [
+        "백신",
+        1
+      ],
+      [
+        "특허",
+        1
+      ],
+      [
+        "수출",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "데일리팜",
+        3
+      ],
+      [
+        "약사공론",
+        3
+      ],
+      [
+        "청년의사",
+        3
+      ],
+      [
+        "한국스포츠통신",
+        2
+      ],
+      [
+        "팜뉴스",
+        2
+      ],
+      [
+        "약업닷컴",
+        2
+      ],
+      [
+        "메디파나 뉴스",
+        2
+      ],
+      [
+        "nursenews",
+        2
+      ],
+      [
+        "경북매일",
+        2
+      ],
+      [
+        "서울Pn",
+        1
+      ],
+      [
+        "폴리뉴스",
+        1
+      ],
+      [
+        "히트뉴스",
+        1
+      ],
+      [
+        "뉴스더보이스헬스케어",
+        1
+      ],
+      [
+        "팜뉴스 on MSN",
+        1
+      ],
+      [
+        "전자신문",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 76,
+    "categories": {
+      "Drugs & Therapies": 0,
+      "Pharma Industry": 25,
+      "Pharma Policy": 0,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 25,
+      "Traditional & Complementary Medicine": 1
+    },
+    "top_articles": [
+      {
+        "title": "Hiring the right biotech CMO: Why company stage matters more than a resume - pharmaphorum",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 13:32:25 GMT+5 | 키워드+30 | 순위:173위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQMXZEN3AwVGozUUFZcm94Wjh1bzJfT0tjSjFsXzMwV0t5Ry1kamE4RVdaWDRpZ25DQU9BaW1wLTNBcXQ3djVSQTBEZ0dJSy1HWXdhRjQ2RDhNMF83VEFZSkM1aERJVFdsUkxrRExBT3",
+        "published_time": "Mon, 14 Dec 2026 13:32:25 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 13:32:25 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMXZEN3AwVGozUUFZcm94Wjh1bzJfT0tjSjFsXzMwV0t5Ry1kamE4RVdaWDRpZ25DQU9BaW1wLTNBcXQ3djVSQTBEZ0dJSy1HWXdhRjQ2RDhNMF83VEFZSkM1aERJVFdsUkxrRExBT3NpN1BUUjhHek9iRTJGZ1RRUHI1OWtud080OERUYlN0NDNTTUFW?oc=5"
+      },
+      {
+        "title": "FDA Approves Rare Disease Drugs as Pharma Bets on $1.9 Trillion Market - 조선일보",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 21:04:21 GMT+5 | 키워드+30 | 순위:174위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSHJ1M244Ny0wZExWVTNWMkcxMy00azdCSXFISWpFYzUwSm10ZTlGUi1BUUtvWDhLTUFZNVJqajlBQVNNLThJZFI3X3c2T01wVk92LWlja0FwZlRTRXVHMEo1UUk1bUsxdG1BdEdmZF",
+        "published_time": "Mon, 14 Dec 2026 21:04:21 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 21:04:21 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSHJ1M244Ny0wZExWVTNWMkcxMy00azdCSXFISWpFYzUwSm10ZTlGUi1BUUtvWDhLTUFZNVJqajlBQVNNLThJZFI3X3c2T01wVk92LWlja0FwZlRTRXVHMEo1UUk1bUsxdG1BdEdmZF9fNm43TXFadFNjc05sRnZ5STNvLWUtS2Rs?oc=5"
+      },
+      {
+        "title": "How CDMO partnership priorities are changing in 2027 - Pharma Voice",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 16:09:54 GMT+5 | 키워드+30 | 순위:175위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNTTNlTlBEX1ROWnVrWVZvcy1RZ2NkNS1VRlNWRDdqZ0ZXbVM2RmVkQjR2eEZ3T0JyZ0FyR3FfUnlRWXF1czB5TzJham0zcFJLdGtLYXBVQVJ3c0JQeGtRd2FTbHVhOUhySW95MW1maU",
+        "published_time": "Mon, 14 Dec 2026 16:09:54 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 16:09:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTTNlTlBEX1ROWnVrWVZvcy1RZ2NkNS1VRlNWRDdqZ0ZXbVM2RmVkQjR2eEZ3T0JyZ0FyR3FfUnlRWXF1czB5TzJham0zcFJLdGtLYXBVQVJ3c0JQeGtRd2FTbHVhOUhySW95MW1maU9McjQwS20wd1V1NXQtNDdEd1NtZy1fcmZlWXJTM3pXWjVsVWFtVnpmMmpR?oc=5"
+      },
+      {
+        "title": "South Korea's Hanmi Pharmaceutical and Daewoong Group Hit by Successive Hacks, Raising Data-Security Alarms for K-Biotech - BigGo Finance",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 08:35:00 GMT+5 | 키워드+30 | 순위:179위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBaNHVWMmdEY2hjRW5ya0pRclVEU2V5am9oTXJ6RFo4d0VjZDZpN3VPdDFfWmlWajRhWUNRUEhjNmdYMnlBUjJ5OFE2RnNweUMzaTZMQk1tdU9MdGNSUW1kU1FXSExJelRlcG85UDhILU",
+        "published_time": "Mon, 14 Dec 2026 08:35:00 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 08:35:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaNHVWMmdEY2hjRW5ya0pRclVEU2V5am9oTXJ6RFo4d0VjZDZpN3VPdDFfWmlWajRhWUNRUEhjNmdYMnlBUjJ5OFE2RnNweUMzaTZMQk1tdU9MdGNSUW1kU1FXSExJelRlcG85UDhILU5XdFdQWEE?oc=5"
+      },
+      {
+        "title": "Hacks raise data security concerns across Korean pharma and biotech - Chosunbiz",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 08:11:00 GMT+5 | 키워드+30 | 순위:184위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOR0tVemg0Um81aWhFUk91dTFOcjZ0ZXFLQ3l6LXVMU25OZGY2SzFPM29xNi1NQmdZeERKUFpoNC0zUDFQZUpySTctaXFkUE9Rc3NNbEtUY3RFNXhNc1M0YzZCYXIzUWpQWHNBUHNtWF",
+        "published_time": "Mon, 14 Dec 2026 08:11:00 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 08:11:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR0tVemg0Um81aWhFUk91dTFOcjZ0ZXFLQ3l6LXVMU25OZGY2SzFPM29xNi1NQmdZeERKUFpoNC0zUDFQZUpySTctaXFkUE9Rc3NNbEtUY3RFNXhNc1M0YzZCYXIzUWpQWHNBUHNtWFVTRFdCNTl1NVFzVkRERTRnc9IBlAFBVV95cUxQNFYwekZKQWxZVFIwb2dhRlhFdTlBQkRycHg2THRXcWFSRmgyZFZzcEFUb2NTMDdPVl9ldnRjWDI1Z1hLSlhaV1ZrUUdfLVdyeGhfbzZnRlNHLTg3YVI5UmZNclo3S1FfWjQwMU9BN3NDSUlySVQtcy1IZS0xbVFULWoyVVVZb0tWejZmbHRQX09hdHR3?oc=5"
+      },
+      {
+        "title": "Daewoong Pharmaceutical Partners with U.S.-Based Qymune to Develop a Bispecific T-Cell Engager - ACROFAN USA",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 19:24:54 GMT+5 | 키워드+30 | 순위:206위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PS2E3ZExvcVFPOWNaMTdJMjZXTlI5U1h6bmVaS3lqNGdxaWgwWWdDb2xDY1BiaGhYNF8tZjg2SmdNdFRwczk1aUtmUHRZeFB0SmxNaUpTMzZtU1VR?oc=5\" target=\"_blank\">Dae",
+        "published_time": "Mon, 14 Dec 2026 19:24:54 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 19:24:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PS2E3ZExvcVFPOWNaMTdJMjZXTlI5U1h6bmVaS3lqNGdxaWgwWWdDb2xDY1BiaGhYNF8tZjg2SmdNdFRwczk1aUtmUHRZeFB0SmxNaUpTMzZtU1VR?oc=5"
+      },
+      {
+        "title": "Pharmaceutical Contract Sales Outsourcing Market Outlook - openPR.com",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 14:07:40 GMT+5 | 키워드+30 | 순위:215위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2hVMi1JLW1uT3d1SnJSWHZsaWwzYkl6VGRWOEgxQmZsVzdMWmd2YVJNdzVtOEJXN3FZN3o3R2dsSFYwZDFSdkpvWkdFOE93OU55OTNvTVB1V0hkZDhlektpb1dhUF9jbThhbGVTSE",
+        "published_time": "Mon, 14 Dec 2026 14:07:40 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 14:07:40 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2hVMi1JLW1uT3d1SnJSWHZsaWwzYkl6VGRWOEgxQmZsVzdMWmd2YVJNdzVtOEJXN3FZN3o3R2dsSFYwZDFSdkpvWkdFOE93OU55OTNvTVB1V0hkZDhlektpb1dhUF9jbThhbGVTSE04YmtWRlVkNUhiUmVmSng5cUUtdGJ2RFFib1lfNXpUSzNieVNKbFdj?oc=5"
+      },
+      {
+        "title": "Biopharmaceutical Manufacturing in Ireland's Future - Business News This Week",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 09:24:42 GMT+5 | 키워드+30 | 순위:216위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVRjOGJTd1pLVkZwSUN4R1NzUzczMzNuS0ZHTDBRNERRU0d3YnFhVEU1VjUxd2JURFVrdnk0LXVHUUpXU3liNUVDVHl1RlM0N2Y0ajE3cGExb3VmbTNqYWtjSHRiU1lyNHZOdmhtQl",
+        "published_time": "Mon, 14 Dec 2026 09:24:42 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 09:24:42 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVRjOGJTd1pLVkZwSUN4R1NzUzczMzNuS0ZHTDBRNERRU0d3YnFhVEU1VjUxd2JURFVrdnk0LXVHUUpXU3liNUVDVHl1RlM0N2Y0ajE3cGExb3VmbTNqYWtjSHRiU1lyNHZOdmhtQlVVSU8zTkE1YVI3bnA3NkMxZF9MejBwcnhPaWVvUkswdVU2TFY1SW9BQkwxbEh4N2U3Q0JDaXNsTUJmRnRHNEYtSmtoYzAzV19xSDFkYU8wdHB0dTNfeFE?oc=5"
+      },
+      {
+        "title": "Chugai, Frontier Launch Covalent Drug Discovery Partnership in Oncology - Contract Pharma",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 14:45:41 GMT+5 | 키워드+30 | 순위:224위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNV0N1SW8xbXpLVUhyODY0WENaTXBPYUwtWC1IMEJnV3pmZFZsOW05RWEzQjhqM0hjSFVVbkJLZjJSUnVwb216c0hPTjhVU0Fid2lvUnBRVDE0bk5XU041a3NlMmhOODZOc1VtNUtITk",
+        "published_time": "Mon, 14 Dec 2026 14:45:41 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 14:45:41 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV0N1SW8xbXpLVUhyODY0WENaTXBPYUwtWC1IMEJnV3pmZFZsOW05RWEzQjhqM0hjSFVVbkJLZjJSUnVwb216c0hPTjhVU0Fid2lvUnBRVDE0bk5XU041a3NlMmhOODZOc1VtNUtITk5RZ3NQZktZMm53QlQ0d2p5TWhxOTY5alo2bEYwNWYxb0hQOHMtdEZPeC11VkJBYWRrdTZPR280YlBSbENqRjVTNWNpeUtybkE?oc=5"
+      },
+      {
+        "title": "Roche's Chugai inks $1B+ deal to pursue elusive cancer targets with covalent drugs - FirstWord Pharma",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 18:25:07 GMT+5 | 키워드+30 | 순위:226위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SM3IycmJ4WnpEZVN1elFGZ0FQcjZETjJyWGFrVWVndlk1WDJkU3p1OGhNLU95NER4OHUxdm9hNlh5TFdoLXpFVUpQLU5OcDVtdHVj?oc=5\" target=\"_blank\">Roche's Chugai ",
+        "published_time": "Mon, 14 Dec 2026 18:25:07 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 18:25:07 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SM3IycmJ4WnpEZVN1elFGZ0FQcjZETjJyWGFrVWVndlk1WDJkU3p1OGhNLU95NER4OHUxdm9hNlh5TFdoLXpFVUpQLU5OcDVtdHVj?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        13
+      ],
+      [
+        "approval",
+        3
+      ],
+      [
+        "manufacturing",
+        3
+      ],
+      [
+        "recall",
+        3
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "generic",
+        1
+      ],
+      [
+        "regulation",
+        1
+      ],
+      [
+        "safety",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 86,
+    "languages": {
+      "French / 프랑스어": 8,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 1,
+      "Portuguese / 포르투갈어": 9,
+      "Dutch / 네덜란드어": 0,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 0,
+      "Turkish / 터키어": 2,
+      "Russian / 러시아어": 9,
+      "Japanese / 일본어": 0,
+      "Chinese Simplified / 중국어": 5,
+      "Chinese Traditional / 대만": 2,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 6,
+      "Indonesian / 인도네시아어": 10,
+      "Hindi / 힌디어": 8,
+      "Arabic / 아랍어": 3,
+      "Hebrew / 히브리어": 3,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "กรมการแพทย์แผนไทยฯ แนะใช้ \"สมุนไพรพื้นบ้าน-ตำรับยาไทย\" เสริมภูมิคุ้มกัน รับมือฝุ่น PM 2.5 ช่วงฤดูหนาว - สำนัก สารนิเทศ",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 09:34:38 GMT+5 | 키워드+25 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE82alBGQjYyR1VYeXJsR19ldGtDQjZVNEhVZHBBNUhPNkdFS1FnOHNKMUtEczFGNF9oYlM4WFgxSWNHR0dvOUpPNjFDYUhTSnZwaFlMWXBRMU4xdw?oc=5\" target=\"_blank\">กรมกา",
+        "published_time": "Mon, 14 Dec 2026 09:34:38 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 09:34:38 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82alBGQjYyR1VYeXJsR19ldGtDQjZVNEhVZHBBNUhPNkdFS1FnOHNKMUtEczFGNF9oYlM4WFgxSWNHR0dvOUpPNjFDYUhTSnZwaFlMWXBRMU4xdw?oc=5"
+      },
+      {
+        "title": "מה אמר משרד הבריאות על איכות התרופות של טרפקו לאחר ממצאי הבדיקה? - Vietnam.vn",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 11:47:20 GMT+5 | 키워드+20 | 순위:5위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNRHJpdXlLS0hMNW1IM3B4NTd6VDFQMVdHZDRHRnBmR1c3OWdJVktFNko1ak9FSERyMjJRaUNCWGU2TWlLd3BGM2pwV054ZDhCQ2pORFduVmRyLVdub1l3MUFZVXJYNkFOMFd4cE1ReX",
+        "published_time": "Mon, 14 Dec 2026 11:47:20 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 11:47:20 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRHJpdXlLS0hMNW1IM3B4NTd6VDFQMVdHZDRHRnBmR1c3OWdJVktFNko1ak9FSERyMjJRaUNCWGU2TWlLd3BGM2pwV054ZDhCQ2pORFduVmRyLVdub1l3MUFZVXJYNkFOMFd4cE1ReXpZblV0N01jZ01LVlJ3cmlXYWw2M0FrcXNkVE04ZUxsS3licWpWaEVVR0lKN1o?oc=5"
+      },
+      {
+        "title": "Politique du médicament : Bjijou, officinaux et industriels autour de la table - Telquel.ma",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 14:37:30 GMT+5 | 키워드+20 | 순위:9위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQREhUVXZpdjgwLXgwVHR4WWpfT2FZeHE1Z2w0aTZINFBUeXN1STVYZXpHcWo3ZGE1amhmSEpEQjlfbFhudHo3Vnk3R2VJVjdvYVZNZ1JzZXV1RHl3dUR6TDhRbXl5TEFzZGllR2p5TF",
+        "published_time": "Mon, 14 Dec 2026 14:37:30 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 14:37:30 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQREhUVXZpdjgwLXgwVHR4WWpfT2FZeHE1Z2w0aTZINFBUeXN1STVYZXpHcWo3ZGE1amhmSEpEQjlfbFhudHo3Vnk3R2VJVjdvYVZNZ1JzZXV1RHl3dUR6TDhRbXl5TEFzZGllR2p5TFl0eGtLUlBpM2Fkc1pjTVhPUkJCVVBTQ245QVNVZllYQUdWaTNuZVBoYWFBWHhLQ0xrQVRIakIwRjlCenNpY1dPTXQ3Uk5Sb2lBRW9VTA?oc=5"
+      },
+      {
+        "title": "【券商聚焦】申万宏源：关注医药内需修复主线及零售药房等_滚动新闻_财经 - 证券之星",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 10:15:27 GMT+5 | 키워드+20 | 순위:6위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xYy1SaW8xZk5udHFSOFNqcFYxR0szTWtfdmIxSjBjcTNfbkU5NHhoVEJNLXBkN05VelB2T1lpcEp6U0QxeXB3S2Fidm1ULWRkZEZvN0VtTzZQWDRLcXI0Nw?oc=5\" target=\"_blan",
+        "published_time": "Mon, 14 Dec 2026 10:15:27 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 10:15:27 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xYy1SaW8xZk5udHFSOFNqcFYxR0szTWtfdmIxSjBjcTNfbkU5NHhoVEJNLXBkN05VelB2T1lpcEp6U0QxeXB3S2Fidm1ULWRkZEZvN0VtTzZQWDRLcXI0Nw?oc=5"
+      },
+      {
+        "title": "白云山(600332):广州白云山医药集团股份有限公司关于分公司收到药品注册证书 - 中财网",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 14 Dec 2026 08:26:38 GMT+5 | 키워드+20 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE40ZDF2NE5BQjNRdmNZYWRabjZGZEF6QXR0aEVSOUN2T3RLZzN3cmRSYXVXTElPNGJYLW9PMUZLUVNwc294MEhRLTItblZCcE5qSmV4TVNn?oc=5\" target=\"_blank\">白云山(600332)",
+        "published_time": "Mon, 14 Dec 2026 08:26:38 GMT",
+        "modified_time": "",
+        "time": "Mon, 14 Dec 2026 08:26:38 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40ZDF2NE5BQjNRdmNZYWRabjZGZEF6QXR0aEVSOUN2T3RLZzN3cmRSYXVXTElPNGJYLW9PMUZLUVNwc294MEhRLTItblZCcE5qSmV4TVNn?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}
