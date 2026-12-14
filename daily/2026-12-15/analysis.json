@@ -2,7 +2,7 @@
   "date": "2026-12-15",
   "window": "2026-12-15 06:30–2026-12-16 06:29 KST",
   "total_articles": 325,
-  "language_breakdown": {"korean": 163, "english": 100, "multilingual": 62},
+  "language_breakdown": {"korean": 163, "english": 76, "multilingual": 86},
   "issues": [
     {"topic":"FDA 규제·희귀질환 치료제와 글로벌 제조 전략","domain":"regulatory","significance":"high","article_count":7,"avg_importance":48,"key_articles":[{"title":"해외 제조소 시대...FDA가 보여준 규제 혁신의 방향","importance":52,"url":"https://www.pharmnews.com/news/articleView.html?idxno=307954"}],"summary_kr":"FDA의 해외 규제기관 의존·승인 효율화 움직임과 희귀질환 치료제 시장 기대가 보도됐다. 동시에 제약사의 경쟁력이 해외 생산거점 보유를 넘어 국가별 허가·심사체계와 연계된 제조 네트워크 운영으로 확장되는 흐름이 나타났다.","summary_en":"Coverage links FDA regulatory reliance and rare-disease drug approvals with a broader shift toward globally coordinated manufacturing networks."},
     {"topic":"국내 제약·바이오 기업 사이버보안 우려","domain":"industry","significance":"high","article_count":4,"avg_importance":47,"key_articles":[{"title":"South Korea's Hanmi Pharmaceutical and Daewoong Group Hit by Successive Hacks, Raising Data-Security Alarms for K-Biotech - BigGo Finance","importance":47,"url":"https://news.google.com/rss/articles/CBMidkFVX3lxTFBaNHVWMmdEY2hjRW5ya0pRclVEU2V5am9oTXJ6RFo4d0VjZDZpN3VPdDFfWmlWajRhWUNRUEhjNmdYMnlBUjJ5OFE2RnNweUMzaTZMQk1tdU9MdGNSUW1kU1FXSExJelRlcG85UDhILU5XdFdQWEE?oc=5"}],"summary_kr":"한미약품·대웅그룹을 포함한 제약·바이오 기업의 연속적인 해킹 보도가 데이터 보안 우려를 키웠다. 연구·임상 및 제조 관련 민감정보를 다루는 업계의 보안·업무연속성 관리가 핵심 과제로 부각됐다.","summary_en":"Reports of successive cyber incidents affecting Korean pharma groups heighten concern about protection of sensitive corporate and research data."},
