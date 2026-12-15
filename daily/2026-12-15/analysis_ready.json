@@ -199,8 +199,8 @@
       "cluster_id": 1,
       "size": 7,
       "keywords": [
-        "fda",
         "FDA",
+        "fda",
         "pharma"
       ],
       "articles": [
@@ -288,14 +288,14 @@
       "size": 4,
       "keywords": [
         "pharmaceutical",
+        "group",
         "hit",
         "daewoong",
-        "data",
         "security",
-        "hanmi",
         "biotech",
+        "hanmi",
         "hacks",
-        "group"
+        "data"
       ],
       "articles": [
         {
@@ -352,8 +352,8 @@
         "신뢰성",
         "제정",
         "개발",
-        "의약품",
-        "안내서"
+        "안내서",
+        "의약품"
       ],
       "articles": [
         {
@@ -395,8 +395,8 @@
       "cluster_id": 4,
       "size": 2,
       "keywords": [
-        "필수의료",
-        "지역"
+        "지역",
+        "필수의료"
       ],
       "articles": [
         {
@@ -428,9 +428,9 @@
       "size": 2,
       "keywords": [
         "실적",
-        "약가",
         "CRO",
         "cro",
+        "약가",
         "약가제도"
       ],
       "articles": [
@@ -494,10 +494,10 @@
       "cluster_id": 7,
       "size": 2,
       "keywords": [
-        "의약품",
-        "의약품안전원",
         "치과",
-        "안전관리"
+        "의약품",
+        "안전관리",
+        "의약품안전원"
       ],
       "articles": [
         {
@@ -528,9 +528,9 @@
       "cluster_id": 8,
       "size": 2,
       "keywords": [
-        "farmasi",
+        "halal",
         "dan",
-        "halal"
+        "farmasi"
       ],
       "articles": [
         {
