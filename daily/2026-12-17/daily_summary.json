@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-17",
+  "total": 448,
+  "version": 1,
+  "generated_at": "2026-12-17T06:31:09.024472+09:00",
+  "korean": {
+    "total": 209,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 25,
+      "의약단체": 25,
+      "의약관련정부기관": 25,
+      "의료현장": 25,
+      "약국·약사": 5,
+      "의료정책·인력": 25,
+      "전통의학": 4,
+      "감염·보건": 25
+    },
+    "top_articles": [
+      {
+        "title": "12년 전 가입 심사받던 한국, 이제 중국 GMP를 평가하다",
+        "source": "히트뉴스",
+        "importance": 66,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:5시간+20 | 키워드+20 | 순위:150위+2",
+        "snippet": "[히트뉴스=최선재 기자] 최근 한국 의약품제조&#183;품질관리기준(GMP) 규제의 위상을 보여주는 반가운 소식이 전해졌다. 김정연 식품의약품안전처 의약품품질과장이 중국의 의약품실사상호협력기구(PIC/S) 가입 적합성 평가에 한국 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81774"
+      },
+      {
+        "title": "건보공단, 약가협상체계 국제표준 인증 16년 연속 유지",
+        "source": "약업닷컴",
+        "importance": 61,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:11시간+15 | 키워드+20 | 순위:177위+2",
+        "snippet": "국민건강보험공단 (이사장 강청희)은 ‘약가협상체계 품질경영시스템 (ISO9001)’ 갱신심사에서 최종 ‘적합’ 판정을 받았다고 밝혔다. 이로써 공단은 2011년 최초 인증 이후 16년 연속 인증을 유지하게 됐다.",
+        "published_time": "11시간",
+        "modified_time": "",
+        "time": "11시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=11&amp;cat3=0&amp;nid=336701"
+      },
+      {
+        "title": "KRPIA, 글로벌 제약사 AI 준법관리 사례 공유",
+        "source": "메디파나 뉴스",
+        "importance": 61,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:9시간+15 | 키워드+20 | 순위:144위+2",
+        "snippet": "인공지능(AI) 활용이 확대되는 가운데 글로벌 제약기업들이 AI 도구 관리와 위험도별 심의, 생성 정보에 대한 사람의 최종 검토 등 준법경영 체계를 마련한 사례가 공유됐다. 환자 중심 활동과 조직문화 전반에 윤리경영 원칙을 ...",
+        "published_time": "9시간",
+        "modified_time": "",
+        "time": "9시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424309"
+      },
+      {
+        "title": "[2026년 10대뉴스⑦] 약가제도 14년 만의 대개편…제네릭 약가 인하와 혁신&#183;공급 지원 병행",
+        "source": "약사공론",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:5시간+20 | 키워드+20 | 순위:164위+2",
+        "snippet": "2026년은 국내 건강보험 약가제도가 14년 만에 대대적인 개편을 맞은 해로 기록됐다. 제네릭과 특허만료 의약품 중심의 약가 구조를 조정하는 동시에 신약 접근성 제고와 연구개발 투자, 필수의약품 공급 안정성을 강화하는 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551565"
+      },
+      {
+        "title": "가천대 길병원, 전공의 수련교육 통합 플랫폼 개발",
+        "source": "paxmedicalnews",
+        "importance": 57,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:paxmedicalnews+10 | 최신:2시간+20 | 키워드+25 | 순위:151위+2",
+        "snippet": "[팍스메디컬뉴스] 가천대 길병원(병원장 김우경)이 전공의와 지도교수, 교육수련부를 하나의 시스템으로 연결하는 수련교육 플랫폼을 개발했다. 가천대 길병원은 자회사 가천헬스케어텍과 공동 개발한 수련교육 플랫폼의 시연회를 최근 ...",
+        "published_time": "2시간",
+        "modified_time": "",
+        "time": "2시간",
+        "url": "https://www.paxmedicalnews.com/news/articleView.html?idxno=3692"
+      },
+      {
+        "title": "가천대 길병원, 전공의 수련교육 디지털 전환 플랫폼 구축",
+        "source": "의학신문",
+        "importance": 57,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:의학신문+10 | 최신:6시간+20 | 키워드+25 | 순위:152위+2",
+        "snippet": "가천대 길병원은 자회사 가천헬스케어텍과 공동으로 수련교육 플랫폼을 개발하고, 지난 14일 안정열 심사평가교육부원장과 김명진 교육수련부장 등 관계자들이 참석한 가운데 개발 시연회를 개최했다고 밝혔다.",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019048"
+      },
+      {
+        "title": "제약 혁신 민&#183;관협의체, 제약사 CSO 관리&#183;감독 의무 구체화",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:1일+10 | 키워드+20 | 순위:161위+2",
+        "snippet": "보건복지부는 15일 보코 서울명동에서 '제6차 제약산업 혁신 민&#183;관협의체'를 개최하고, 지난 9월 출범 이후 4개월간 이어온 논의 내용을 종합 정리했다고 이날 밝혔다. 이번 협의체는 국내 신약 개발 및 AI 활용, 제네릭 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424166"
+      },
+      {
+        "title": "제네릭 약가 인하 속 개량신약 셈법...승부처는 '단독 지위'",
+        "source": "팜뉴스",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:팜뉴스+10 | 최신:5시간+20 | 키워드+20 | 순위:147위+2",
+        "snippet": "제네릭 약가 인하로 개량신약 복합제의 가격 프리미엄은 커졌지만, 실제 손에 쥐는 이익은 기업 유형과 생산 방식, 가산 기간에 따라 크게 달라지는 것으로 관측된다. 기업&#183;제품 유형별 약가와 판매비 구조를 대입한 분석 결과, ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.pharmnews.com/news/articleView.html?idxno=308369"
+      },
+      {
+        "title": "“양도&#183;양수 품목 약가인하, 공급 공백 우려”",
+        "source": "의학신문",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:의학신문+10 | 최신:5시간+20 | 키워드+20 | 순위:165위+2",
+        "snippet": "보건복지부는 올해 8월 ‘약제의 결정 및 조정 기준’ 개정 고시를 통해 의약품 품목 양도&#183;양수 시 기존 상한금액이 그대로 승계되는 범위를 ‘사망으로 인한 상속’과 ‘법인 합병’으로 대폭 축소했다. 일반 품목 양도&#183;양수의 경우 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019084"
+      },
+      {
+        "title": "건보공단, 약가협상체계 품질경영시스템 'ISO9001' 인증 유지",
+        "source": "라포르시안",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:라포르시안+10 | 최신:6시간+20 | 키워드+20 | 순위:175위+2",
+        "snippet": "[라포르시안] 국민건강보험공단 (이사장 강청희)은 '약가협상체계 품질경영시스템 (ISO9001)'이 갱신심사에서 최종 '적합' 판정을 받아 2011년 최초 인증 이후 16년 연속 인증을 유지하게 됐다고 16일 밝혔다.",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.rapportian.com/news/articleView.html?idxno=243751"
+      }
+    ],
+    "top_keywords": [
+      [
+        "약가",
+        33
+      ],
+      [
+        "신약",
+        24
+      ],
+      [
+        "임상",
+        11
+      ],
+      [
+        "제네릭",
+        10
+      ],
+      [
+        "급여",
+        10
+      ],
+      [
+        "식약처",
+        7
+      ],
+      [
+        "허가",
+        5
+      ],
+      [
+        "심사",
+        5
+      ],
+      [
+        "한약",
+        5
+      ],
+      [
+        "오남용",
+        4
+      ],
+      [
+        "CDMO",
+        4
+      ],
+      [
+        "비만",
+        3
+      ],
+      [
+        "FDA",
+        3
+      ],
+      [
+        "공급망",
+        3
+      ],
+      [
+        "수출",
+        3
+      ],
+      [
+        "항암",
+        2
+      ],
+      [
+        "백신",
+        2
+      ],
+      [
+        "위고비",
+        1
+      ],
+      [
+        "마운자로",
+        1
+      ],
+      [
+        "GMP",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "의학신문",
+        8
+      ],
+      [
+        "메디파나 뉴스",
+        5
+      ],
+      [
+        "약사공론",
+        5
+      ],
+      [
+        "약업닷컴",
+        5
+      ],
+      [
+        "팜뉴스",
+        4
+      ],
+      [
+        "메디칼업저버",
+        3
+      ],
+      [
+        "데일리메디",
+        3
+      ],
+      [
+        "헬스조선",
+        2
+      ],
+      [
+        "medicaldaily.co.kr",
+        2
+      ],
+      [
+        "전자신문 on MSN",
+        2
+      ],
+      [
+        "히트뉴스",
+        2
+      ],
+      [
+        "머니투데이 on MSN",
+        1
+      ],
+      [
+        "조선비즈",
+        1
+      ],
+      [
+        "공유경제신문",
+        1
+      ],
+      [
+        "financialpost",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 128,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 25,
+      "Traditional & Complementary Medicine": 3
+    },
+    "top_articles": [
+      {
+        "title": "The Herbal Medicine Market Is Projected to Grow to $391.88 Billion by 2030 - openPR.com",
+        "source": "",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 15:38:12 GMT+5 | 키워드+30 | 순위:10위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0dsNmE5SWp4RU81bjNIX29qOU9mOGhSYndfbGhNdllzbnFhMm0zRF81bm1mLWhibTRrUURYM1NoZGtaRDliMW0xNXVBSGY1ZTRCYUFoSGRZVVJjTFNTb0Vrb0lva1BXenpCWVU2ZT",
+        "published_time": "Wed, 16 Dec 2026 15:38:12 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 15:38:12 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0dsNmE5SWp4RU81bjNIX29qOU9mOGhSYndfbGhNdllzbnFhMm0zRF81bm1mLWhibTRrUURYM1NoZGtaRDliMW0xNXVBSGY1ZTRCYUFoSGRZVVJjTFNTb0Vrb0lva1BXenpCWVU2ZTJQRzVxUVAyWWN4OVVUY3lnUTlvbzVLeUYwSFZyNVVObG04ckdPTHZWTQ?oc=5"
+      },
+      {
+        "title": "Psychedelic medicines face another challenge beyond FDA approval - Drug Discovery News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 18:17:21 GMT+5 | 키워드+30 | 순위:283위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNUW55M1IzQkJKN0JqRjFoTHFvM280TG9aYUViV0lobVJNUldvY00zNzhfeEc1ZWkzWURQd2t3Vm9aMzhyZXhYdERwakhMZ1kwcUlVMV84SFZwUUczLWMtNkU4T3NSTjlMU01OVC1Rem",
+        "published_time": "Wed, 16 Dec 2026 18:17:21 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 18:17:21 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUW55M1IzQkJKN0JqRjFoTHFvM280TG9aYUViV0lobVJNUldvY00zNzhfeEc1ZWkzWURQd2t3Vm9aMzhyZXhYdERwakhMZ1kwcUlVMV84SFZwUUczLWMtNkU4T3NSTjlMU01OVC1RemZ6SU85SWJMS18yaTlqbU5VOEIwamJMdEMzSzVURmowVHdaSjNhUXN3bGR3RHdOeGY5MThhOWdKNA?oc=5"
+      },
+      {
+        "title": "The FDA's shrinking workforce and the drug review clock - The Pharma Letter",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 11:56:04 GMT+5 | 키워드+30 | 순위:286위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQMDlraUMzb182YTRvQVY5RFBWNnlQaTVyUF9WTS1uR1dFSEF5bl9LOXozZDVtOXJaZzJQN2tXZHdZaVUtaWN1MnNlOTRtdUIzTlFxYVEzTjJCc1VIVGRkNVdFYlg0SVBhb0k4Y1RxTH",
+        "published_time": "Wed, 16 Dec 2026 11:56:04 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 11:56:04 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMDlraUMzb182YTRvQVY5RFBWNnlQaTVyUF9WTS1uR1dFSEF5bl9LOXozZDVtOXJaZzJQN2tXZHdZaVUtaWN1MnNlOTRtdUIzTlFxYVEzTjJCc1VIVGRkNVdFYlg0SVBhb0k4Y1RxTHVpVkVheXc4cEMzTDlwY0p2UEhIT2g0ZTZQMDJNTFJxUnQ1bGVnRWdtbVBrMA?oc=5"
+      },
+      {
+        "title": "Saudi Arabia eyeing greater role in global drug development, says expert - TradeArabia",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 14:57:28 GMT+5 | 키워드+30 | 순위:288위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPdGtNMVBINTdpR3dDM1hjRzNWRjU0aV9MelMySzNabmxFWHJPaDJ2elRocy1TUzc5VU40ZkFBN3ByWjNUdktOUjYtUDByZ284TWk0SGxjMW5DaG50bHVPSnZxTGRoM1FUeGx3dkEtV3",
+        "published_time": "Wed, 16 Dec 2026 14:57:28 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 14:57:28 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdGtNMVBINTdpR3dDM1hjRzNWRjU0aV9MelMySzNabmxFWHJPaDJ2elRocy1TUzc5VU40ZkFBN3ByWjNUdktOUjYtUDByZ284TWk0SGxjMW5DaG50bHVPSnZxTGRoM1FUeGx3dkEtV3lmRkNtU0NPcjk0MVdFalFHZXV1cGs1bVJnVlV5VHZidlpQZGlYZnpmZ09EdV9iWktLU2xCQzNsT0VHS3hHTmxxOTJB?oc=5"
+      },
+      {
+        "title": "Novartis' Khondaya drug gets FDA approval to treat Sjögren's in adults - ETPharma",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 11:02:16 GMT+5 | 키워드+30 | 순위:291위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX2lMVFlqek1nSmdzUlhDcWZ5ejAyLXM3WkJaZm1SRFY3VE9RZHUteXlkS2NxWk9waVc3OTNCYTJHdy1WbFJFd0dNdVU5ZVNOOHM2QjB6Ukxya21XMC1FZkk2cHFSOU55M25hLVlBWj",
+        "published_time": "Wed, 16 Dec 2026 11:02:16 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 11:02:16 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX2lMVFlqek1nSmdzUlhDcWZ5ejAyLXM3WkJaZm1SRFY3VE9RZHUteXlkS2NxWk9waVc3OTNCYTJHdy1WbFJFd0dNdVU5ZVNOOHM2QjB6Ukxya21XMC1FZkk2cHFSOU55M25hLVlBWjIxRlFCZV8waFF2c2VOdjRab1VTU3dxa0wzZElPeDd3OEhCbTVmenFJZ3FybjEtcTlaM1l0eVBXQklhVWZvZzVJWUV6OHJ6OEtiTzFNYkRWRGZWYkVPTGtTNnBRS25FRV81NGpuRW53dTRfVTBxMmNpWnJNcGstYW1aelHSAe8BQVVfeXFMUG5MQUEtckVPbjBnNTR5aXNvSHlSUVNzWWxfS3BCTTFYZDFPaUY3aWlLVDJibmFoS05RRm5ZVTA3eTI4aVQwV1cwRDNmeVVDQTdrQ0k2UzFVTUw5WjhHVEdDcURfWEVmMlRCQXpwMVBXa3V0RE5MaDlJVzZ1WXBiZ1dHT3RjaERieEN2Rkd1V2lKcUhQNVphbjh6Smx0NWVrZmh5ZTlfMVlHb2tHajB6YTRSNEVoaEZZSlptRGFFbi10WkZmd3BzQzhfSTNuMm42U2ZPcTV2N2I4QzhOaUk0SUdQSDNXeUhxV0ViWmNpQmM?oc=5"
+      },
+      {
+        "title": "Drug Pricing Fight Is Becoming a War on Innovation - RealClearHealth",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 12:08:21 GMT+5 | 키워드+30 | 순위:293위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT0Iyc2JPUU1HZmpqR3lacHBSZWdLN25xOThPYzU3OG9tTEl1MG9kQkVHVUxMamhtTWtoSkNVanIwb2VDbmozRllZZ2lGbk5NNkJROElpQmUxMXV5YTVXTjgtc2J1SzV4VTdxNnhqWk",
+        "published_time": "Wed, 16 Dec 2026 12:08:21 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 12:08:21 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT0Iyc2JPUU1HZmpqR3lacHBSZWdLN25xOThPYzU3OG9tTEl1MG9kQkVHVUxMamhtTWtoSkNVanIwb2VDbmozRllZZ2lGbk5NNkJROElpQmUxMXV5YTVXTjgtc2J1SzV4VTdxNnhqWkhnVi1YOU1pQXpUVUFBYld6aEEtMEtZb1h2N1BBdFJkckhEQTVnempOcmRicFpGRHJXWUlORl9IZkQxQQ?oc=5"
+      },
+      {
+        "title": "Insilico Medicine's Ophthalmic Drug Candidate ISM6200 Eye Drops Selected as PCC, Cuts Intraocular Pressure by 53% in Mouse Model, Outperforming Timolol - BigGo Finance",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 14:25:00 GMT+5 | 키워드+30 | 순위:297위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1Xc3dZaExpVFA3ZGtyNzlOVzBqeXFHNVlRdG0wZEFmcjJxZmxOMTNtSkZLdWRiTVQ0X1dWcDhLald3RGdySHFLQ3haakotQWQwei1UUzVSam9CS2g4bk1zYlVSdWVSTDdxNmhBS1kxaW",
+        "published_time": "Wed, 16 Dec 2026 14:25:00 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 14:25:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Xc3dZaExpVFA3ZGtyNzlOVzBqeXFHNVlRdG0wZEFmcjJxZmxOMTNtSkZLdWRiTVQ0X1dWcDhLald3RGdySHFLQ3haakotQWQwei1UUzVSam9CS2g4bk1zYlVSdWVSTDdxNmhBS1kxaWVpWHlrN3c?oc=5"
+      },
+      {
+        "title": "Akums Gets CDSCO Nod for Cystic Fibrosis Drug Ivacaftor in India - Rediff MoneyWiz",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 10:15:29 GMT+5 | 키워드+30 | 순위:302위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPd3QwUmhNWlJtc09Tb0Rna1p5TmEwUVZ0dDNraTg3RHROOWNya2l5SUtkM3B1Uklwa0JBVjdhazlWbk5kRHJqVmh2aDdZMlBWSi1UdjA3enEyUnNBLXRXYmpaTkNoZm4tWm84RUJJY2",
+        "published_time": "Wed, 16 Dec 2026 10:15:29 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 10:15:29 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd3QwUmhNWlJtc09Tb0Rna1p5TmEwUVZ0dDNraTg3RHROOWNya2l5SUtkM3B1Uklwa0JBVjdhazlWbk5kRHJqVmh2aDdZMlBWSi1UdjA3enEyUnNBLXRXYmpaTkNoZm4tWm84RUJJY2QyMm1RZmxsWjRjYVJlQ25qMF9XN3ZyOU9nN2xkTlFKWFc3dk53MXlwRGZDREphRGhhTlRpcDREU1RPblRRQzR3SWRnOC0zaknSAbwBQVVfeXFMTUMtdzk2RG5XbFE5c0tQUUtYVEJzdTJRU0ZJOG5wVzF1OEc5dF83ZDJsU19Fai1VTW9rOWttd3Rjd3pZVjFBWmRyc3Z4eWl2VjZHaDdkME5UczFWWjJaeVg0U2RaXzdJVHJiMEJSR2FzNEZxMVl4dF9hQW9GRm9zZVZaV1JGWXZzeVJlSGdZVmxZdllwRkhpdHMtanB2angxRnhmRDlkYW54RktpSXdjdEhUV0M2Mzl0UWtlV1Y?oc=5"
+      },
+      {
+        "title": "Can New Cholesterol Drug Enlicitide Replace Statins? - Right as Rain by UW Medicine",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 12:00:00 GMT+5 | 키워드+30 | 순위:308위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNZm9tTVJwcDFyMXVLc19HSFNDNEpMR3oyRUhremRTU1VuZFVTYVpEX0RlWEp3Um90azVYQ3JoY2NTTy1kZzBoZjhBUDNaaUVRYlJlNTdwX0I4U3NRaWVISHZkX09uMGctX1F6THQxM2",
+        "published_time": "Wed, 16 Dec 2026 12:00:00 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 12:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZm9tTVJwcDFyMXVLc19HSFNDNEpMR3oyRUhremRTU1VuZFVTYVpEX0RlWEp3Um90azVYQ3JoY2NTTy1kZzBoZjhBUDNaaUVRYlJlNTdwX0I4U3NRaWVISHZkX09uMGctX1F6THQxM200RDJxZkNlT05hb08wdUFSWGFXLUFWZkJTVDRFeXpQWEZ4dw?oc=5"
+      },
+      {
+        "title": "Nacubactam, Meiji Seika Pharma's Novel β-Lactamase Inhibitor: New Drug Application Accepted in China - BioSpace",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 10:20:43 GMT+5 | 키워드+30 | 순위:313위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcmJJNXVtZTEyZVk4M3MtUWxJYUVBbTFsQWRJTTJJSmhEbGJNVHB4NmNQX2hxSmhaNEphNjlkWXZINW5IOHRiRzFyXzZWeVVJbXBOc3phTW5CX2dXWTJwR0ZaaTRCTmdnbDdweHU4aF",
+        "published_time": "Wed, 16 Dec 2026 10:20:43 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 10:20:43 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcmJJNXVtZTEyZVk4M3MtUWxJYUVBbTFsQWRJTTJJSmhEbGJNVHB4NmNQX2hxSmhaNEphNjlkWXZINW5IOHRiRzFyXzZWeVVJbXBOc3phTW5CX2dXWTJwR0ZaaTRCTmdnbDdweHU4aFZSMVFldzRvLVpmY0xfQjNDeUdOb2RCaVdtNlhMb1NPZ1Vyc3hlSU5WT1hlZ0RjNU5iOVd1LTd1N3JNTEdKZnFSUnNhSDlJNUVuYTMtQ2FiQTF6Y0pTQmk5aTcxRDk4LWlHTjBqUmpUNklNUQ?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        14
+      ],
+      [
+        "approval",
+        8
+      ],
+      [
+        "obesity",
+        4
+      ],
+      [
+        "clinical trial",
+        4
+      ],
+      [
+        "regulation",
+        3
+      ],
+      [
+        "manufacturing",
+        3
+      ],
+      [
+        "recall",
+        2
+      ],
+      [
+        "safety",
+        2
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "biosimilar",
+        1
+      ],
+      [
+        "generic",
+        1
+      ],
+      [
+        "pricing",
+        1
+      ],
+      [
+        "patent",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 111,
+    "languages": {
+      "French / 프랑스어": 6,
+      "German / 독일어": 2,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 9,
+      "Portuguese / 포르투갈어": 10,
+      "Dutch / 네덜란드어": 3,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 1,
+      "Turkish / 터키어": 8,
+      "Russian / 러시아어": 8,
+      "Japanese / 일본어": 1,
+      "Chinese Simplified / 중국어": 3,
+      "Chinese Traditional / 대만": 7,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 4,
+      "Indonesian / 인도네시아어": 10,
+      "Hindi / 힌디어": 10,
+      "Arabic / 아랍어": 8,
+      "Hebrew / 히브리어": 1,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "“三进”集采药品省级清单扩围，药店前移如何接得住？ - 中国医药创新促进会",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 21:27:41 GMT+5 | 키워드+20 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9keWZKNmNNTGROUUV2QmVqVnlWclpZUmtIclV3U0wxOWVkejZIbDlMLWhRaFlVQ3BSdDA3cmE2djN4R25tck9jdjg3LUFMUm1FbnBicWswOGh3X0RSV0twRzBPbWJIX185U0prUWc5Zl",
+        "published_time": "Wed, 16 Dec 2026 21:27:41 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 21:27:41 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9keWZKNmNNTGROUUV2QmVqVnlWclpZUmtIclV3U0wxOWVkejZIbDlMLWhRaFlVQ3BSdDA3cmE2djN4R25tck9jdjg3LUFMUm1FbnBicWswOGh3X0RSV0twRzBPbWJIX185U0prUWc5ZlNZUXhqMFk2R3VB?oc=5"
+      },
+      {
+        "title": "L’usine Benta Lyon, symbole de l’échec de la reconquête industrielle du médicament, est menacée de disparition - Le Monde.fr",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 18:00:12 GMT+5 | 키워드+20 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMVE4Smw5a2xvR1plWjdNSmMtQnRQdTFocU8ycEV1U3NKS1E3Y3RNaV9EYVljMTZjT2VYMGlGZ1hQYU5kdm1JejNyR2RhdTNVbFF0RUhHZmdkaTVoUW9RMEVPMG5VandreWVoRWo5Z0",
+        "published_time": "Wed, 16 Dec 2026 18:00:12 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 18:00:12 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMVE4Smw5a2xvR1plWjdNSmMtQnRQdTFocU8ycEV1U3NKS1E3Y3RNaV9EYVljMTZjT2VYMGlGZ1hQYU5kdm1JejNyR2RhdTNVbFF0RUhHZmdkaTVoUW9RMEVPMG5VandreWVoRWo5Z05ZcEFkV09fNVNIUHFhM2w4eHR6aVlQd1YyNnVuTTdlOVBoNFp3MzJpRUpodDdham4tTUJZWFNfY1hhYmZGUFdDOFlna2M0NVFJd2thdTJWQjVCcWU4eFJ2Q19DNmZpellKMFhhSmIzWHBVaHVKQUtFMkJSb3RyTWNmdVdobnJBOU1wOTBYVnNqY3JsSVBHUUx6WHJUQVFoODg?oc=5"
+      },
+      {
+        "title": "強生製藥(4747)攜手國醫大導入熱熔擠出技術 打通「研發至量產」轉譯鏈 強化國家藥物韌性(12/10股價14.55元) - 生技投資第一站-Genet觀點",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 14:58:42 GMT+5 | 키워드+20 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1QYVRCc2VQN21idUN2c2U3VG1sb241MFdkS3lFbVMzSWN1ZGJvMHZ5SmljbWdtTjJ0eXIzYmtLczZ1cUE1MDVKQ0ZfOUVxT0d1TlBpVUc0NFpaU1N2RmtSNUM0WFZ4V0dHQWdXN0JpVQ",
+        "published_time": "Wed, 16 Dec 2026 14:58:42 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 14:58:42 GMT",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QYVRCc2VQN21idUN2c2U3VG1sb241MFdkS3lFbVMzSWN1ZGJvMHZ5SmljbWdtTjJ0eXIzYmtLczZ1cUE1MDVKQ0ZfOUVxT0d1TlBpVUc0NFpaU1N2RmtSNUM0WFZ4V0dHQWdXN0JpVQ?oc=5"
+      },
+      {
+        "title": "國醫大製藥雙基地揭牌 厚植藥物韌性 | 青年日報 - LINE TODAY",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 17:37:34 GMT+5 | 키워드+20 | 순위:9위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XVTd4b3VfVGZUS1locDlHaTJXcXBIbHRQQTdYSDdUNU5jOXZKUlRMSm5YM2p4LWNyd2k4M2JXaUtRajFQeGV5NFFLOERlWTFEcl9MRFNR?oc=5\" target=\"_blank\">國醫大製藥雙基地揭牌 ",
+        "published_time": "Wed, 16 Dec 2026 17:37:34 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 17:37:34 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XVTd4b3VfVGZUS1locDlHaTJXcXBIbHRQQTdYSDdUNU5jOXZKUlRMSm5YM2p4LWNyd2k4M2JXaUtRajFQeGV5NFFLOERlWTFEcl9MRFNR?oc=5"
+      },
+      {
+        "title": "國醫大攜手藥技中心與強生製藥打造先進製藥雙基地強化國家藥物韌性 - 元丰傳媒",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 16 Dec 2026 09:47:45 GMT+5 | 키워드+20 | 순위:10위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mS1phOEhCU1RqOGRIUzhFU24ydTNqcVRPSF91a0tCbklNQ2RSQXNBa0VCSXA4S0R0MUtEN1F4TXRzd3RJS1U1Qk5WWTdzOGhzZk92NThCd3pzUXFuS1Rpbkw1MG44T0Vv?oc=5\" tar",
+        "published_time": "Wed, 16 Dec 2026 09:47:45 GMT",
+        "modified_time": "",
+        "time": "Wed, 16 Dec 2026 09:47:45 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mS1phOEhCU1RqOGRIUzhFU24ydTNqcVRPSF91a0tCbklNQ2RSQXNBa0VCSXA4S0R0MUtEN1F4TXRzd3RJS1U1Qk5WWTdzOGhzZk92NThCd3pzUXFuS1Rpbkw1MG44T0Vv?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}
