@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-19",
+  "total": 383,
+  "version": 1,
+  "generated_at": "2026-12-19T06:31:08.871170+09:00",
+  "korean": {
+    "total": 168,
+    "categories": {
+      "의약품": 15,
+      "의약산업": 25,
+      "의약정책": 14,
+      "의약단체": 25,
+      "의약관련정부기관": 19,
+      "의료현장": 12,
+      "약국·약사": 7,
+      "의료정책·인력": 25,
+      "전통의학": 3,
+      "감염·보건": 23
+    },
+    "top_articles": [
+      {
+        "title": "보령 이어 JW중외&#183;동아ST도 우주로…신약개발 새 무대 열다",
+        "source": "데일리팜",
+        "importance": 66,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+20 | 순위:78위+2",
+        "snippet": "국내 제약업계가 의약품 연구개발 영역을 우주로 넓히고 있다. 일찌감치 우주의학 사업에 뛰어든 보령에 이어 JW중외제약과 동아에스티가 우주 환경을 활용한 신약개발에 나서는 등 참여 기업이 늘고 있다. 기업별 접근 방식에는 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.dailypharm.com/user/news/345920"
+      },
+      {
+        "title": "준법경영 외치는 제약사… &quot;실적은 어떡하라고&quot; 영업현장 속앓이",
+        "source": "히트뉴스",
+        "importance": 66,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:5시간+20 | 키워드+20 | 순위:155위+2",
+        "snippet": "[히트뉴스=이은필 기자] 제약업계의 준법경영 기조가 갈수록 강화되고 있다. 그러나 영업 현장에서는 거래처의 식사&#183;회식 요구와 실적 압박 등으로 준법영업을 실천하기가 쉽지 많은 않다는 목소리가 나온다. 준법영업을 강조하는 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81853"
+      },
+      {
+        "title": "&quot;전주기 신약개발 지원&quot;…엔젠바이오&#183;큐로셀 맞손",
+        "source": "뉴시스",
+        "importance": 65,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:뉴시스+28 | 최신:11시간+15 | 키워드+20 | 순위:87위+2",
+        "snippet": "[서울=뉴시스]황재희 기자 = AI 정밀의료 기업 엔젠바이오가 국산 1호 CAR-T(키메릭항원수용체-T) 치료제 개발사 큐로셀과 손잡고 혈액암 신약개발 지원 사업 확대에 나선다. 차세대염기서열분석(NGS) 기반 정밀진단 ...",
+        "published_time": "11시간",
+        "modified_time": "",
+        "time": "11시간",
+        "url": "https://www.newsis.com/view/NISX20261218_0003914448"
+      },
+      {
+        "title": "삼성바이오로직스, 亞 제약사 위탁생산 계약 795억원 증액",
+        "source": "조선비즈",
+        "importance": 65,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:조선비즈+28 | 최신:1일+10 | 키워드+25 | 순위:154위+2",
+        "snippet": "삼성바이오로직스는 지난 16일 아시아 소재 제약사와 맺은 의약품 위탁생산 계약금액이 기존 약 1191억원에서 약 1986억원으로 변경됐다고 정정 공시했다. 계약금액은 기존 8892만달러에서 1억4823만달러로 늘었다.",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://biz.chosun.com/science-chosun/bio/2026/12/17/YQ45OFPIMJHPFHKSENQ7FOBUA4/"
+      },
+      {
+        "title": "아큐먼 파마슈티컬스, 알츠하이머 신약 2상 1차 평가변수 미달",
+        "source": "매일경제",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:매일경제+28 | 최신:5시간+20 | 키워드+10 | 순위:89위+2",
+        "snippet": "알츠하이머 신약 사비르네투그 2상, iADRS 1차&#183;CDR-SB 2차 평가변수 모두 미달 아밀로이드 PET 센틸로이드 최대 63.8 감소했으나 임상적 효과 입증 실패 CDR-GS 1.0 하위그룹서 진행 둔화 신호 확인, ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.mk.co.kr/news/stock/12238237"
+      },
+      {
+        "title": "영광군, 감염병 예방관리사업 최우수 기관 표창 수상",
+        "source": "스포츠동아",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:스포츠동아+28 | 최신:4시간+20 | 키워드+10 | 순위:138위+2",
+        "snippet": "■ 전남 22개 시군 보건소 평가서 최우수…예방접종&#183;방역 실적 호평■ 취약지역 방역&#183;감염병 감시 강화…체계적인 예방관리 성과 인정영광군이 감염병 예방과 확산 방지를 위해 추진해 온 현장 중심의 대응 활동으로 우수한 평가를 ...",
+        "published_time": "4시간",
+        "modified_time": "",
+        "time": "4시간",
+        "url": "https://sports.donga.com/region/article/all/20261218/135226134/1"
+      },
+      {
+        "title": "삼성바이오로직스, 올해만 여섯 번째 '계약 증액'…기존 고객이 증명한 CDMO 경쟁력",
+        "source": "베타뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:베타뉴스+24 | 최신:1시간+20 | 키워드+10 | 순위:152위+2",
+        "snippet": "삼성바이오로직스가 기존 고객사와의 위탁생산 계약 규모를 또다시 늘렸다. 올해 들어 여섯 번째 계약 증액이다. 신규 고객을 확보하는 것뿐 아니라 기존 고객이 생산 물량을 확대하고 추가 계약을 체결하는 것도 위탁개발생산(CDMO ...",
+        "published_time": "1시간",
+        "modified_time": "",
+        "time": "1시간",
+        "url": "https://www.betanews.net/article/view/beta202612180160"
+      },
+      {
+        "title": "[기자평] 약가제도 개편, 사후평가 미리 준비해야",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:15시간+10 | 키워드+20 | 순위:77위+2",
+        "snippet": "“건강보험 재정에 미치는 영향 외에 제약회사의 연구개발 투자에 미치는 영향 등 여러 측면에서 분석하는 연구가 추가로 수행될 필요가 있겠다.” 지난 2016년 건강보험심사평가원이 발간한 ‘약가일괄인하 정책 관련 의약품 처방행태 ...",
+        "published_time": "15시간",
+        "modified_time": "",
+        "time": "15시간",
+        "url": "https://www.dailypharm.com/user/news/345879"
+      },
+      {
+        "title": "제약바이오협회&#183;이화여대, AI 신약개발 인력 양성 협력 강화",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:56분+20 | 키워드+10 | 순위:156위+2",
+        "snippet": "한국제약바이오협회는 지난 9일 이화여자대학교와 제약바이오산업 발전 및 전문인력 양성을 위한 산학협력 업무협약(MOU)을 체결했다고 18일 밝혔다. 이화여자대학교에서 열린 이날 협약식에는 ...",
+        "published_time": "56분",
+        "modified_time": "",
+        "time": "56분",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424547"
+      },
+      {
+        "title": "12년 전 가입 심사받던 한국, 이제 중국 GMP를 평가하다",
+        "source": "히트뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:1일+10 | 키워드+20 | 순위:105위+2",
+        "snippet": "[히트뉴스=최선재 기자] 최근 한국 의약품제조&#183;품질관리기준(GMP) 규제의 위상을 보여주는 반가운 소식이 전해졌다. 김정연 식품의약품안전처 의약품품질과장이 중국의 의약품실사상호협력기구(PIC/S) 가입 적합성 평가에 한국 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81774"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        28
+      ],
+      [
+        "임상",
+        12
+      ],
+      [
+        "심사",
+        11
+      ],
+      [
+        "약가",
+        10
+      ],
+      [
+        "식약처",
+        9
+      ],
+      [
+        "GMP",
+        6
+      ],
+      [
+        "급여",
+        6
+      ],
+      [
+        "허가",
+        5
+      ],
+      [
+        "FDA",
+        5
+      ],
+      [
+        "제네릭",
+        3
+      ],
+      [
+        "바이오시밀러",
+        3
+      ],
+      [
+        "항암",
+        3
+      ],
+      [
+        "백신",
+        3
+      ],
+      [
+        "CDMO",
+        3
+      ],
+      [
+        "수출",
+        3
+      ],
+      [
+        "R&D",
+        2
+      ],
+      [
+        "비만",
+        1
+      ],
+      [
+        "마운자로",
+        1
+      ],
+      [
+        "특허",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "약사공론",
+        7
+      ],
+      [
+        "메디파나 뉴스",
+        3
+      ],
+      [
+        "헬스조선 on MSN",
+        3
+      ],
+      [
+        "히트뉴스",
+        3
+      ],
+      [
+        "메디컬투데이 on MSN",
+        3
+      ],
+      [
+        "의학신문",
+        3
+      ],
+      [
+        "데일리팜",
+        2
+      ],
+      [
+        "뉴시스",
+        2
+      ],
+      [
+        "조선비즈",
+        2
+      ],
+      [
+        "코메디닷컴",
+        2
+      ],
+      [
+        "더바이오",
+        2
+      ],
+      [
+        "재경일보",
+        2
+      ],
+      [
+        "비즈워치",
+        2
+      ],
+      [
+        "medicaldaily.co.kr",
+        2
+      ],
+      [
+        "theggnews",
+        2
+      ]
+    ]
+  },
+  "english": {
+    "total": 127,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 25,
+      "Traditional & Complementary Medicine": 2
+    },
+    "top_articles": [
+      {
+        "title": "Novo gets US approval for next-gen obesity drug in race with Lilly - Reuters",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 09:23:42 GMT+5 | 키워드+30 | 순위:268위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3",
+        "published_time": "Fri, 18 Dec 2026 09:23:42 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 09:23:42 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5"
+      },
+      {
+        "title": "Novartis' drug scores first approval for Sjögren’s disease - Drug Discovery News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 18:11:37 GMT+5 | 키워드+30 | 순위:269위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQRnY0ZktQSkk4UW16dWR2UlVGMjlMOXhObmxDUDhacW0wb2dJWDZzMXMyUnJvRS15bWp4WUk2MmRaekZlcHJMby1FTzgwYnMwbzI0bGptM2U4b0wxM1dMbHNMZUdoazJOYW9sNW43dX",
+        "published_time": "Fri, 18 Dec 2026 18:11:37 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 18:11:37 GMT",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRnY0ZktQSkk4UW16dWR2UlVGMjlMOXhObmxDUDhacW0wb2dJWDZzMXMyUnJvRS15bWp4WUk2MmRaekZlcHJMby1FTzgwYnMwbzI0bGptM2U4b0wxM1dMbHNMZUdoazJOYW9sNW43dXJSc1RvRkdxWWU1YzU0dS1CcWJ0THNyeHlYdjdWamNtZXVzTlNiX3pSYzhybFdEUQ?oc=5"
+      },
+      {
+        "title": "Amylyx Pharmaceuticals Announces Submission of New Drug Application to the U.S. FDA for Avexitide for Adults with Post-Bariatric Hypoglycemia - Yahoo! Finance Canada",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 12:00:00 GMT+5 | 키워드+30 | 순위:270위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPOUQwemJmSUpyQlRDY1BnZTMxRW5TTl9BRVp1ZmFrN19YR2sxODBOdkU4eTNaeXczakkzV2g1NWZlaVpCTF9wY0JIM2F6Vmx4RS1pUjIxNWw1dXE2NEFJS3lrLUQ2cmw1S2xNTUU5TE",
+        "published_time": "Fri, 18 Dec 2026 12:00:00 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 12:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUQwemJmSUpyQlRDY1BnZTMxRW5TTl9BRVp1ZmFrN19YR2sxODBOdkU4eTNaeXczakkzV2g1NWZlaVpCTF9wY0JIM2F6Vmx4RS1pUjIxNWw1dXE2NEFJS3lrLUQ2cmw1S2xNTUU5TEFBckR1UnJuNlU0bWpwYnhHN0JyRzZmeDFfN3I2VTNFZEV0WE13WUIyZlE5YmN4UQ?oc=5"
+      },
+      {
+        "title": "Arrowhead Pharmaceuticals Announces U.S. FDA Acceptance of Plozasiran Supplemental New Drug Application with Priority Review and PDUFA Goal Date of May 2, 2027 - Business Wire",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 12:30:00 GMT+5 | 키워드+30 | 순위:273위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwJBVV95cUxPVkJoOXpxSnMxVF8wR3JmNE9BNGtNSjZja0pWbVFDbjF6X2xpSjczV2Nqem9yamRvWjFHLWtoS3NyajlNMWVqT29KOW1LLTk4REZrNE5oUjJJV0xFaDlBN2toY0dUT25KdjN3RUJsMk",
+        "published_time": "Fri, 18 Dec 2026 12:30:00 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 12:30:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPVkJoOXpxSnMxVF8wR3JmNE9BNGtNSjZja0pWbVFDbjF6X2xpSjczV2Nqem9yamRvWjFHLWtoS3NyajlNMWVqT29KOW1LLTk4REZrNE5oUjJJV0xFaDlBN2toY0dUT25KdjN3RUJsMkdRSzFPSTBkS3FFNVlLSFJmWkdlbnlTUGpUdHRJX0lncEI3bVNrTXBjQS02Z3dGU3JpZVJoZmd3blQtUmljXzdtcU5ZU1Uwekc5TWNOQVVQUTdrcFlZdWNvRWdIV25zNHJLdzdnSkxkaHBoNHZxQ1MtZTgzUEpKdm5pdDZ5MllScEptQUZSaGRHdmJWMzNSMVVRVmVXUWZTNTlYVVBubzA2OTlfaWhRM01OUzQzdzhISGxQZmQ3Y0FqSERoVjh5eWN1eXBOOXFPWHRxMzA?oc=5"
+      },
+      {
+        "title": "FDA Approves Glemway, Novo Nordisk’s New Combination Weight Loss Drug - NewsRadio 570 WKBN",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 15:29:54 GMT+5 | 키워드+30 | 순위:276위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnJaLWFwRm5OUWEzYU56Uk9zMkdQNWl3UW9LdUVDTVdCaHJEZUt6LU5QdkxlOEZxYTFRUDVrY2ZFV1c4TnRjV3g1bDJpYnQtMDJRR1Z0VmctbTAxd01vYlhpTTh1aHJYRWtWWU1GdU",
+        "published_time": "Fri, 18 Dec 2026 15:29:54 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 15:29:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnJaLWFwRm5OUWEzYU56Uk9zMkdQNWl3UW9LdUVDTVdCaHJEZUt6LU5QdkxlOEZxYTFRUDVrY2ZFV1c4TnRjV3g1bDJpYnQtMDJRR1Z0VmctbTAxd01vYlhpTTh1aHJYRWtWWU1GdU1CSmxoOGZPZUwxLTYya1hyTjZJNklreVZCSEx0ZGUxUFZFVnh4RkNpZUR1cXg2QXFYbmFCM21hTEV0eXBfb3JIZHl1NG4?oc=5"
+      },
+      {
+        "title": "FDA approves Novo Nordisk’s Glemway for weight loss - Chain Drug Review",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 13:30:43 GMT+5 | 키워드+30 | 순위:279위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOcW1vUm5GTzh3U1N3RmNYYjBReXBvVm5EN0VpbWtNVG5BeEsyckZnSWNzNzhNM2k0VEtWOXBGMW56MC15U0poUHJqVVhsakRUZlVrV2RILTljOElVdnJneXFlMGRuTlczZk5EeHUycU",
+        "published_time": "Fri, 18 Dec 2026 13:30:43 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 13:30:43 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcW1vUm5GTzh3U1N3RmNYYjBReXBvVm5EN0VpbWtNVG5BeEsyckZnSWNzNzhNM2k0VEtWOXBGMW56MC15U0poUHJqVVhsakRUZlVrV2RILTljOElVdnJneXFlMGRuTlczZk5EeHUycUdtUndCZGdiVWtFMmprSEdZQWlRc0s2Zw?oc=5"
+      },
+      {
+        "title": "KoNECT Strengthens New Drug Development Support With Former FDA Reviewer and Global Experts - 헬스조선",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 08:37:45 GMT+5 | 키워드+30 | 순위:280위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ1VnZk1HaHk5eDFBRWEzRjJqN1FpVmIzVnctSVo1eFMtY2N1R0cyOE1MQ3ZBdE9wZjhKaW9tMXBzOUl4UndrRnFsNDhRZjVZUkJ6VlZpSXJBSTNsRlhlV2d5NW5wbDF1cTZKZDBCdE",
+        "published_time": "Fri, 18 Dec 2026 08:37:45 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 08:37:45 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ1VnZk1HaHk5eDFBRWEzRjJqN1FpVmIzVnctSVo1eFMtY2N1R0cyOE1MQ3ZBdE9wZjhKaW9tMXBzOUl4UndrRnFsNDhRZjVZUkJ6VlZpSXJBSTNsRlhlV2d5NW5wbDF1cTZKZDBCdENoUUo4LXRLOG5qRFhfQTNKb3Jramc1b2pURVE?oc=5"
+      },
+      {
+        "title": "Japan approves Stella Pharma's BNCT drug for unresectable cutaneous angiosarcoma - Tokyo Brief",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 10:59:22 GMT+5 | 키워드+30 | 순위:281위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ092bFFJOEl6VnVTbFBldW85cXY2UENxWE1uY1g3MHhTaHJaT19adGp1NXZsWE9URElPU2VMNVNQU0tGbU1mZmF1REMzd2daRXAtamJBM0JYdXZUT1pKeEk4WWlTam9GS2RmbjRjRG",
+        "published_time": "Fri, 18 Dec 2026 10:59:22 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 10:59:22 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ092bFFJOEl6VnVTbFBldW85cXY2UENxWE1uY1g3MHhTaHJaT19adGp1NXZsWE9URElPU2VMNVNQU0tGbU1mZmF1REMzd2daRXAtamJBM0JYdXZUT1pKeEk4WWlTam9GS2RmbjRjRGVHT2lzdXY1anU1T292UWQtZVVJRGE?oc=5"
+      },
+      {
+        "title": "Seven More New Drugs Approved for Registration Under \"1+\" Mechanism - 巴士的報",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 08:56:31 GMT+5 | 키워드+30 | 순위:282위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPX0RMZ0hyM1pNQXpwUGsyZTd3aXBsR2ZDRTdEaEJEZHZhSURlQW1tRzhER2J5RzRTQU5Zd0RYdUlJcXJtNDZyX1NGTk51VnBFLVpfMUp6VmpCcnpPSTVvSHE5V1BSaTdRM0JxQ3ZiMU",
+        "published_time": "Fri, 18 Dec 2026 08:56:31 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 08:56:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX0RMZ0hyM1pNQXpwUGsyZTd3aXBsR2ZDRTdEaEJEZHZhSURlQW1tRzhER2J5RzRTQU5Zd0RYdUlJcXJtNDZyX1NGTk51VnBFLVpfMUp6VmpCcnpPSTVvSHE5V1BSaTdRM0JxQ3ZiMU1BRHEwMl8xMno4MHVuNHhxS0E1ZjBvblQwUzVzdmM5LUhpa2pkVTdiYUhnMnpYZnNyTnhTQnY1R3gwQkxKMlhoY2k0ck9mWm8?oc=5"
+      },
+      {
+        "title": "FDA Approves Novo Nordisk Glemway Obesity Drug in US Market - Voice of Healthcare",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 10:05:58 GMT+5 | 키워드+30 | 순위:283위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPNUhLMVBXM2VZdlhlOGI4YXU5ZHVyM0tmdXZkeTJhcGljd2tSSG9XQlhKYTdGM0RYeG9pZTlPXzAtQzg3dXR2VWQ0elhuakZEc0J1c3NoUW16WmNsU1F4YUNJeHUzRWVIV0VOQVpnVT",
+        "published_time": "Fri, 18 Dec 2026 10:05:58 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 10:05:58 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNUhLMVBXM2VZdlhlOGI4YXU5ZHVyM0tmdXZkeTJhcGljd2tSSG9XQlhKYTdGM0RYeG9pZTlPXzAtQzg3dXR2VWQ0elhuakZEc0J1c3NoUW16WmNsU1F4YUNJeHUzRWVIV0VOQVpnVTgzTnJQYm44X0VXWVVVNzcwVWtkMFhURE5lcm5OVzdNNjdpNks2Z0VDRg?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        29
+      ],
+      [
+        "approval",
+        18
+      ],
+      [
+        "obesity",
+        8
+      ],
+      [
+        "pricing",
+        5
+      ],
+      [
+        "manufacturing",
+        5
+      ],
+      [
+        "patent",
+        3
+      ],
+      [
+        "recall",
+        3
+      ],
+      [
+        "GLP-1",
+        2
+      ],
+      [
+        "clinical trial",
+        1
+      ],
+      [
+        "generic",
+        1
+      ],
+      [
+        "vaccine",
+        1
+      ],
+      [
+        "regulation",
+        1
+      ],
+      [
+        "quality",
+        1
+      ],
+      [
+        "safety",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 88,
+    "languages": {
+      "French / 프랑스어": 8,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 5,
+      "Portuguese / 포르투갈어": 10,
+      "Dutch / 네덜란드어": 4,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 0,
+      "Turkish / 터키어": 2,
+      "Russian / 러시아어": 8,
+      "Japanese / 일본어": 2,
+      "Chinese Simplified / 중국어": 3,
+      "Chinese Traditional / 대만": 2,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 2,
+      "Indonesian / 인도네시아어": 10,
+      "Hindi / 힌디어": 8,
+      "Arabic / 아랍어": 3,
+      "Hebrew / 히브리어": 1,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "Taklit ve tağşiş listesi güncellendi, ilaç şirketi de listeye girdi: İsmi ilaç kendisi zehir - Gazete Pencere",
+        "source": "",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 13:08:00 GMT+5 | 키워드+25 | 순위:3위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd2xGZDZFenA3Yl9JVmV5V2hNa0RScTZfTXpwanVNQ1ZlUEk5UndVeExtSXpuX3dUVm9UTks2MnNEYkFpR0E5dDZIb1lfN0VBMzZkbU0zc3ZvVHhtQzRoVXRKcnB2WEM1Q0Z0NXZZZX",
+        "published_time": "Fri, 18 Dec 2026 13:08:00 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 13:08:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd2xGZDZFenA3Yl9JVmV5V2hNa0RScTZfTXpwanVNQ1ZlUEk5UndVeExtSXpuX3dUVm9UTks2MnNEYkFpR0E5dDZIb1lfN0VBMzZkbU0zc3ZvVHhtQzRoVXRKcnB2WEM1Q0Z0NXZZZXBrS0I1U1RyRHRPekZHRnNtalRPaEFJVVpYT0NlOGdoblppeThPQXhEOVV3RGNYOGlHaW1OVlhDRGgteE9YTzNCbktiV20wNDRIbXdzV2dWeVlocXU5VEQ1emstanB0eXhK?oc=5"
+      },
+      {
+        "title": "國防醫學大學攜手藥技中心、強生製藥 強化藥物自主研發雙基地 - 美麗島電子報",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 09:11:19 GMT+5 | 키워드+20 | 순위:3위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFB3U1RYNmllVzVLY0VDZ3pVMU5YOVFFWG1kV2pCZU9FaTRxZFRncTVYcFE4NXpPRWw0ZnRfam10OFlaVzFFRFBvTEhrM21jMXUyZkMtWFFBMlMweFNrSlV3LTFlMXAwQ1Z5Z3pKVUdnVG",
+        "published_time": "Fri, 18 Dec 2026 09:11:19 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 09:11:19 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3U1RYNmllVzVLY0VDZ3pVMU5YOVFFWG1kV2pCZU9FaTRxZFRncTVYcFE4NXpPRWw0ZnRfam10OFlaVzFFRFBvTEhrM21jMXUyZkMtWFFBMlMweFNrSlV3LTFlMXAwQ1Z5Z3pKVUdnVGN0eFUwUjNhbE5B?oc=5"
+      },
+      {
+        "title": "血管炎の治療薬「タブネオス」国内での薬事承認を取り消す方針で調整 厚労省 - ライブドアニュース",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 13:50:01 GMT+5 | 키워드+20 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhVUgzSzltLWZDdGJHTGpOQkktb1ZhcnVacWNTdE9PSVZLUHpUR1d0RmhQOHRoaF9zbGVjUUZhMXlUa1JVQmZUTy1OMnoxU3IzSnByVm8zbGhPVDJVblBZ?oc=5\" target=\"_blank\"",
+        "published_time": "Fri, 18 Dec 2026 13:50:01 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 13:50:01 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhVUgzSzltLWZDdGJHTGpOQkktb1ZhcnVacWNTdE9PSVZLUHpUR1d0RmhQOHRoaF9zbGVjUUZhMXlUa1JVQmZUTy1OMnoxU3IzSnByVm8zbGhPVDJVblBZ?oc=5"
+      },
+      {
+        "title": "鲁抗医药(600789):鲁抗医药关于控股子公司获得药品注册证书 - 中财网",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 08:12:10 GMT+5 | 키워드+20 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NeVJ5S2FWN2dqTkloRXhxRFoxd1ZwR1ZRVWtXMjA1VFA1TkJsZWxIM3dHeGU1dnZlUldoTEhIWVVQNlZZUGN5U3J0ZkdFcVd1V1RiQ2ln?oc=5\" target=\"_blank\">鲁抗医药(600789",
+        "published_time": "Fri, 18 Dec 2026 08:12:10 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 08:12:10 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NeVJ5S2FWN2dqTkloRXhxRFoxd1ZwR1ZRVWtXMjA1VFA1TkJsZWxIM3dHeGU1dnZlUldoTEhIWVVQNlZZUGN5U3J0ZkdFcVd1V1RiQ2ln?oc=5"
+      },
+      {
+        "title": "Médicaments génériques au Maroc : Les pharmaciens réclament un droit de substitution - SNRTnews",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 18 Dec 2026 19:34:00 GMT+5 | 키워드+20 | 순위:9위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOMlpDTmduMWM4Njhkc2xseEZCZ1pDZmxmYjBjMDk4bnd0Sk5tbGVkajUyaGJMWWotb2VYN0NETWhnU1dSRHBwRXJCbnJkMWtCM2FjdU1HX1QzWXc1aFM4NjRLcmxWcVFjRGE1SW9lNF",
+        "published_time": "Fri, 18 Dec 2026 19:34:00 GMT",
+        "modified_time": "",
+        "time": "Fri, 18 Dec 2026 19:34:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMlpDTmduMWM4Njhkc2xseEZCZ1pDZmxmYjBjMDk4bnd0Sk5tbGVkajUyaGJMWWotb2VYN0NETWhnU1dSRHBwRXJCbnJkMWtCM2FjdU1HX1QzWXc1aFM4NjRLcmxWcVFjRGE1SW9lNFVrZmt5N19TV3RDRC1PT0NrRXFYOGtXNGxLUFVtQlpzT0ktV25haEg1STRBbkZZSDV5TC1vQW1Kc29IZ1FVNHdvR3o1WGJ5RlZ1TWt0QmVB?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}
