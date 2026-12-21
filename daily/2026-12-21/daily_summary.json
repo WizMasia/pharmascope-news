@@ -1,0 +1,548 @@
+{
+  "date": "2026-12-21",
+  "total": 296,
+  "version": 1,
+  "generated_at": "2026-12-21T06:31:07.686704+09:00",
+  "korean": {
+    "total": 137,
+    "categories": {
+      "의약품": 17,
+      "의약산업": 22,
+      "의약정책": 13,
+      "의약단체": 16,
+      "의약관련정부기관": 18,
+      "의료현장": 11,
+      "약국·약사": 1,
+      "의료정책·인력": 25,
+      "전통의학": 1,
+      "감염·보건": 13
+    },
+    "top_articles": [
+      {
+        "title": "2026 글로벌 빅파마 성적표 미리 보니…다시 짜이는 매출 판도",
+        "source": "메디파나 뉴스",
+        "importance": 66,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:5시간+20 | 키워드+20 | 순위:129위+2",
+        "snippet": "지난해 일라이 릴리와 MSD의 연간 매출액 차이는 불과 1억6800만달러였다. 양사 모두 650억달러대의 매출을 기록했다. 그러나 올해 두 기업의 예상 매출 격차는 240억달러를 넘어선다. 지난해 화이자보다 매출이 적었던 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424579"
+      },
+      {
+        "title": "[2026년 결산] 플랫폼&#183;자본&#183;규제 완화…약사 직능 전방위 시험대",
+        "source": "약업닷컴",
+        "importance": 64,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:5시간+20 | 키워드+5 | 순위:6위+15",
+        "snippet": "2026년 약사사회는 비대면진료&#183;약 배송 확대 논란과 창고형 약국 확산, 안전상비의약품 품목 확대, 한약사 면허범위 문제 등 굵직한 현안 속에서 약사 직능과 약국의 공공성을 지키기 위한 전방위 대응에 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=all&amp;nid=336533"
+      },
+      {
+        "title": "'원료 직접 합성 68% 약가 우대' 상시 적용 길 열린다",
+        "source": "히트뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:5시간+20 | 키워드+10 | 순위:75위+2",
+        "snippet": "[히트뉴스=이현주 기자] 제약기업이 원료의약품을 직접 합성하면 언제든 약가를 68% 수준으로 높일 수 있도록 하는 방안이 추진된다. 기등재약 재평가로 약가가 인하된 이후에도 원료 직접 합성에 따른 약가 우대가 가능하도록 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81876"
+      },
+      {
+        "title": "[2026 10대 뉴스] ①약가 개편에 기등재 품목도 전방위 타격",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+10 | 순위:76위+2",
+        "snippet": "올해 약가제도 개편이 시행되면서 제약업계가 본격적인 후폭풍에 직면했다. 제네릭 산정률 인하와 계단식 약가인하 강화로 후발약의 신규 진입이 위축됐고, 기등재 의약품도 대규모 약가 재평가를 앞두면서 업계 긴장감이 이어졌다. 8월 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://m.dailypharm.com/user/news/345777"
+      },
+      {
+        "title": "FDA 40년 만에 임상시험 규제 대개편…무엇이 달라지나",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:1일+10 | 키워드+20 | 순위:105위+2",
+        "snippet": "FDA가 18일(현지시간) 약 40년 만에 임상시험 규제 개편안을 발표했다.&#169;약업신문=권혁진 기자, FDA미국 식품의약국(FDA)이 약 40년 만에 임상시험 규제 대개편에 나섰다. 불필요한 서류는 줄이고 임상시험 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=11&amp;cat3=0&amp;nid=336856"
+      },
+      {
+        "title": "논란의 벽 넘은 임신중지약 허가… 식약처, 변화의 문 열다",
+        "source": "히트뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:5시간+20 | 키워드+10 | 순위:107위+2",
+        "snippet": "[히트뉴스=최선재 기자] 식품의약품안전처가 사회적 논란 속에서도 국내 첫 임신중지의약품 허가를 내린데 대해 긍정적 평가가 나오고 있다. 여러 이해관계가 얽힌 상황에서도 적극 행정을 통해 허가를 이끌어내고, 위해성관리계획을 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81873"
+      },
+      {
+        "title": "&quot;플랫폼 가입 안 하면 손해?&quot;…약사회, 약국 불안감 차단 나서",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:5시간+20 | 키워드+10 | 순위:93위+2",
+        "snippet": "비대면진료 제도화가 사흘 앞으로 다가온 가운데 대한약사회가 민간 플랫폼 가입을 둘러싼 약국가의 불안감 해소에 나섰다. 민간 플랫폼에 가입하지 않아도 비대면진료 처방전을 받을 수 있다는 점을 재차 강조하며 제도 시행 초기 약국 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551760"
+      },
+      {
+        "title": "美 FDA, 40년 만에 임상시험 규제 대수술…신약개발 환경 대변화 예고",
+        "source": "헬스코리아뉴스",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:헬스코리아뉴스+18 | 최신:1일+10 | 키워드+20 | 순위:104위+2",
+        "snippet": "[헬스코리아뉴스] 미국 식품의약국(FDA)이 40년 만에 의약품과 바이오의약품의 임상시험 규제를 대대적으로 개편한다. 의료기관 방문과 종이 문서를 중심으로 설계한 기존 규제 체계를 분산형 임상시험과 디지털 기술 활용이 가능한 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.hkn24.com/news/articleView.html?idxno=351974"
+      },
+      {
+        "title": "[미래 직업 칼럼] 한약재튀김요리사 - 강건문화뉴스",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 08:09:28 GMT+5 | 키워드+20 | 순위:6위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiPkFVX3lxTFBhdlRNc0FpQ09MdmlmNGVxVFJoZzdqVFpDWUtZYzRIZkdoNTU3R093TU9SSV8zY25OUjJtZ3l3?oc=5\" target=\"_blank\">[미래 직업 칼럼] 한약재튀김요리사</a>&nbsp;&nbsp;<font co",
+        "published_time": "Sun, 20 Dec 2026 08:09:28 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 08:09:28 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBhdlRNc0FpQ09MdmlmNGVxVFJoZzdqVFpDWUtZYzRIZkdoNTU3R093TU9SSV8zY25OUjJtZ3l3?oc=5"
+      },
+      {
+        "title": "식약처, 임상시험용 의약품 GMP 개정…포장 표시 기준은 6개월 뒤",
+        "source": "메디포뉴스",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디포뉴스+10 | 최신:8시간+15 | 키워드+20 | 순위:101위+2",
+        "snippet": "식품의약품안전처가 임상시험용 의약품의 제조&#183;품질관리 기준(GMP)을 18일 개정했다. 제조시설의 교차오염 관리 등 새 GMP 기준은 고시일부터 시행하고, 용기와 포장의 표시기재 기준은 별도 고시로 정해 고시 후 6개월이 지난 ...",
+        "published_time": "8시간",
+        "modified_time": "",
+        "time": "8시간",
+        "url": "https://www.medifonews.com/news/article.html?no=220962"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        15
+      ],
+      [
+        "임상",
+        9
+      ],
+      [
+        "허가",
+        8
+      ],
+      [
+        "약가",
+        8
+      ],
+      [
+        "비만",
+        6
+      ],
+      [
+        "FDA",
+        6
+      ],
+      [
+        "백신",
+        5
+      ],
+      [
+        "식약처",
+        4
+      ],
+      [
+        "바이오시밀러",
+        3
+      ],
+      [
+        "급여",
+        3
+      ],
+      [
+        "특허",
+        3
+      ],
+      [
+        "수출",
+        3
+      ],
+      [
+        "위고비",
+        2
+      ],
+      [
+        "마운자로",
+        2
+      ],
+      [
+        "GMP",
+        1
+      ],
+      [
+        "실사",
+        1
+      ],
+      [
+        "심사",
+        1
+      ],
+      [
+        "제네릭",
+        1
+      ],
+      [
+        "한약",
+        1
+      ],
+      [
+        "ADC",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "약업닷컴",
+        3
+      ],
+      [
+        "약사공론",
+        3
+      ],
+      [
+        "메디파나 뉴스",
+        3
+      ],
+      [
+        "히트뉴스",
+        3
+      ],
+      [
+        "헬스코리아뉴스",
+        2
+      ],
+      [
+        "medicaldaily.co.kr",
+        2
+      ],
+      [
+        "재경일보",
+        2
+      ],
+      [
+        "팜뉴스",
+        1
+      ],
+      [
+        "biobookmedia",
+        1
+      ],
+      [
+        "서울신문 on MSN",
+        1
+      ],
+      [
+        "한스경제",
+        1
+      ],
+      [
+        "더구루 on MSN",
+        1
+      ],
+      [
+        "시사저널e",
+        1
+      ],
+      [
+        "머니투데이",
+        1
+      ],
+      [
+        "데일리팜",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 102,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 20,
+      "Regulatory Agencies": 5,
+      "Traditional & Complementary Medicine": 2
+    },
+    "top_articles": [
+      {
+        "title": "Preserving traditional Vietnamese medicine cannot rely solely on medicinal herb gardens. - Vietnam.vn",
+        "source": "",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 12:28:00 GMT+5 | 키워드+30 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXVwY0hGQlh2N19EZVNvZ3Y3VGlVSWt5elpJek9mQU55eGZQa0pEbkxiWGl3ZmVYczAyLS1HZjE0cElhbHA3WXVjYl81T2JGODV4dDVoR29vSUZiaTVtdUdTc2RZSTlxclo5c0I4Y1",
+        "published_time": "Sun, 20 Dec 2026 12:28:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 12:28:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXVwY0hGQlh2N19EZVNvZ3Y3VGlVSWt5elpJek9mQU55eGZQa0pEbkxiWGl3ZmVYczAyLS1HZjE0cElhbHA3WXVjYl81T2JGODV4dDVoR29vSUZiaTVtdUdTc2RZSTlxclo5c0I4Y19nSFZMam90LVVmWTZUS0xrQ1JKemZhUXBRR1pnaVdwei1LU28?oc=5"
+      },
+      {
+        "title": "The U.S. Food and Drug Administration (FDA) Grants Accelerated Approval to Tirabrutinib for Primary Central Nervous System Lymphoma - Lymphoma Research Foundation",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 17:51:37 GMT+5 | 키워드+30 | 순위:79위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxON0ZjOV9CNjNLbW1LckpCUjRPV0tHbUk5eFo1eUcwb3dNMEVNX3VpcWx4ZjM0cDhmMFlUd1lneGxnNUR2SHoydGs4QU12em9vWUdjZ2pHcy1XTEs5cFVreTZqWGIxVS1PaldUWHZiTj",
+        "published_time": "Sun, 20 Dec 2026 17:51:37 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 17:51:37 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON0ZjOV9CNjNLbW1LckpCUjRPV0tHbUk5eFo1eUcwb3dNMEVNX3VpcWx4ZjM0cDhmMFlUd1lneGxnNUR2SHoydGs4QU12em9vWUdjZ2pHcy1XTEs5cFVreTZqWGIxVS1PaldUWHZiTjNqT0tyYWdhOXVIcklidVFJMV9JYmRJcUVuTk5xZ3ZjdW44bEhIUVBjeDhLcmJ0MUdvM0pLV1FJMUdUTktFdFRKV0Q2a1dBTXM3X3QzS05Fb0hUNmwwSDNqbmxwaEdRR3h3VkpGUUtWNW8xVUg1TGZ3V3hwQ0Z4d2FWcjg4?oc=5"
+      },
+      {
+        "title": "Saving Black lives or racializing medicine? Jewish doctor behind America’s only race-specific drug dies at 96 - Ynetnews",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 08:17:21 GMT+5 | 키워드+30 | 순위:87위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5TcDB4ZXRxSXFDR244WXFDLVVtSFNnaUd1S2dZdkl1R0M3WWNiRlBfNjZybnZTY2I0bllFaHhwSi05YVNuNm5fV1RDS2lNVWh6Um1lZWpZajB5eWIyNXJNVmtoUDdwMTdIOXc?oc=5\" ",
+        "published_time": "Sun, 20 Dec 2026 08:17:21 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 08:17:21 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TcDB4ZXRxSXFDR244WXFDLVVtSFNnaUd1S2dZdkl1R0M3WWNiRlBfNjZybnZTY2I0bllFaHhwSi05YVNuNm5fV1RDS2lNVWh6Um1lZWpZajB5eWIyNXJNVmtoUDdwMTdIOXc?oc=5"
+      },
+      {
+        "title": "Protect drug data, patent or no patent: OPPI Director General Anil Matai - Business Standard",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 18:00:40 GMT+5 | 키워드+30 | 순위:91위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRVpUS1RrNzczR3poWHhudVBxcEo1RHRkdGJuTzcyOFZNS2dvTGt5c3pNYmo5bWROZk9PWnlMSmY2blZPX1h6RzdMaENEdTJUMW9ueFFDZ2xOdHZCRzVDOHRPcXNtY3dnLVdvZDhPRW",
+        "published_time": "Sun, 20 Dec 2026 18:00:40 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 18:00:40 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRVpUS1RrNzczR3poWHhudVBxcEo1RHRkdGJuTzcyOFZNS2dvTGt5c3pNYmo5bWROZk9PWnlMSmY2blZPX1h6RzdMaENEdTJUMW9ueFFDZ2xOdHZCRzVDOHRPcXNtY3dnLVdvZDhPRWFMNnpnN2lVNUlieGlfLXVmejR3YXZyU3h5VXZ1NVRpQ2pYUmdvWHdMSWdfdEl5X3NaTnZVc1R2bmk0a0RFQlI4eXNMT2FPbUFfckI2RnBEZm5tZkpiQ2RjUDhiejMzaXZMOXNoTWVPREHSAd4BQVVfeXFMT2dnZnpDTmV3T3N3cVFvc3gxaE02ZW5QcWstc0ZKclFOZmlLNHZqS0RVVnAzMjlDa242VU42d2FfQjY5TjJuaGpvcHB1V3hBcERsY0w3dkdwcHZNdWpDbzZEdExBbEhPLUZqb2RHUWZyQzBwZzNURGVmZFZuVEtRVV9LSFRBMExneUM1aTJ2by1DWUdkVm40anJwT3ZTeTJXU040T19wNFA4S0VSaTI4U0tCdUg0RDQyUlJCVlV0UnNVd2FiQ1R2THpOSk0xM2oxYW9BcVRXYXJOUmdqMmdB?oc=5"
+      },
+      {
+        "title": "Cancer Pills, Weight-Loss Drugs To AI Breakthroughs: 7 Science Developments That Made Headlines In 2026 - News18",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 11:47:55 GMT+5 | 키워드+30 | 순위:93위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWTZ0NEZUSDNac3E4ak9kTlIwSWpqV1IwYTZZZ29VRndweUNGaUx6RXNBSXZ3NHN5TVUxZzJuVXFmSkZrUVZLUkstejBxQy1sc0RFR0tKX1pJNmxxOVhERHRodUZQWFNvV2ttV2Y2WC",
+        "published_time": "Sun, 20 Dec 2026 11:47:55 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 11:47:55 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWTZ0NEZUSDNac3E4ak9kTlIwSWpqV1IwYTZZZ29VRndweUNGaUx6RXNBSXZ3NHN5TVUxZzJuVXFmSkZrUVZLUkstejBxQy1sc0RFR0tKX1pJNmxxOVhERHRodUZQWFNvV2ttV2Y2WC1mdnZhWExSV0RnbGNQcnNCazZuRnJuMkRTX0twREZEWFZNeGJvU0h1VjR4M1hDLWFPUGtHOXdKNjRlUVNicU9ya0pka2Ruc3ZlWXFSNHV3b0FWeU1KN3Y4eE9pT212T2dVdnBVZk1zNHl6TEJmaTVFUE1BRkY4TVU00gHuAUFVX3lxTFB6SnZMSEJSdkZhSVY4QUVOOGs0UzdlUU43d1VGV0xMM2hQSE92SXBpOGxfdTY3WUYyVXFGSFJid3FSQVlvM1hQczJHWl9sOVU4ckllNkZRQjBnN2tUVnlXajN6UmRpekJwQ1QyR29sdTJ4YkRjbU5ib0dOZlZrWkNLT0lUWlBTdWY0T19hOU9FMGx1Y05mM045MXlNVjllSVVJbHRqVTYxamNfbHJ4ZEtvNFVXd2xWR0hicGpNdDNqNTNGazE3RXR0U2ZoWTAteVVYTzM2VlZMOWNROUdIbTZxVlRlRjlROFJ0VGVsaUE?oc=5"
+      },
+      {
+        "title": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition - ABC News - Breaking News, Latest News and Videos",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 11:13:34 GMT+5 | 키워드+30 | 순위:97위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUU0cTVTSjNxanJ4WkdyRWQyT050MGozbTdhdW1UR1N6aWxnS1ZpS1htVFdzcmtWSS1GLUoxeEoxVWZOU0J6TjRzSWdldWtOaFZvYVNlMTFDY0M0dFJ4MDAtTnZEbTJMcjEtZTlMal",
+        "published_time": "Sun, 20 Dec 2026 11:13:34 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 11:13:34 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUU0cTVTSjNxanJ4WkdyRWQyT050MGozbTdhdW1UR1N6aWxnS1ZpS1htVFdzcmtWSS1GLUoxeEoxVWZOU0J6TjRzSWdldWtOaFZvYVNlMTFDY0M0dFJ4MDAtTnZEbTJMcjEtZTlMalhDUWhnTGRYQmtlbzRCR3Q4Wkg2d1Z4aW9tMTF1bllVVGgydGVYY0lJUzJNUdIBoAFBVV95cUxPYTdaNm5iZ0kwc1FQWGp3VEhrQTNIWlBtVmxselFYTDRicXhZUGlQN1RBWHRWOWNVVkNMbGdnT1FoMWNyTmdraV9zRmtVaXJMdDhMZ21GMVFsTk5GVU83NVZncXRvbnN1b0V4LUJwY2JTbDlFcngxOW9RRlo3QnlxcjVDY0FYNnZPYWk2VVUwMTFYT1dEb3dYeWY2ajhuV2U2?oc=5"
+      },
+      {
+        "title": "Routine Blood Tests Offered a Limited Signal of H. influenzae Drug Nonsusceptibility - Bioengineer.org",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 12:00:19 GMT+5 | 키워드+30 | 순위:104위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxORUlJU3lUNENWNi12aHpFLWJKellzUm1mZXVmSkRLM0hCVk4ydFZnQ051RWFHQ3lkSzU2YS1zOTJ2V1NLSDlvZzYxZHU5UXlnUXQwbnZDc3VqZUREeGhBanJoSVdfajM5SG5YNzBWYW",
+        "published_time": "Sun, 20 Dec 2026 12:00:19 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 12:00:19 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUlJU3lUNENWNi12aHpFLWJKellzUm1mZXVmSkRLM0hCVk4ydFZnQ051RWFHQ3lkSzU2YS1zOTJ2V1NLSDlvZzYxZHU5UXlnUXQwbnZDc3VqZUREeGhBanJoSVdfajM5SG5YNzBWYWc3czl4RXVPaG0yLTFpVHZraE1pdHdHQnZHUmJHbHhTMXRMNS0tSDJkTU5WZFd6TjU2NEx1ZHVldGhlMUNC?oc=5"
+      },
+      {
+        "title": "India Moving from ‘Pharmacy of World’ to ‘Global Pharma Powerhouse’ ; Pharmaceutical Industry Must Partner in Next-Generation Healthcare Innovations: Dr. Jitendra Singh - Press Information Bureau",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 10:07:00 GMT+5 | 키워드+30 | 순위:106위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLTF1M1kxbzNoQXFUX3hpaF83ZnBZQ01PVXg1UXltalcxVzVweG9jU1ZfS3B3QnlQQnRmNVo2Z29YbWx3VUZlNTBBUXFKQ3V1OWhETXNCWVNVcnpJMGMxWTZ4STRwNC11?oc=5\" tar",
+        "published_time": "Sun, 20 Dec 2026 10:07:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 10:07:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLTF1M1kxbzNoQXFUX3hpaF83ZnBZQ01PVXg1UXltalcxVzVweG9jU1ZfS3B3QnlQQnRmNVo2Z29YbWx3VUZlNTBBUXFKQ3V1OWhETXNCWVNVcnpJMGMxWTZ4STRwNC11?oc=5"
+      },
+      {
+        "title": "Azerbaijan Targets Central Asia's Medicine Markets With Major Pharmaceutical Investment - Mena FN",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 17:33:49 GMT+5 | 키워드+30 | 순위:121위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNNDliaVlfVkxzT3RYV1UzR0Y4MmVaYXM5MDBydUloOTZsLUpmb0gyX21qa2ZmUGl3RllNZFZ6ZjdLNTIxSUx1R3FXWVZGcDVtRktocUYzX0tEOHdpZTRJanFTU1FaRkItRC03NXZvNH",
+        "published_time": "Sun, 20 Dec 2026 17:33:49 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 17:33:49 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNDliaVlfVkxzT3RYV1UzR0Y4MmVaYXM5MDBydUloOTZsLUpmb0gyX21qa2ZmUGl3RllNZFZ6ZjdLNTIxSUx1R3FXWVZGcDVtRktocUYzX0tEOHdpZTRJanFTU1FaRkItRC03NXZvNHVfeWpCeXZ3WW9KYURBcWU3TE03UGR1MHdDTWFGV1A1Rk1tck1oaElxVkN2b0NReDQ5VEhDY1RNelBvaHVVdXcyVUtncERSYWs?oc=5"
+      },
+      {
+        "title": "Pharmaceutical Blister Machines Market Outlook to 2035: Pharmaceutical Production Supports Demand for Automated Packaging - News and Statistics - IndexBox",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 17:16:18 GMT+5 | 키워드+30 | 순위:124위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMVpkTTB6NjFCOXAxM2x4a0c0SkpyQlpSV0lhcGwwZGpsWkdybmNhU1ZJS2l0X0NMZFhPaTJ1RFZCc0l3aUJ1Y3dDSVg4T0ZKeU9nT2FWbk5mVTZBX3B1SThZRGl0N0p5cWtWSG00a2",
+        "published_time": "Sun, 20 Dec 2026 17:16:18 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 17:16:18 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMVpkTTB6NjFCOXAxM2x4a0c0SkpyQlpSV0lhcGwwZGpsWkdybmNhU1ZJS2l0X0NMZFhPaTJ1RFZCc0l3aUJ1Y3dDSVg4T0ZKeU9nT2FWbk5mVTZBX3B1SThZRGl0N0p5cWtWSG00a2UyZWNMcEloZnp2V2J1VEtRNXlRaVpPOWdnYlF4U2Z6QWk4M1JKUG85WVVvTF8teEZvUV92X3hiWmw0WmpiRzEzaGZwdlhwSld4N1psbGVNS3NOYXd3bmxjWk9BZ0VVa0RHTWJqWjdxc0FNV28?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        10
+      ],
+      [
+        "approval",
+        6
+      ],
+      [
+        "patent",
+        3
+      ],
+      [
+        "clinical trial",
+        2
+      ],
+      [
+        "vaccine",
+        2
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "generic",
+        1
+      ],
+      [
+        "pricing",
+        1
+      ],
+      [
+        "quality",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 57,
+    "languages": {
+      "French / 프랑스어": 5,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 4,
+      "Italian / 이탈리아어": 1,
+      "Portuguese / 포르투갈어": 3,
+      "Dutch / 네덜란드어": 3,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 0,
+      "Turkish / 터키어": 0,
+      "Russian / 러시아어": 7,
+      "Japanese / 일본어": 1,
+      "Chinese Simplified / 중국어": 1,
+      "Chinese Traditional / 대만": 0,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 2,
+      "Indonesian / 인도네시아어": 4,
+      "Hindi / 힌디어": 9,
+      "Arabic / 아랍어": 3,
+      "Hebrew / 히브리어": 4,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "Industria farmacéutica alerta crisis para 2027 ante caída en compras de medicamentos - La Razón Digital Bolivia",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 18:59:43 GMT+5 | 키워드+25 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaW15Ym05ZzhQVjN2TXVMaG9Icy1TV283SFJ2Mk9ZRXdqcFFwdU5MTzF1emZMT3BnRTZWR3ZZQWs2eEVmUWxXZmdmVWxuekxlNXBJUWlsUnBOUTNSLTJhWmxCT2Q4YWd0NDB3UHBVWT",
+        "published_time": "Sun, 20 Dec 2026 18:59:43 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 18:59:43 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaW15Ym05ZzhQVjN2TXVMaG9Icy1TV283SFJ2Mk9ZRXdqcFFwdU5MTzF1emZMT3BnRTZWR3ZZQWs2eEVmUWxXZmdmVWxuekxlNXBJUWlsUnBOUTNSLTJhWmxCT2Q4YWd0NDB3UHBVWTN5N1plX0tfWXpTRkFiUkVBZTVrZHhuLWhmejI3RW5PRU16b2NVaVp2cTFHMFh1T19wMjNzOXZDN09lWXptV0tJakdHTDI2aGZ3NDVhd0RxTWhhQQ?oc=5"
+      },
+      {
+        "title": "Alexandru Rogobete approva un’ordinanza per sostenere la produzione di medicinali in Romania e prevenire la scomparsa dei trattamenti a basso costo - Informat.ro",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 09:44:34 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmZ1cTg1dTFIQm1rdVBRa1hjcHp3VmdTcTJFRXAyM2dJMEJWZXFOLXBCZ2NYT2VpUElxZGVvNE9YdVBhbHRySGRMXy1GWWwwcXhWMG1PYllrV3dxUXNwNEVrTVhEbmJhN2JoZE5GU0",
+        "published_time": "Sun, 20 Dec 2026 09:44:34 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 09:44:34 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmZ1cTg1dTFIQm1rdVBRa1hjcHp3VmdTcTJFRXAyM2dJMEJWZXFOLXBCZ2NYT2VpUElxZGVvNE9YdVBhbHRySGRMXy1GWWwwcXhWMG1PYllrV3dxUXNwNEVrTVhEbmJhN2JoZE5GU0JNeTRWcG9lUGxIQl9JUVBnSHZ1V2RWZ1FWV2FXR0xMS1lXMlhNZk5DcE9nMlVxSHVkX19abFoxbjVDY2dGM0IwODhSbkZ5Wmc?oc=5"
+      },
+      {
+        "title": "القنب الهندي الطبي بالمغرب.. أربعة تراخيص لتسويق الأدوية وشراكات لتعزيز البحث العلمي - كازا 24",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 14:48:01 GMT+5 | 키워드+20 | 순위:5위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhMUtFNjJjT0t0dW9IVHN6T2xzMEszbzJGWVFiN2NuUFpiSTc0eHdqbmQyUlFUX1czY0lvYk9TNGV1LUJWR0MwWGd3?oc=5\" target=\"_blank\">القنب الهندي الطبي بالمغرب.",
+        "published_time": "Sun, 20 Dec 2026 14:48:01 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 14:48:01 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhMUtFNjJjT0t0dW9IVHN6T2xzMEszbzJGWVFiN2NuUFpiSTc0eHdqbmQyUlFUX1czY0lvYk9TNGV1LUJWR0MwWGd3?oc=5"
+      },
+      {
+        "title": "Médicaments génériques au Maroc: entre accessibilité des soins et fragilisation économique des pharmacies - La Releve.ma",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 12:03:12 GMT+5 | 키워드+20 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiQEFVX3lxTE14dnpxU0phUGljUjV2VzJla3NrY19lWDlHUWJYZi1wQ1FFZjR1ZG5mVnR2Tk5wSTJHMXVvbDhUeFE?oc=5\" target=\"_blank\">Médicaments génériques au Maroc: entre a",
+        "published_time": "Sun, 20 Dec 2026 12:03:12 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 12:03:12 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE14dnpxU0phUGljUjV2VzJla3NrY19lWDlHUWJYZi1wQ1FFZjR1ZG5mVnR2Tk5wSTJHMXVvbDhUeFE?oc=5"
+      },
+      {
+        "title": "Compras de medicamentos nacionales caen al 7,9% y la industria alerta crisis en 2027 - El Deber",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 20 Dec 2026 09:03:00 GMT+5 | 키워드+20 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ040NnE2X19xZnZXb1kxUU96dGM4TzZKNzFkVWxXRGdURE93NFB6Y0NieGV2eXVoQ1pIRHZXRXR5MjVhTy1iN1FRdHpGZjlqVC1aTzFsYXg0Qm5jejdtYW8wSVVwdkoxNi1lVmptQS",
+        "published_time": "Sun, 20 Dec 2026 09:03:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 20 Dec 2026 09:03:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ040NnE2X19xZnZXb1kxUU96dGM4TzZKNzFkVWxXRGdURE93NFB6Y0NieGV2eXVoQ1pIRHZXRXR5MjVhTy1iN1FRdHpGZjlqVC1aTzFsYXg0Qm5jejdtYW8wSVVwdkoxNi1lVmptQS1iYnNVM2cwR0d0djBTMVdGSXIzdDEtMnpVYkhZa1Z6SGYtZC1KUXZzdFZEek9MVXZkLWo3b2lyQVJwOXhsSHRvMUFn?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}
