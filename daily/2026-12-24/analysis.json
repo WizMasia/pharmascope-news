@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-24",
+  "total_articles": 424,
+  "language_breakdown": {"korean": 204, "english": 122, "multilingual": 98},
+  "issues": [
+    {
+      "topic": "FDA 임상시험 규제 개편과 신속 IND 시범사업",
+      "domain": "regulatory",
+      "significance": "high",
+      "article_count": 26,
+      "avg_importance": 49,
+      "key_articles": [
+        {"title":"FDA, 임상시험 규제 대수술 착수…신속 IND 시범사업 9개 팀 선정","importance":50,"url":"https://www.kpanews.co.kr/news/articleView.html?idxno=551912"},
+        {"title":"美 FDA, 미승인 펩타이드 6종 조제 규제 완화 확정...BPC-157 등 포함","importance":47,"url":"https://www.msn.com/ko-kr/news/other/%E7%BE%8E-fda-%EB%AF%B8%EC%8A%B9%EC%9D%B8-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-6%EC%A2%85-%EC%A1%B0%EC%A0%9C-%EA%B7%9C%EC%A0%9C-%EC%99%84%ED%99%94-%ED%99%95%EC%A0%95bpc-157-%EB%93%B1-%ED%8F%AC%ED%95%A8/ar-AA2k9UwT?ocid=BingNewsVerp"},
+        {"title":"Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression","importance":47,"url":"https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQVlHRk1CeG5wbGs1cmFKWkFES0JTMzBEYVlPU1ZINEhDUExrbDhfTEpER0U5cnRlWFhQOGNmQ3Nid3N2dFJDc29TSDU4d0R5VS1iSEw4M2ktTUg4d3lpaTM5S2xVTGFLNzY5Mjd5ajJoVTFLc2tNSVJ2TTlTNHdPejJPUTNnanBaZ1dGeWN1LXFrYVBhOGhhLVJ0Vzd2YUIyRWk3NUtVaVE5VWFsbWxxRzZ2dEpsemRMNWtEYWRsYklrMGtTaThpSWFBT3FSUzZlNHd1aVFZZ3J3di1CU0dsOGdpeWlRMGFoYjkxOUgwUmtZYVU2c1lBdXlZUTVIcXdiSEE4QWUtT2c?oc=5"}
+      ],
+      "summary_kr":"FDA가 1987년 이후 크게 손보지 않은 임상시험 규정의 현대화를 추진하고 신속 IND 시범사업에 9개 팀을 선정했다. 별도로 일부 미승인 펩타이드 조제 관련 규제 완화 보도도 나와, 혁신 촉진과 안전성·근거 확보 간 균형 및 실제 적용 범위 확인이 중요하다.",
+      "summary_en":"FDA is moving to modernize long-standing clinical-trial rules and selected nine teams for an expedited IND pilot. Separate reports describe a change involving compounding of certain unapproved peptides; implementation details and safeguards warrant close review."
+    },
+    {
+      "topic":"국내 약가·급여 제도 변화와 제약사 담합 제재",
+      "domain":"policy",
+      "significance":"high",
+      "article_count":4,
+      "avg_importance":56,
+      "key_articles":[
+        {"title":"제약사 담합에 '약가인하' 철퇴…1년여 만에 건보법 개정 본회의 문턱","importance":56,"url":"https://www.medipana.com/news/articleView.html?idxno=424856"},
+        {"title":"[2026 결산] 허가와 급여 사이…글로벌 제약사, 달라지는 한국 약가제도 주목","importance":56,"url":"https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336530"},
+        {"title":"오페브·빌다정 등 내달 약가인하 …반품 일정 주의 하세요","importance":60,"url":"https://www.kpanews.co.kr/news/articleView.html?idxno=551987"}
+      ],
+      "summary_kr":"건강보험법 개정안은 제네릭 진입 차단 등 부당한 약가 유지 행위에 약가인하 제재를 연결하는 방향으로 본회의 문턱에 섰다. 오페브·빌다정 등의 예정된 약가 인하와 연말 반품 일정도 약국·유통 현장에 영향을 주며, 혁신신약의 허가 후 급여 접근성도 업계의 주요 쟁점으로 부각됐다.",
+      "summary_en":"Korea's proposed Health Insurance Act revision would link collusive conduct that blocks generic entry to price reductions. Near-term price changes also create pharmacy inventory and return-management issues, while reimbursement access after approval remains a broader market concern."
+    },
+    {
+      "topic":"CDMO 경쟁력: 글로벌 생산역량과 제도 지원",
+      "domain":"industry",
+      "significance":"medium",
+      "article_count":2,
+      "avg_importance":52,
+      "key_articles":[
+        {"title":"삼성바이오로직스, CDMO 특별법 시행…글로벌 생산 경쟁력 뒷받침할까","importance":52,"url":"https://www.polinews.co.kr/news/articleView.html?idxno=751520"},
+        {"title":"황준호 삼성바이오 상무 \"글로벌 생산 역량, 내년 CDMO 경쟁력 좌우\"","importance":52,"url":"https://www.goodkyung.com/news/articleView.html?idxno=294793"}
+      ],
+      "summary_kr":"CDMO 특별법 시행에 따른 등록·GMP 지원 체계와 대규모 글로벌 생산기반이 국내 위탁개발생산 경쟁의 핵심 변수로 거론됐다. 다만 보도는 기대와 업계 전망 중심이므로, 실제 효과는 제도 세부요건·수출 실적·생산능력 확충으로 확인해야 한다.",
+      "summary_en":"Coverage points to Korea's CDMO support framework and globally scaled manufacturing capacity as competitive factors. The reports are largely forward-looking; measurable effects will depend on implementing requirements, export performance and capacity deployment."
+    },
+    {
+      "topic":"인플루엔자 유행 지속과 예방접종 독려",
+      "domain":"clinical",
+      "significance":"medium",
+      "article_count":2,
+      "avg_importance":52,
+      "key_articles":[
+        {"title":"구로구, 인플루엔자 유행 지속에 조속한 예방접종 권고","importance":52,"url":"https://www.sisanews.kr/news/articleView.html?idxno=128512"}
+      ],
+      "summary_kr":"구로구가 인플루엔자 유행 지속에 따라 미접종자에게 예방접종을 서두르도록 권고했다. 지역 보도만으로 전국 유행 규모를 단정하기보다 질병관리청 주간 감시자료와 연령·위험군별 접종률을 함께 확인할 필요가 있다.",
+      "summary_en":"Guro district urged residents who have not yet been vaccinated to seek influenza vaccination amid continuing local activity. National trends should be assessed against official surveillance and uptake data rather than local reports alone."
+    },
+    {
+      "topic":"연말연시 가축전염병 방역 점검",
+      "domain":"global",
+      "significance":"low",
+      "article_count":2,
+      "avg_importance":50,
+      "key_articles":[
+        {"title":"연휴 앞두고 가축전염병 비상…경기도, 13개 시·군 긴급 방역 점검","importance":52,"url":"https://www.kyeonggi.com/article/20261223580349"}
+      ],
+      "summary_kr":"경기도는 성탄절·새해 연휴 전 13개 시·군을 대상으로 고병원성 조류인플루엔자와 구제역 방역대책을 점검했다. 휴일 방역 공백과 농장 간 전파 차단이 초점이며, 동물질병 대응 동향으로 구분해 해석해야 한다.",
+      "summary_en":"Gyeonggi Province reviewed animal-disease controls across 13 municipalities before the holiday period, focusing on avian influenza and foot-and-mouth disease. This is an animal-health preparedness development, distinct from human infectious-disease surveillance."
+    }
+  ],
+  "cross_language_issues":[
+    {"keyword":"백신","kr_count":3,"en_count":3,"significance":"medium"},
+    {"keyword":"특허","kr_count":3,"en_count":1,"significance":"low"},
+    {"keyword":"허가","kr_count":13,"en_count":12,"significance":"high"},
+    {"keyword":"임상","kr_count":9,"en_count":2,"significance":"medium"},
+    {"keyword":"약가","kr_count":6,"en_count":4,"significance":"high"}
+  ],
+  "notable_absences":[],
+  "trend_shift":{"from_yesterday":[],"changes":[]},
+  "connections":["허가·임상 관련 한영 공통 출현은 규제·개발 전반의 공통 관심을 나타내지만, 키워드 중복만으로 동일 사건의 동시 보도라고 단정할 수 없다.","약가 키워드는 국내 약가인하·급여 제도 논의와 해외 가격·급여 이슈를 함께 반영한다."],
+  "generated_at":"2026-12-24T07:30:00+09:00"
+}

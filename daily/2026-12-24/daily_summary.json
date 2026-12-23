@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-24",
+  "total": 424,
+  "version": 1,
+  "generated_at": "2026-12-24T06:30:39.043131+09:00",
+  "korean": {
+    "total": 204,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 25,
+      "의약단체": 25,
+      "의약관련정부기관": 25,
+      "의료현장": 14,
+      "약국·약사": 12,
+      "의료정책·인력": 25,
+      "전통의학": 3,
+      "감염·보건": 25
+    },
+    "top_articles": [
+      {
+        "title": "삼성바이오로직스, 유럽 제약사 위탁생산 계약 282억원 증액",
+        "source": "조선비즈",
+        "importance": 70,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:조선비즈+28 | 최신:12시간+15 | 키워드+25 | 순위:162위+2",
+        "snippet": "삼성바이오로직스 (1,420,000원 ▲ 15,000 1.07%) 가 유럽 소재 제약사와 체결한 의약품 위탁생산 (CMO) 계약 규모를 282억원 늘렸다. 지난 16일 아시아 소재 제약사와의 계약 규모를 약 795억원 늘린 ...",
+        "published_time": "12시간",
+        "modified_time": "",
+        "time": "12시간",
+        "url": "https://biz.chosun.com/science-chosun/bio/2026/12/23/CCK6MQCL4RGIVDBLVOM6YDDZQM/"
+      },
+      {
+        "title": "오페브&#183;빌다정 등 내달 약가인하 …&quot;반품 일정 주의 하세요&quot;",
+        "source": "약사공론",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:5시간+20 | 키워드+20 | 순위:146위+2",
+        "snippet": "내달 폐섬유증 치료제 오페브와 당뇨병 치료제 빌다정, 빌다글정의 약가가 인하될 예정이다. 일부 의약품 유통업체가 연말에 앞서 실물반품 접수를 마감하는 만큼 취급 약국의 재고관리에 주의가 필요하다.",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551987"
+      },
+      {
+        "title": "제약사 담합에 '약가인하' 철퇴…1년여 만에 건보법 개정 본회의 문턱",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:1일+10 | 키워드+20 | 순위:145위+2",
+        "snippet": "제약기업이 경쟁사와의 담합을 통해 지켜낸 약가가 오히려 경영 부담으로 돌아올 수 있게 됐다. 제네릭(복제약)의 시장 진입을 차단하는 등 부당한 방법으로 의약품 가격을 유지하는 행위에 대해 과징금뿐 아니라 건강보험 약가인하와 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424856"
+      },
+      {
+        "title": "[2026 결산] 허가와 급여 사이…글로벌 제약사, 달라지는 한국 약가제도 주목",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:21시간+10 | 키워드+20 | 순위:147위+2",
+        "snippet": "2026년 국내에서 활동하는 글로벌 제약사들의 주요 화두 중 하나는 혁신신약에 대한 환자 접근성이었다. AI를 활용해 만든 이미지.2026년 국내에서 활동하는 글로벌 제약사들의 주요 화두 중 하나는 혁신신약에 ...",
+        "published_time": "21시간",
+        "modified_time": "",
+        "time": "21시간",
+        "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=12&amp;nid=336530"
+      },
+      {
+        "title": "[현장] 약국 자동화의 다음 단계…약국에 들어온 '피지컬 AI'",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:5시간+20 | 키워드+10 | 순위:64위+2",
+        "snippet": "&quot;안녕하세요. 옵티마대학약국에 오신 걸 환영해요. 저는 약국 재고를 살피는 약매니저봇이에요.&quot; 23일 오후 2시 인천 옵티마대학약국. 가슴에 '약매니저봇'이라는 이름표를 단 키 120㎝가량의 휴머노이드 로봇이 두 발로 약국 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424992"
+      },
+      {
+        "title": "삼성바이오로직스, CDMO 특별법 시행&#183;&#183;&#183;글로벌 생산 경쟁력 뒷받침할까",
+        "source": "폴리뉴스",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:폴리뉴스+10 | 최신:6시간+20 | 키워드+20 | 순위:159위+2",
+        "snippet": "삼성바이오로직스가 국내 바이오의약품 위탁개발생산 (CDMO) 산업을 겨냥한 정부의 규제지원 체계 변화에 주목하고 있다. 수출용 바이오의약품을 생산하는 기업을 대상으로 별도 등록제와 제조&#183;품질관리기준 (GMP) 적합인증이 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751520"
+      },
+      {
+        "title": "황준호 삼성바이오 상무 &quot;글로벌 생산 역량, 내년 CDMO 경쟁력 좌우&quot;",
+        "source": "굿모닝경제",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:굿모닝경제+10 | 최신:5시간+20 | 키워드+20 | 순위:161위+2",
+        "snippet": "삼성바이오로직스(삼성바이오) 사업전략팀장을 맡고 있는 황준호 상무가 내년 위탁개발생산(CDMO) 업체간 우위를 가를 핵심 요소로 대규모 글로벌 생산 체제를 꼽았다. 날로 높아지는 글로벌 공급망 불확실성에 대응할 수 있는 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.goodkyung.com/news/articleView.html?idxno=294793"
+      },
+      {
+        "title": "혈당측정기 3대 동시 점검법…서남병원 간호사들의 ‘꿀팁’",
+        "source": "청년의사",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:청년의사+10 | 최신:6시간+20 | 키워드+20 | 순위:81위+2",
+        "snippet": "혈당측정기 3대를 동시에 점검하는 방법부터 청력이 떨어진 환자와 소통하는 방법까지. 서울시 서남병원 간호사들이 간호 현장에서 쌓은 노하우를 동료들과 나눴다.서남병원은 지난 10일 간호부 구성원 150여명이 참석한 가운데 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045771"
+      },
+      {
+        "title": "[D-BIZ 지역뉴스] 구로구, 독감 유행 지속에 “무료 예방접종 서두르세요”",
+        "source": "데일리비즈온",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리비즈온+10 | 최신:6시간+20 | 키워드+20 | 순위:173위+2",
+        "snippet": "[데일리비즈온 박노충 기자] 인플루엔자 (독감) 유행이 이어지는 가운데, 구로구 (구청장 장인홍)가 아직 백신을 맞지 않은 구민들을 대상으로 조속한 예방접종 참여를 당부했다.",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.dailybizon.com/news/articleView.html?idxno=73027"
+      },
+      {
+        "title": "구로구, 인플루엔자 유행 지속에 조속한 예방접종 권고",
+        "source": "시사경제신문",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:시사경제신문+10 | 최신:6시간+20 | 키워드+20 | 순위:174위+2",
+        "snippet": "[시사경제신문=원선용 기자] 구로구(구청장 장인홍)가 인플루엔자(독감) 유행이 지속됨에 따라 아직 백신을 맞지 않은 구민에게 조속한 예방접종을 권고했다.질병관리청에 따르면 12월 둘째 주 전국 의원급 의료기관을 찾은 외래환자 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.sisanews.kr/news/articleView.html?idxno=128512"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        31
+      ],
+      [
+        "급여",
+        15
+      ],
+      [
+        "허가",
+        13
+      ],
+      [
+        "비만",
+        12
+      ],
+      [
+        "임상",
+        9
+      ],
+      [
+        "식약처",
+        9
+      ],
+      [
+        "심사",
+        8
+      ],
+      [
+        "약가",
+        6
+      ],
+      [
+        "FDA",
+        6
+      ],
+      [
+        "수출",
+        4
+      ],
+      [
+        "항암",
+        3
+      ],
+      [
+        "백신",
+        3
+      ],
+      [
+        "특허",
+        3
+      ],
+      [
+        "CDMO",
+        3
+      ],
+      [
+        "GLP-1",
+        2
+      ],
+      [
+        "한약",
+        2
+      ],
+      [
+        "위고비",
+        1
+      ],
+      [
+        "GMP",
+        1
+      ],
+      [
+        "제네릭",
+        1
+      ],
+      [
+        "ADC",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "약사공론",
+        8
+      ],
+      [
+        "의학신문",
+        3
+      ],
+      [
+        "약업닷컴",
+        3
+      ],
+      [
+        "청년의사",
+        3
+      ],
+      [
+        "뉴스1 on MSN",
+        3
+      ],
+      [
+        "메디파나 뉴스",
+        2
+      ],
+      [
+        "kmpnews.co.kr",
+        2
+      ],
+      [
+        "데일리메디",
+        2
+      ],
+      [
+        "데일리팜",
+        2
+      ],
+      [
+        "조선비즈",
+        1
+      ],
+      [
+        "폴리뉴스",
+        1
+      ],
+      [
+        "굿모닝경제",
+        1
+      ],
+      [
+        "포쓰저널",
+        1
+      ],
+      [
+        "뷰어스",
+        1
+      ],
+      [
+        "시사매거진",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 122,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 20,
+      "Traditional & Complementary Medicine": 2
+    },
+    "top_articles": [
+      {
+        "title": "Two years after rejecting MDMA, FDA grants priority review to Compass’ psilocybin treatment for depression - Drug Discovery & Development",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 17:24:24 GMT+5 | 키워드+30 | 순위:165위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFk1ZEdGQmhYR0JpRTVxTDU3UXpVRW94b2NFTGxTbjZXUkpGLVV0NTQtWDFJbDFuNXZLVTBNVTkzSUptVi1uRFBDdFN3WVp6cEtQcE83RW9ScHZMUkViMkptbl9HX1FDcVZyQmQ2NF",
+        "published_time": "Wed, 23 Dec 2026 17:24:24 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 17:24:24 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFk1ZEdGQmhYR0JpRTVxTDU3UXpVRW94b2NFTGxTbjZXUkpGLVV0NTQtWDFJbDFuNXZLVTBNVTkzSUptVi1uRFBDdFN3WVp6cEtQcE83RW9ScHZMUkViMkptbl9HX1FDcVZyQmQ2NFNZaThRQjl6cDY0eUhFU1RKSnEzT1F1aDdsSFhj?oc=5"
+      },
+      {
+        "title": "Russia registers drug from Novartis for treatment of prostate cancer - The Pharma Letter",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 14:43:11 GMT+5 | 키워드+30 | 순위:170위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEJaUkFrUXBXMXIzNGxZREFIUFRfaVpQSU9va1pWU1M0WEZreS1wbXd3M1BPdWxIaWp4LTFPclBndFIxQ3RZMEpENGVPcTV1bXJJeEtJSGIxM2FPQXppVWVLOTRjdHc1NVRqX0NHb1",
+        "published_time": "Wed, 23 Dec 2026 14:43:11 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 14:43:11 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEJaUkFrUXBXMXIzNGxZREFIUFRfaVpQSU9va1pWU1M0WEZreS1wbXd3M1BPdWxIaWp4LTFPclBndFIxQ3RZMEpENGVPcTV1bXJJeEtJSGIxM2FPQXppVWVLOTRjdHc1NVRqX0NHb1ZON2dXR3JpRFhIODZ4YVR5X0piRlRHTVJDQXhMVGNkcVRmdVpBNUpXcm9CX2xSczJYRzgwSjUydXh4LXFwdDVpbGVn?oc=5"
+      },
+      {
+        "title": "3 Under-$10 Drug Stocks Wall Street Analysts Recommend Buying for 2027 - TradingView",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 13:50:00 GMT+5 | 키워드+30 | 순위:172위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQTdDaHhIUGhZMXFEWHF4QktSU003UnhYa2o0aXMwMDh2eUM4YUdJME8yblNkWmc1Y014NWlINWZEX2VlY3paYVpCYmNzcDNXRmwwLWlIZ0JGR1p0anB4RXY0NlhrZnhybl9EM0QwbF",
+        "published_time": "Wed, 23 Dec 2026 13:50:00 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 13:50:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQTdDaHhIUGhZMXFEWHF4QktSU003UnhYa2o0aXMwMDh2eUM4YUdJME8yblNkWmc1Y014NWlINWZEX2VlY3paYVpCYmNzcDNXRmwwLWlIZ0JGR1p0anB4RXY0NlhrZnhybl9EM0QwbFpITmRYR0xrTE1kSV9reHlQYk5NajJiOGZmWTdURjFvWmtDMHZIVUhPQ1dVM19tRTNnbWxZQnYzd2xubFZjTTFjZGphOEgwRVFlSExZOE5RcERISnc?oc=5"
+      },
+      {
+        "title": "CSPC Pharmaceutical Group's New Thrombosis Drug SYH2078 Injection Cleared for Clinical Trials in China - BigGo Finance",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 09:35:00 GMT+5 | 키워드+30 | 순위:176위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBoWlJwTENEQjA1WjFvSkxhd2NmNTR0YW04REJ0YVRfTFBFMGJGamhpbEd4UUVFRXE4ZkZJNl9id0Q5SXhCLW0tUmJibUpZYWhpMUstcW81cE5KZFplZUo0bjQtaEo0Rmw5RVlMSjBQST",
+        "published_time": "Wed, 23 Dec 2026 09:35:00 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 09:35:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoWlJwTENEQjA1WjFvSkxhd2NmNTR0YW04REJ0YVRfTFBFMGJGamhpbEd4UUVFRXE4ZkZJNl9id0Q5SXhCLW0tUmJibUpZYWhpMUstcW81cE5KZFplZUo0bjQtaEo0Rmw5RVlMSjBQSThpTVhRdVE?oc=5"
+      },
+      {
+        "title": "FDA Psychedelic Approvals Put DEA Drug Rules in Focus - cwibc.co.id",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 14:47:07 GMT+5 | 키워드+30 | 순위:179위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OV2FpUUZPOS1fdFkyT2d0bVNFX3JDbXZDWDBEd2h6bGlSdGF5c2NCUXFoUTZoMm9YWlRlYm1ISGhlMk1hc25uR3Jmamp3TVhKMHhvc2l6X3JDVmpPUWNEemNqNzBtdw?oc=5\" targe",
+        "published_time": "Wed, 23 Dec 2026 14:47:07 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 14:47:07 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OV2FpUUZPOS1fdFkyT2d0bVNFX3JDbXZDWDBEd2h6bGlSdGF5c2NCUXFoUTZoMm9YWlRlYm1ISGhlMk1hc25uR3Jmamp3TVhKMHhvc2l6X3JDVmpPUWNEemNqNzBtdw?oc=5"
+      },
+      {
+        "title": "Taiwan's UniQure Biotech Files for Provisional Drug License for Stem Cell Therapy, Aims for Approval and Launch in First Half of Next Year - BigGo Finance",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 13:55:00 GMT+5 | 키워드+30 | 순위:180위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE93UGotLUh0dTI4VDMySzM1WlRBWk5HeUJ1RUxjWjY1cENIVUdtdmdIa1dtLXkxWmliVUlfdzFTbGRnVlc3ek5ObnE4UU9EbUh1MVhiRTR2eXRVZkNDS1l5SFJxUTNiTWdDWHJLVXVzbG",
+        "published_time": "Wed, 23 Dec 2026 13:55:00 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 13:55:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93UGotLUh0dTI4VDMySzM1WlRBWk5HeUJ1RUxjWjY1cENIVUdtdmdIa1dtLXkxWmliVUlfdzFTbGRnVlc3ek5ObnE4UU9EbUh1MVhiRTR2eXRVZkNDS1l5SFJxUTNiTWdDWHJLVXVzbGdEYlJXU0E?oc=5"
+      },
+      {
+        "title": "FDA Psychedelic Approvals Put DEA Drug Rules Under Pressure - Limapagi",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 14:47:06 GMT+5 | 키워드+30 | 순위:187위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9PWWhhaVBpTUYxMmxlYlB3TWtScjlHdGFITEp2dGRsNFBHcFJBNkJHZXlOMkRxYUt5RUJCbDlkanIwNmxnVzBURmR2S0o3VzRfdzZNWklNeXUtTXNjOHRGVV9hUVF0NDNvQ0E?oc=5\" ",
+        "published_time": "Wed, 23 Dec 2026 14:47:06 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 14:47:06 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PWWhhaVBpTUYxMmxlYlB3TWtScjlHdGFITEp2dGRsNFBHcFJBNkJHZXlOMkRxYUt5RUJCbDlkanIwNmxnVzBURmR2S0o3VzRfdzZNWklNeXUtTXNjOHRGVV9hUVF0NDNvQ0E?oc=5"
+      },
+      {
+        "title": "Doctors used a nerve-damaging drug to treat POEMS syndrome—and the patient's nerve function partly recovered - Medical Daily",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 14:01:31 GMT+5 | 키워드+30 | 순위:190위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3drTEJfaHJ6VnFDLWlTejY4MTlhNWxoUFBmTGs2em9MSkdndmdhUlJHdzNPQTN4b245U3BrSV80d1dycEl0X29DVG8zTEt5dHNXbm4zdUtIazJWMDhzeGc0UFVfN1RDTmpNYmJHSH",
+        "published_time": "Wed, 23 Dec 2026 14:01:31 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 14:01:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3drTEJfaHJ6VnFDLWlTejY4MTlhNWxoUFBmTGs2em9MSkdndmdhUlJHdzNPQTN4b245U3BrSV80d1dycEl0X29DVG8zTEt5dHNXbm4zdUtIazJWMDhzeGc0UFVfN1RDTmpNYmJHSHJuR25YNEpOaTV5RDJPeGtQYm9HRWlVME9OMTdvYg?oc=5"
+      },
+      {
+        "title": "MRK vs. PFE: Which Drugmaker Holds an Edge Amid Soft 2027 Outlook? - The Globe and Mail",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 15:50:25 GMT+5 | 키워드+30 | 순위:195위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZlJjR0psNVJvLW9UeU4tT25MVzVVcTluOVk1ZVFPQnQ1aHJkTjdhZlRiVVRpZ3BuT3BhbVFoNEhkazB2Y05tUjhsRnZ1ZkpDcy1xNTI0MGpfZzM0cThnb09vN2VLVlRIYnFqUDRDYl",
+        "published_time": "Wed, 23 Dec 2026 15:50:25 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 15:50:25 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZlJjR0psNVJvLW9UeU4tT25MVzVVcTluOVk1ZVFPQnQ1aHJkTjdhZlRiVVRpZ3BuT3BhbVFoNEhkazB2Y05tUjhsRnZ1ZkpDcy1xNTI0MGpfZzM0cThnb09vN2VLVlRIYnFqUDRDYldaU0J3YzY4d0RrMkZ2cEZxNkVFa3UxY0ZydFRCSGZsSFVKT0FyY0pQbjZ6bzZfXzVyVlRNc1k4VnRYcmdmaXBSSHAxdjNaT1h4elY5OGtsUG1felpvZXk0ZmE3MFlnV3R5eHpWSXVxWnZ3VGUtRDc1eUxn?oc=5"
+      },
+      {
+        "title": "Space-made cancer drug candidate returns to Earth as Korea joins space pharma race - Korea JoongAng Daily",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 09:21:44 GMT+5 | 키워드+30 | 순위:197위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUNlcVVDU3k0TDNSd1Rhb1FnbFBMb3JST0dvT3R1d0F5X1ZiNnVEaGpQUE9FUUdqZ0NhbmxYVjhFVWhUUjY4eEhrd0l3MTBIMkhTT1R3UjM1TG50T3F1WWprRmNaR1VuMzhZLUdkQV",
+        "published_time": "Wed, 23 Dec 2026 09:21:44 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 09:21:44 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUNlcVVDU3k0TDNSd1Rhb1FnbFBMb3JST0dvT3R1d0F5X1ZiNnVEaGpQUE9FUUdqZ0NhbmxYVjhFVWhUUjY4eEhrd0l3MTBIMkhTT1R3UjM1TG50T3F1WWprRmNaR1VuMzhZLUdkQVZOSzJaRjZwdkZqM1RfYnVQd3E0RC0wNjI2ZmJHb2t6azlxcXhhTmRBOF9rNEd5OWlGOXVURUJqMnE3bHZZcHhNZ0RZNWJYc0w2d2xHWlpIcFE0NzdPNVBIeVRmN3BGT3c?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        19
+      ],
+      [
+        "approval",
+        12
+      ],
+      [
+        "pricing",
+        4
+      ],
+      [
+        "vaccine",
+        3
+      ],
+      [
+        "GMP",
+        2
+      ],
+      [
+        "clinical trial",
+        2
+      ],
+      [
+        "inspection",
+        2
+      ],
+      [
+        "manufacturing",
+        2
+      ],
+      [
+        "recall",
+        2
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "obesity",
+        1
+      ],
+      [
+        "generic",
+        1
+      ],
+      [
+        "patent",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 98,
+    "languages": {
+      "French / 프랑스어": 5,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 10,
+      "Portuguese / 포르투갈어": 0,
+      "Dutch / 네덜란드어": 6,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 0,
+      "Turkish / 터키어": 0,
+      "Russian / 러시아어": 10,
+      "Japanese / 일본어": 1,
+      "Chinese Simplified / 중국어": 3,
+      "Chinese Traditional / 대만": 5,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 8,
+      "Indonesian / 인도네시아어": 10,
+      "Hindi / 힌디어": 10,
+      "Arabic / 아랍어": 6,
+      "Hebrew / 히브리어": 4,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "2026生技製藥概念股有哪些？成大盤下殺避風港？台灣藥品國產化、國家藥物韌性計畫受惠股一覽｜產業熱話 - 永豐金證券",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 06:45:17 GMT+5 | 키워드+25 | 순위:6위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_wRBVV95cUxPcFNMSFZyMm5nTGpWQ2lZOEM0ZnZ1NVVjTU41bVA1UENDcDdaUTR1NjVlQzY1aG1FZFBoRXltSkRDTC1iMnJ4OUVvaUdVb1hkdXVrVWV5OEtYQldCcXA3SFE2ODh2eTQyaUdVUlR3a0",
+        "published_time": "Wed, 23 Dec 2026 06:45:17 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 06:45:17 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPcFNMSFZyMm5nTGpWQ2lZOEM0ZnZ1NVVjTU41bVA1UENDcDdaUTR1NjVlQzY1aG1FZFBoRXltSkRDTC1iMnJ4OUVvaUdVb1hkdXVrVWV5OEtYQldCcXA3SFE2ODh2eTQyaUdVUlR3a0ZtYlU1d3ZpdGRPZ3VUQkV6d2x6QWM1ZFBCSFZ3ekFkWC1sOWRHbHF6Mnk0YlhjYnZFdGNKaEJmb0hPTDUzWEZHVUd4UWtoTktUVURCMHd1Rlg5SUZiOFNIV1dHZUlmcjA2VHBOb1V3MnRtcU56enFuTWlxMDFHZ0VvVjdPRkg0ZXVtTVlyQXMwWE1vdU5wTTBranJmTURrcVpEWkF6cGY2WUgtUnFQNldxRGxVcmFsSGJNTFVyT3c4YXRucHdDN1NNdXpPSmdiUHNXRDhZRkRBaEhGU0M5SGJIenc1VkJaSzZrQWk4Q0IyaEl6Vzh2WF9XU3pkV2pMVEtZQmZ0MFhCc3FfdE9sN0c2N0lXS21tN09aN0ZtSER0TzRsMFJqNlhtWkw5dEg4cEloVUtYdHFySmFtcGF3NkZIb1RwU0dZc2hMYXd2dFNKbVZ0bzlJeDh5US0yMkRub0JMS1ZRSXI1Y1Vyam1qOS1xb0VMc0Y5SW1sWXVLRi1HQWZHUlNvcWh2VERHY25qNHJRNVdyRWJNa05Zd25KV24wUjJ2LXpWT010d2ZydDc0dzY0eXZVbnpkSTVURnFnaHRWNTZJMzRLOHdXQU1yNGZ3VzlwMVRIcjVnbjdMY280Wjh3U1VXV3lUcWx1dEhVaVhEXy1MVkNHS2EtNG9PTXJqX1FaSy1iS3ZqUEY0dWF1bVBwb1hZcnM?oc=5"
+      },
+      {
+        "title": "Keamanan Obat Jadi Faktor Keberlanjutan Industri Farmasi - MetroTVNews.com",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 12:52:15 GMT+5 | 키워드+25 | 순위:12위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPTXBoRFhySk1oeWpKSzBNN1RoS0lfYjhaWkppQ0YwMUk2MFAtLVpmYWFySUswYnpKQktlRlhSODUyR2tVZi1NWG5LSzIybXRvN2JIbmxwVXFrM3RlbkcxQzdzVDNPbThfVmZ0M3V5WE",
+        "published_time": "Wed, 23 Dec 2026 12:52:15 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 12:52:15 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTXBoRFhySk1oeWpKSzBNN1RoS0lfYjhaWkppQ0YwMUk2MFAtLVpmYWFySUswYnpKQktlRlhSODUyR2tVZi1NWG5LSzIybXRvN2JIbmxwVXFrM3RlbkcxQzdzVDNPbThfVmZ0M3V5WEd0WV9lckZzaENYMUpOUThfSmtocUxDRG81WEx4YXFvUFdZcnktRGRqNEgwT1UybDQ?oc=5"
+      },
+      {
+        "title": "फार्मा और मेडिकल डिवाइस उद्योग का ग्लोबल हब बनेगा यूपी: 75वीं भारतीय फार्मास्युटिकल कांग्रेस में प्रदेश ने ... - Dainik Bhaskar",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 08:27:48 GMT+5 | 키워드+25 | 순위:15위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPWFlmOGttTHhZZTc4NXFaN3BNWlFXeExXSWdid1BfZkt5YnVGU3M5c1FFU0JVMmZHV096eTc5cVFMbUJyVmgtVmJnRmRCelVwQWtVdFMwMDVQaDgyakFlaFhMcGthN2xzWUpmS1ZYem",
+        "published_time": "Wed, 23 Dec 2026 08:27:48 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 08:27:48 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWFlmOGttTHhZZTc4NXFaN3BNWlFXeExXSWdid1BfZkt5YnVGU3M5c1FFU0JVMmZHV096eTc5cVFMbUJyVmgtVmJnRmRCelVwQWtVdFMwMDVQaDgyakFlaFhMcGthN2xzWUpmS1ZYemR4elNHTENnbzJaZ0VRTW1DREs2UE11ZC1yR0trT1JEOS1XeE5QQWRFNTZxMkQ3dEZ1bWFDT0hUY250VXNmTWZyYi1oVTAxdWvSAbwBQVVfeXFMTkFicUR1T2NHZEdWQTRLc2d2eW9vakhCQWdFVHJpcnlQUXJocDEwbktLTDRpdXNYd1EwNmNXeUJQVWM3RnA4alVnMVgtY2tYOFo2d21SN3lFa1VUa19pTG5KUUxuaXJuRml2aFFfVjExUWM0R2hxdnl5NmM5NWFSbHZDM0UxVzQ0RjhJMXBYX3ctMERnb1o4YjFIaUxhc3VCWTlfLXVOR1NaQXhDNXVoQ1JVcGp3eGVIVUJvd18?oc=5"
+      },
+      {
+        "title": "Bệnh viện Y Dược cổ truyền Vĩnh Long đạt giải Nhất cuộc thi ứng dụng AI trong ngành Y tế - Báo Vĩnh Long",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 08:27:15 GMT+5 | 키워드+30 | 순위:33위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV3FsT1JOaG5ndFBJVVVheXN6aTR3ZElMS1BDbmkyc1plNld5ZXlMeVo1c3E0M2dkYkdjRnkzRGhCaURPWU9jNTJEeFdDSWR6SU1PVUx6UHR1dS15M0RkWjh6VkJabWJqY1ZvTk5qVH",
+        "published_time": "Wed, 23 Dec 2026 08:27:15 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 08:27:15 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV3FsT1JOaG5ndFBJVVVheXN6aTR3ZElMS1BDbmkyc1plNld5ZXlMeVo1c3E0M2dkYkdjRnkzRGhCaURPWU9jNTJEeFdDSWR6SU1PVUx6UHR1dS15M0RkWjh6VkJabWJqY1ZvTk5qVHJvbW1qWWtmZHZ6ejZyUmpTVUYwVmlEc1phbXNVdHBtT1R2bVRMSWZyalNRRTJLdk1Xb21WQUM0bEJFcU1yYl9yeldRQW03MzFOUUEwUVhWS1NqY2RLbkJYWWpIODBxMENXRTJxQVo2azBLWWs?oc=5"
+      },
+      {
+        "title": "Bệnh viện Y Dược cổ truyền Vĩnh Phúc: Thêm lựa chọn điều trị nội trú theo yêu cầu, nâng cao chất lượng phục vụ - Vietnam.vn",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Wed, 23 Dec 2026 09:29:09 GMT+5 | 키워드+30 | 순위:38위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOZzltYXNBS0FtMTZvcFI4My1qMl9oYmc5ZVVYYzI5emFWMGoyM2JncHRpRENCV0R5RjhtOHAyTVNUM3BPR2hNREU1M3I2ZlliTkxza2dWc3ZnRmwxTkZKX3lZdWhyZzVIdTBxQy15UT",
+        "published_time": "Wed, 23 Dec 2026 09:29:09 GMT",
+        "modified_time": "",
+        "time": "Wed, 23 Dec 2026 09:29:09 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZzltYXNBS0FtMTZvcFI4My1qMl9oYmc5ZVVYYzI5emFWMGoyM2JncHRpRENCV0R5RjhtOHAyTVNUM3BPR2hNREU1M3I2ZlliTkxza2dWc3ZnRmwxTkZKX3lZdWhyZzVIdTBxQy15UTZYcGl1YUhqS3pScUdOOElrampFMjhlbzVkQlhtR0dNSUlUUUtWOUZrcEdoV1dJWTFPc2VoREg2VDFEMWJGRC1BUF8zWmJTYlR3TkFaanN3YmFZR0hWenlDeGZscw?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}
