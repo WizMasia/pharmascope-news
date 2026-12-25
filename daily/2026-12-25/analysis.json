@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-25",
+  "total_articles": 385,
+  "language_breakdown": {"korean": 184, "english": 126, "multilingual": 75},
+  "issues": [
+    {
+      "topic": "혁신형 제약기업 인증 개편과 약가 우대",
+      "domain": "policy",
+      "significance": "high",
+      "article_count": 20,
+      "avg_importance": 52,
+      "key_articles": [
+        {"title": "KRPIA 글로벌 제약사 국내 기여 반영한 인증체계 개선 필요", "importance": 61, "url": "https://www.medipana.com/news/articleView.html?idxno=425058"},
+        {"title": "복지부 혁신형 제약기업 10개사 신규인증...57개사로 확대", "importance": 32, "url": "https://news.tf.co.kr/read/life/2405255.htm"},
+        {"title": "국내 제약사 안도, 글로벌 제약사 아쉬움…인증에 온도차", "importance": 57, "url": "https://kormedi.com/2931373/"}
+      ],
+      "summary_kr": "보건복지부가 제도 전면 개편 후 10개사를 새로 인증해 총 57개사로 확대했다. 국내 기업 8곳과 외국계 2곳이 포함됐으며, KRPIA는 글로벌사의 국내 R&D 기여를 반영하도록 평가체계를 더 손볼 필요가 있다고 지적했다. 인증에 따른 약가 우대가 내년 약가 개편을 앞둔 기업 전략에도 영향을 줄 전망이다.",
+      "summary_en": "South Korea newly certified 10 innovative pharma companies, bringing the total to 57. KRPIA says the revised framework still needs to better reflect global firms' local R&D contributions; certification-linked pricing benefits matter ahead of upcoming drug-price reforms."
+    },
+    {
+      "topic": "상급종합병원 재지정과 전공의 수련환경 대책",
+      "domain": "clinical",
+      "significance": "medium",
+      "article_count": 3,
+      "avg_importance": 57,
+      "key_articles": [
+        {"title": "대전협 상급종합병원 지정 따른 전공의 수련 대책 마련해야", "importance": 57, "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019787"},
+        {"title": "대전협, 상급종합병원 지정 후 전공의 수련 대책 마련 촉구", "importance": 57, "url": "https://www.medifonews.com/news/article.html?no=221298"}
+      ],
+      "summary_kr": "2027~2029년 상급종합병원 47곳 지정 결과를 두고 전공의 단체는 탈락·신규 지정 병원 모두에서 수련의 질 저하 가능성을 우려했다. 지정평가에 그치지 않고 인력·교육 여건을 보완할 후속 대책이 필요하다는 요구다.",
+      "summary_en": "Resident groups are calling for follow-up measures after the designation of 47 tertiary hospitals for 2027–2029, warning that both newly designated and excluded hospitals may face training-quality risks."
+    },
+    {
+      "topic": "의약품 급여·약가 및 심평원 조직 개편",
+      "domain": "policy",
+      "significance": "medium",
+      "article_count": 15,
+      "avg_importance": 42,
+      "key_articles": [
+        {"title": "심평원, AX혁신본부 신설·약제관리실 기능 분화", "importance": 37, "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019783"},
+        {"title": "임핀지 소세포폐암 급여 확대…플루빅토·다잘렉스는 고배", "importance": 32, "url": "https://www.medicaldaily.co.kr/post/128601"}
+      ],
+      "summary_kr": "심평원은 AI 기반 심사·평가 전환을 위해 AX혁신본부를 신설하고 약제 관리·등재평가 기능을 재편했다. 별도로 암질환심의에서는 임핀지의 일부 급여 기준이 설정된 반면 플루빅토와 다잘렉스는 이번에 급여 기준을 얻지 못했다."
+    },
+    {
+      "topic": "신약 승인·임상 및 글로벌 의약품 동향",
+      "domain": "drug",
+      "significance": "medium",
+      "article_count": 29,
+      "avg_importance": 47,
+      "key_articles": [
+        {"title": "美 FDA, 미승인 펩타이드 6종 조제 규제 완화 확정", "importance": 47, "url": "https://www.msn.com/ko-kr/news/other/%E7%BE%8E-fda-%EB%AF%B8%EC%8A%B9%EC%9D%B8-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-6%EC%A2%85-%EC%A1%B0%EC%A0%9C-%EA%B7%9C%EC%A0%9C-%EC%99%84%ED%99%94-%ED%99%95%EC%A0%95bpc-157-%EB%93%B1-%ED%8F%AC%ED%95%A8/ar-AA2k9UwT?ocid=BingNewsVerp"},
+        {"title": "Lilly’s obesity drug Foundayo approved in Japan", "importance": 47, "url": "https://www.thepharmaletter.com/"}
+      ],
+      "summary_kr": "수집된 신약·치료제 기사 묶음은 FDA 규제·심사, 비만치료제 승인 경쟁, 희귀질환 지정 및 임상 개발에 집중됐다. 다만 다수의 영문 결과가 Google News 중간 URL로 수집돼 개별 기사 링크와 사실관계의 직접 검증에는 한계가 있다.",
+      "summary_en": "Drug coverage centered on FDA decisions, obesity-drug approvals, orphan designations and clinical development. Many records in this cluster use Google News intermediary URLs, limiting direct article-level verification."
+    }
+  ],
+  "cross_language_issues": [
+    {"keyword": "허가", "kr_count": 15, "en_count": 11, "significance": "medium"},
+    {"keyword": "약가", "kr_count": 10, "en_count": 3, "significance": "medium"},
+    {"keyword": "백신", "kr_count": 1, "en_count": 2, "significance": "low"}
+  ],
+  "notable_absences": ["국내 전통의학 카테고리 결과 0건"],
+  "trend_shift": {"from_yesterday": ["혁신형 제약기업 인증 및 약가 우대 이슈가 부상"], "changes": ["전일의 FDA 임상 규제·CDMO·인플루엔자 이슈와 비교해 국내 인증제도와 의료기관 지정 이슈가 중심"]},
+  "connections": ["혁신형 제약기업 인증은 약가 우대와 연결되어 기업의 R&D 투자·국내 기여 평가 논쟁을 동반함", "상급종합병원 지정 결과는 전공의 수련환경의 질 관리와 연결됨"],
+  "generated_at": "2026-12-26T07:30:00+09:00"
+}

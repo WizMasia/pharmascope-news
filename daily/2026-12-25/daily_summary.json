@@ -1,0 +1,548 @@
+{
+  "date": "2026-12-25",
+  "total": 385,
+  "version": 1,
+  "generated_at": "2026-12-25T06:30:39.035911+09:00",
+  "korean": {
+    "total": 184,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 25,
+      "의약단체": 18,
+      "의약관련정부기관": 15,
+      "의료현장": 17,
+      "약국·약사": 9,
+      "의료정책·인력": 25,
+      "전통의학": 0,
+      "감염·보건": 25
+    },
+    "top_articles": [
+      {
+        "title": "KRPIA &quot;글로벌 제약사 국내 기여 반영한 인증체계 개선 필요&quot;",
+        "source": "메디파나 뉴스",
+        "importance": 61,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:9시간+15 | 키워드+20 | 순위:96위+2",
+        "snippet": "한국글로벌의약산업협회(KRPIA)는 24일 보건복지부의 혁신형 제약기업 인증제도 개선을 의미 있는 제도적 진전으로 평가하면서도 신규 인증을 받은 글로벌 제약기업이 2곳에 그친 데 아쉬움을 표했다. KRPIA는 &quot;글로벌 ...",
+        "published_time": "9시간",
+        "modified_time": "",
+        "time": "9시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=425058"
+      },
+      {
+        "title": "노연홍 제약바이오협회장 &quot;산업 육성 대책 마련돼야… 약가 제도 개편 우려&quot;",
+        "source": "조선비즈",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:조선비즈+28 | 최신:1시간+20 | 키워드+10 | 순위:106위+2",
+        "snippet": "노 회장은 또 &quot;지난해부터 본격화한 약가 제도 개편을 비롯한 여러 정책적 변화는 기업의 경영환경은 물론 연구개발과 중장기 투자에 적지 않은 영향을 미칠 것으로 우려된다&quot;면서도 &quot;그러나 그 어떤 상황에서도 혁신을 향한 우리의 ...",
+        "published_time": "1시간",
+        "modified_time": "",
+        "time": "1시간",
+        "url": "https://biz.chosun.com/science-chosun/bio/2026/12/24/LLY22NDESZH6XEX3WOSKZYPDQY/"
+      },
+      {
+        "title": "국내 제약사 ‘안도’, 글로벌 제약사 ‘아쉬움’⋯혁신형 제약기업 인증에 온도차",
+        "source": "코메디닷컴",
+        "importance": 57,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:코메디닷컴+10 | 최신:3시간+20 | 키워드+25 | 순위:151위+2",
+        "snippet": "정부가 혁신형 제약기업 10곳을 신규 인증한 가운데 국내 주요 제약사는 약가 우대 혜택을 확보한 반면 신청 기업 10곳 중 2곳만 선정된 외국계 제약업계는 국내 연구개발 투자 기여도를 충분히 반영할 수 있도록 평가체계 개선을 ...",
+        "published_time": "3시간",
+        "modified_time": "",
+        "time": "3시간",
+        "url": "https://kormedi.com/2931373/"
+      },
+      {
+        "title": "대전협 “상급종합병원 지정 따른 전공의 수련 대책 마련해야”",
+        "source": "의학신문",
+        "importance": 57,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:의학신문+10 | 최신:2시간+20 | 키워드+25 | 순위:98위+2",
+        "snippet": "대전협은 “미흡한 수련에 대한 조치가 지정 제외에 그친다면, 그 부담은 해당 병원에서 수련을 지속해야 하는 전공의에게 전가된다”며 “수련에 대한 평가는 지정 여부를 결정하는 데 그치지 않고, 실질적인 수련환경 개선으로 ...",
+        "published_time": "2시간",
+        "modified_time": "",
+        "time": "2시간",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019787"
+      },
+      {
+        "title": "대전협, 상급종합병원 지정 후 전공의 수련 대책 마련 촉구",
+        "source": "메디포뉴스",
+        "importance": 57,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디포뉴스+10 | 최신:3시간+20 | 키워드+25 | 순위:99위+2",
+        "snippet": "대한전공의협의회(회장 이의주)가 제6기 상급종합병원 지정 결과에 따른 정부의 전공의 수련 대책 마련과 평가체계 개선을 촉구했다. 보건복지부는 24일 2027~2029년 상급종합병원 47곳을 발표했으며 이 가운데 신규 지정과 ...",
+        "published_time": "3시간",
+        "modified_time": "",
+        "time": "3시간",
+        "url": "https://www.medifonews.com/news/article.html?no=221298"
+      },
+      {
+        "title": "상급종합병원 탈락도 신규 지정도 걱정인 전공의들…“수련 질 저하”",
+        "source": "청년의사",
+        "importance": 57,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:청년의사+10 | 최신:2시간+20 | 키워드+25 | 순위:100위+2",
+        "snippet": "제6기 상급종합병원 지정 결과를 두고 전공의들의 우려도 커지고 있다. 재지정에서 탈락한 병원은 전문의 이탈로, 신규 지정된 병원은 중증환자 증가로 전공의 수련의 질이 저하될 수 있는 만큼 정부가 별도 수련 대책을 마련해야 ...",
+        "published_time": "2시간",
+        "modified_time": "",
+        "time": "2시간",
+        "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045845"
+      },
+      {
+        "title": "[2026 결산] 허가와 급여 사이…글로벌 제약사, 달라지는 한국 약가제도 주목",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:1일+10 | 키워드+20 | 순위:148위+2",
+        "snippet": "2026년 국내에서 활동하는 글로벌 제약사들의 주요 화두 중 하나는 혁신신약에 대한 환자 접근성이었다. AI를 활용해 만든 이미지.2026년 국내에서 활동하는 글로벌 제약사들의 주요 화두 중 하나는 혁신신약에 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=12&amp;nid=336530"
+      },
+      {
+        "title": "[2027 신년사 전문] 노연홍 한국제약바이오협회 회장",
+        "source": "뉴스더보이스헬스케어",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:뉴스더보이스헬스케어+10 | 최신:1시간+20 | 키워드+20 | 순위:107위+2",
+        "snippet": "2027년 정미년(丁未年) 새해가 밝았습니다. 올 한 해도 제약바이오산업의 도약과 더불어 제약바이오인 여러분의 가정에 건강과 행복이 가득하기를 기원합니다.우리 협회는 지난 2025년 창립 80주년을 맞아 새로운 100년을 ...",
+        "published_time": "1시간",
+        "modified_time": "",
+        "time": "1시간",
+        "url": "https://www.newsthevoice.com/news/articleView.html?idxno=48549"
+      },
+      {
+        "title": "일양약품, 혁신형 제약기업 선정…신약개발 경쟁력 인정",
+        "source": "메디파나 뉴스",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:5시간+20 | 키워드+5 | 순위:156위+2",
+        "snippet": "일양약품이 한층 강화된 혁신형 제약기업 인증 기준을 통과하며 연구개발 역량과 신약개발 경쟁력을 인정받았다. 일양약품은 보건복지부가 주관하는 '2026년도 혁신형 제약기업 신규 인증'에서 혁신형 제약기업으로 선정됐다고 24일 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=425051"
+      },
+      {
+        "title": "심평원 약제관리실장에 소수미&#183;약제등재평가실장에 김국희",
+        "source": "히트뉴스",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:3시간+20 | 키워드+5 | 순위:147위+2",
+        "snippet": "[히트뉴스=이현주 기자] 건강보험심사평가원이 약제관리실과 약제등재평가실을 중심으로 약제 관련 조직을 재편한다. 신임 약제관리실장에는 소수미 의료급여실장, 약제등재평가실장에는 김국희 희귀&#183;중증질환성과평가실장이 각각 ...",
+        "published_time": "3시간",
+        "modified_time": "",
+        "time": "3시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82047"
+      }
+    ],
+    "top_keywords": [
+      [
+        "허가",
+        15
+      ],
+      [
+        "신약",
+        15
+      ],
+      [
+        "약가",
+        10
+      ],
+      [
+        "식약처",
+        10
+      ],
+      [
+        "심사",
+        9
+      ],
+      [
+        "급여",
+        9
+      ],
+      [
+        "비만",
+        6
+      ],
+      [
+        "수출",
+        5
+      ],
+      [
+        "임상",
+        4
+      ],
+      [
+        "한약",
+        2
+      ],
+      [
+        "공급망",
+        2
+      ],
+      [
+        "GMP",
+        1
+      ],
+      [
+        "제네릭",
+        1
+      ],
+      [
+        "FDA",
+        1
+      ],
+      [
+        "백신",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "의학신문",
+        7
+      ],
+      [
+        "약사공론",
+        4
+      ],
+      [
+        "메디파나 뉴스",
+        3
+      ],
+      [
+        "약업닷컴",
+        3
+      ],
+      [
+        "paxmedicalnews",
+        3
+      ],
+      [
+        "뉴스더보이스헬스케어",
+        3
+      ],
+      [
+        "kmpnews.co.kr",
+        3
+      ],
+      [
+        "메디컬헤럴드",
+        2
+      ],
+      [
+        "히트뉴스",
+        2
+      ],
+      [
+        "메디칼업저버",
+        2
+      ],
+      [
+        "메디컬투데이 on MSN",
+        2
+      ],
+      [
+        "메디포뉴스",
+        2
+      ],
+      [
+        "코메디닷컴",
+        1
+      ],
+      [
+        "더팩트",
+        1
+      ],
+      [
+        "한국사회복지저널",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 126,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 25,
+      "Traditional & Complementary Medicine": 1
+    },
+    "top_articles": [
+      {
+        "title": "This Traditional Herb Pair May Help Protect the Brain After a Stroke - Dr. Axe",
+        "source": "",
+        "importance": 58,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 11:02:53 GMT+5 | 키워드+25 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWFITTQxaW1Ed3Q5MTQ5NjVOLXVGWTZOTGZDWVNRcGdGQzJqUDhqNWh0YTNBNS1rNXdrUFA1QUFvOTNEd1ZFUmZ2X3I4Z0R5UHdaX05Qc0RpeGlnZFd4Ni0zSEVrOVhMYks4Z1Rmc2",
+        "published_time": "Thu, 24 Dec 2026 11:02:53 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 11:02:53 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWFITTQxaW1Ed3Q5MTQ5NjVOLXVGWTZOTGZDWVNRcGdGQzJqUDhqNWh0YTNBNS1rNXdrUFA1QUFvOTNEd1ZFUmZ2X3I4Z0R5UHdaX05Qc0RpeGlnZFd4Ni0zSEVrOVhMYks4Z1Rmc2lzdXJ4MVRhSHBLakI2bXM5aXpNUUVES1F3RWhJZUpGd2RqTV93UGFUZW1CYWlsUTJQUXROY1dyTGs0eDVTY2c?oc=5"
+      },
+      {
+        "title": "Diabetes Care Drugs Market to Reach US$ 208.94 Billion by 2035, Growing at 7.4% CAGR - Market.us Media",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 09:53:39 GMT+5 | 키워드+30 | 순위:225위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qalBJOGxtLUpxOEllckhVTF9CSHoyd09jaGpYb3FvRlFIaGNYdGtBaTZ4a1ZCVDNzbzhsaWJsU3V5NWFrbjFsZ2NmSmp1ZTB0SzJiU2NmYUJVcG9iTlpqQnBxcUZqYlU?oc=5\" targ",
+        "published_time": "Thu, 24 Dec 2026 09:53:39 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 09:53:39 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qalBJOGxtLUpxOEllckhVTF9CSHoyd09jaGpYb3FvRlFIaGNYdGtBaTZ4a1ZCVDNzbzhsaWJsU3V5NWFrbjFsZ2NmSmp1ZTB0SzJiU2NmYUJVcG9iTlpqQnBxcUZqYlU?oc=5"
+      },
+      {
+        "title": "Lilly’s obesity drug Foundayo approved in Japan - The Pharma Letter",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 15:25:38 GMT+5 | 키워드+30 | 순위:228위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPUENwN1h4NFlPRXVvUjN4RWZYOG5qZzZEMnpJN3FhVkRLV25zaVlVa2RUTjZrbS14ZzI4NWVEdGE2SGFtUjMxV0swMnYzaFFoRzcxOENjczRXZnlldjRPQU9FSjBINFA0UWFqVi1WUW",
+        "published_time": "Thu, 24 Dec 2026 15:25:38 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 15:25:38 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUENwN1h4NFlPRXVvUjN4RWZYOG5qZzZEMnpJN3FhVkRLV25zaVlVa2RUTjZrbS14ZzI4NWVEdGE2SGFtUjMxV0swMnYzaFFoRzcxOENjczRXZnlldjRPQU9FSjBINFA0UWFqVi1WUWI2VFpVbWpkVmk1NkhtNWczRXp4VzVGc20yeUNvX244RjlkeVZT?oc=5"
+      },
+      {
+        "title": "Next-Generation Obesity Drug Race: Eli Lilly and Novo Nordisk Win Approvals While South Korea Stays at Phase 1 - BigGo Finance",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 12:49:25 GMT+5 | 키워드+30 | 순위:229위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE14bkIwNXhJY24tb21GXzRkLThMS3JyTjIza0VuekhYeUtvX09MMEJsY2JYcVExY0NtV3M0VjVOaUpMOGFjRFE0VmJXR2RaSm55Tm9Wd2VxVjJLelNDSC1Wb29VenJISEZ2bXlVaXduLW",
+        "published_time": "Thu, 24 Dec 2026 12:49:25 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 12:49:25 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14bkIwNXhJY24tb21GXzRkLThMS3JyTjIza0VuekhYeUtvX09MMEJsY2JYcVExY0NtV3M0VjVOaUpMOGFjRFE0VmJXR2RaSm55Tm9Wd2VxVjJLelNDSC1Wb29VenJISEZ2bXlVaXduLW5HYi0wQnc?oc=5"
+      },
+      {
+        "title": "Nxera Pharma Announces Orphan Drug Designation in Japan for - GlobeNewswire",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 09:33:13 GMT+5 | 키워드+30 | 순위:231위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxNcUZxdzFocVZfLTF6MTBpZlVLOW1sbndleVV2SjVnaDV2R29OYkp4SEt4azVOYkZlVUpmNlk3U2FKb01HcUR2RUVweXp0WUFQb1B4eDgxSlY0d1dsZE80bHY1bnhDS3JDcVZwc0lnbV",
+        "published_time": "Thu, 24 Dec 2026 09:33:13 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 09:33:13 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcUZxdzFocVZfLTF6MTBpZlVLOW1sbndleVV2SjVnaDV2R29OYkp4SEt4azVOYkZlVUpmNlk3U2FKb01HcUR2RUVweXp0WUFQb1B4eDgxSlY0d1dsZE80bHY1bnhDS3JDcVZwc0lnbVNvTkdKQ2JoNWRvTGk4U2swV2VkOUhnSk01X2FTTEdKYWNkbEVzT0w0dnZQSzhRTzJPelpxM19oZXBSZDY2TDFNSzhXXzV3NVlLNUFtZjJxOWNEZ3pFalBDbnVKZE9aUjRnTHozQjl2N3N3UXdYdXhudGxTSDFuV2FJS0l2R3NpSE9SVmhvbWVMTnFkY3lISDVpSXA1UVltc0JzWkt1?oc=5"
+      },
+      {
+        "title": "China to Let Drugmakers Self-Report Prices for Innovative New Drugs Starting Next Year, Guaranteeing Up to 6 Years of Price Stability - BigGo Finance",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 08:59:09 GMT+5 | 키워드+30 | 순위:233위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1XMWh0ZVVnWkczWlEyeG9XTkttcUVSTjJHUWRjd0lPM0Rmejd2aWpCekdrV3B2WXVpWE1jUVZETTZkMTNrY3E4TVJzVlZKZkY3MW1vY2prd25hT2JBQ01GV3V5d2NHVDRKWmQ1aUxnUF",
+        "published_time": "Thu, 24 Dec 2026 08:59:09 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 08:59:09 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XMWh0ZVVnWkczWlEyeG9XTkttcUVSTjJHUWRjd0lPM0Rmejd2aWpCekdrV3B2WXVpWE1jUVZETTZkMTNrY3E4TVJzVlZKZkY3MW1vY2prd25hT2JBQ01GV3V5d2NHVDRKWmQ1aUxnUFlEU2Q2WVE?oc=5"
+      },
+      {
+        "title": "GlobalData forecasts ALS drug market to reach $2.1 billion by 2035 - The Pharma Letter",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 10:27:17 GMT+5 | 키워드+30 | 순위:234위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXhBM1NOWWxta054Q0k5b1o2aDI3QkxQNUhGLXo2UmppLXZrN2FLdnI5VXdhRU1yd0t3MVJCT1hxY0hQZFAtVGpCQ0ZLWmd5alQ1ZGR1T1BOeC05RjlKcWVXRkI2SmNzQ1htOXM4MF",
+        "published_time": "Thu, 24 Dec 2026 10:27:17 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 10:27:17 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXhBM1NOWWxta054Q0k5b1o2aDI3QkxQNUhGLXo2UmppLXZrN2FLdnI5VXdhRU1yd0t3MVJCT1hxY0hQZFAtVGpCQ0ZLWmd5alQ1ZGR1T1BOeC05RjlKcWVXRkI2SmNzQ1htOXM4MFhxNWp4WkZzMWJzRW1WaVpxQl9ncTd4ZFBSNGl1NHQ0bGpsa3k3RjFDa0tmZl9HTGRGVDkzMzNHTnc4TlJ1MEE?oc=5"
+      },
+      {
+        "title": "South Korea's Ildong, Daewon Seek Approval for P-CAB Drug Padoprazan, Setting Up Five-Way Race in Domestic Market - BigGo Finance",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 10:38:45 GMT+5 | 키워드+30 | 순위:236위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE85THplb19vSFBYeDdjOHpOUUFZZ2lQZ3dRZVAxeXVWRmxwMHphZmZNSTY5S2ZVRUhfY1JyVEhmWDAtZlh5eWFkVVNoX3hYdnVsYk44c041WW4xbzNlVXVfS2dfMVUwRENaT3JGc3BLQU",
+        "published_time": "Thu, 24 Dec 2026 10:38:45 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 10:38:45 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85THplb19vSFBYeDdjOHpOUUFZZ2lQZ3dRZVAxeXVWRmxwMHphZmZNSTY5S2ZVRUhfY1JyVEhmWDAtZlh5eWFkVVNoX3hYdnVsYk44c041WW4xbzNlVXVfS2dfMVUwRENaT3JGc3BLQUhMRUxwREE?oc=5"
+      },
+      {
+        "title": "FDA to decide next year on giving OK to psychedelic drug - The Arkansas Democrat-Gazette",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 09:07:00 GMT+5 | 키워드+30 | 순위:238위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQbnpjbmIySGRhdThZMl9RTlQ0d1VDSUhXUzVNZFdlcS1pWk43OER4Qk9PZzVqMV96ZXVLSlkyWE0wRG4xYjNmSTRDZFd2Yk5Da3RmeXk2OGJDdHJfYjI2eWVUWWx1NzJSak0xWUY4Sz",
+        "published_time": "Thu, 24 Dec 2026 09:07:00 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 09:07:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbnpjbmIySGRhdThZMl9RTlQ0d1VDSUhXUzVNZFdlcS1pWk43OER4Qk9PZzVqMV96ZXVLSlkyWE0wRG4xYjNmSTRDZFd2Yk5Da3RmeXk2OGJDdHJfYjI2eWVUWWx1NzJSak0xWUY4SzQxdG8xTmxaUGh2Rm52UGNQbWZaYXEzSWlKRmpKMjdTbWtudw?oc=5"
+      },
+      {
+        "title": "Novo Nordisk's New Weight Loss Drug Is Here. Is the Stock Finally a Buy? - Nasdaq",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 17:25:00 GMT+5 | 키워드+30 | 순위:239위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQUUV3S2dRZTVBeGFhVmZ1SzJaMGhWd2pSYmE2b05mN0dHS0xDV2ZsYnhmUjFackRJdXBlbHpvZWdCQmRMZFJFekhYQUJseUptT2Zkai1yQmlJeGpkMGpHRm11d0JqajFoLVdBSS0yMk",
+        "published_time": "Thu, 24 Dec 2026 17:25:00 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 17:25:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUUV3S2dRZTVBeGFhVmZ1SzJaMGhWd2pSYmE2b05mN0dHS0xDV2ZsYnhmUjFackRJdXBlbHpvZWdCQmRMZFJFekhYQUJseUptT2Zkai1yQmlJeGpkMGpHRm11d0JqajFoLVdBSS0yMkpUUkQxTHBqN09SRE5mS010eWw2Z2M1ck9rSUp4dmxlT1Y0d3c?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        18
+      ],
+      [
+        "approval",
+        11
+      ],
+      [
+        "manufacturing",
+        5
+      ],
+      [
+        "recall",
+        5
+      ],
+      [
+        "obesity",
+        4
+      ],
+      [
+        "pricing",
+        3
+      ],
+      [
+        "generic",
+        2
+      ],
+      [
+        "vaccine",
+        2
+      ],
+      [
+        "regulation",
+        2
+      ],
+      [
+        "safety",
+        2
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "biosimilar",
+        1
+      ],
+      [
+        "patent",
+        1
+      ],
+      [
+        "quality",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 75,
+    "languages": {
+      "French / 프랑스어": 5,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 5,
+      "Italian / 이탈리아어": 2,
+      "Portuguese / 포르투갈어": 5,
+      "Dutch / 네덜란드어": 2,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 0,
+      "Turkish / 터키어": 2,
+      "Russian / 러시아어": 8,
+      "Japanese / 일본어": 1,
+      "Chinese Simplified / 중국어": 3,
+      "Chinese Traditional / 대만": 2,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 3,
+      "Indonesian / 인도네시아어": 6,
+      "Hindi / 힌디어": 9,
+      "Arabic / 아랍어": 10,
+      "Hebrew / 히브리어": 2,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "Farmaci in tempo di guerra: l’Europa prepara una rete industriale per non rimanere senza medicinali - Mondosanità",
+        "source": "",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 17:28:00 GMT+5 | 키워드+25 | 순위:3위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeG53OVlESS1YVjdSNmtqNXdrMk0tajJ4WFowa0YtUG1ZT0Zld2JOUFEyQmtjc1VROVh4UnVRa2E4WTlQWHpIWEpMa0xCWGVRc3lYVmVzLXVlaXB1Zzd6cW5LTnRSOTlEZE5BT1NGTz",
+        "published_time": "Thu, 24 Dec 2026 17:28:00 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 17:28:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeG53OVlESS1YVjdSNmtqNXdrMk0tajJ4WFowa0YtUG1ZT0Zld2JOUFEyQmtjc1VROVh4UnVRa2E4WTlQWHpIWEpMa0xCWGVRc3lYVmVzLXVlaXB1Zzd6cW5LTnRSOTlEZE5BT1NGTzJndk1ZNmYtcXV5UHdQaTNYeXRCbUtWVGMzTXpSSkhzV05wcjRnWWtfdmxTeGJMTXZCN0Y3Z3Z5TzNhQnFIcU4xVVltRkpIUV9Dcmx6SnBTMUZLWFotRHIydVpJNzBwNEp4WUxZWUVual80TWgzZ0lYcDdR?oc=5"
+      },
+      {
+        "title": "Serenis Pharma embauche des opérateurs de fabrication expérimentés en industrie pharmaceutique à Nouaceur - Dreamjob.ma",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 10:06:41 GMT+5 | 키워드+20 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGU5V0ZaTEFkTEhrVy1KQVdhQ0FhRnVndjdDakEzSS1FVlk1YWpnWndnOS1ZN3lRY0dPdUprcG1FODRIYkgzTnlUNnNSVjdGajlpcTF4NDVKSUdHOGRqUWZ0MVM2VzNCbnNLT1FUTD",
+        "published_time": "Thu, 24 Dec 2026 10:06:41 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 10:06:41 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGU5V0ZaTEFkTEhrVy1KQVdhQ0FhRnVndjdDakEzSS1FVlk1YWpnWndnOS1ZN3lRY0dPdUprcG1FODRIYkgzTnlUNnNSVjdGajlpcTF4NDVKSUdHOGRqUWZ0MVM2VzNCbnNLT1FUTDhlY3Rvblhib0VaUmdiMnJwUGtVV3pKZXEwbWlOSi15VW9pNktUUnQ2aEc4WE9aaWxrLWRDb196VldhdGFFc0JlUXF4QlJBeTRIeXVSc1J1allzWlhmc2RnOXBRR0swejRjS0tF?oc=5"
+      },
+      {
+        "title": "¿Qué farmacias estarán abiertas en Navidad 2026? Cómo conseguir tus medicamentos - Reporte Indigo",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 13:20:46 GMT+5 | 키워드+20 | 순위:6위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPNl9FVkNMQk9sOTFGcF9ZNFl0RGpmWnY2ck02SmRoVUNlNDJ3STFVdVVMeG5rX1RhMmZZbmNTWVljNUpFUWgwV3draGxSSU1Qa252dHN1czl3YkM0ek5QOG1hcW5WZ1R6bElMRTY4Un",
+        "published_time": "Thu, 24 Dec 2026 13:20:46 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 13:20:46 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNl9FVkNMQk9sOTFGcF9ZNFl0RGpmWnY2ck02SmRoVUNlNDJ3STFVdVVMeG5rX1RhMmZZbmNTWVljNUpFUWgwV3draGxSSU1Qa252dHN1czl3YkM0ek5QOG1hcW5WZ1R6bElMRTY4UnhucDgzblBZMWkyMERYM3k3ckdwSWI1aVp1X1FBNmVfQkpxa2lqZlNmb2FoOElRblBNRURZeEFxaEFQQkFsZk5keWhhN1VTNlBhdlRvS2pBejNXTTRqUG9uUE5JT1RDQQ?oc=5"
+      },
+      {
+        "title": "FEMSA Salud lanza Cruz Verde +Cerca para llevar medicamentos a comunas de Chile que no cuentan con farmacias - Supermercado Al Día",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 12:30:21 GMT+5 | 키워드+20 | 순위:9위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbE1YVGduMVlvck4wZ2JxU0I3Q09TcGZiZlNNOUtkNFFKLVE5Mzg0UGJUU1A0WXhCbXFGeVBKMVd1YmxRWmNwOWxCaU8zd1YxejQ0dVp3OGRJNkp6UFFlYXJLM19nV3hGNW9NVlg1dH",
+        "published_time": "Thu, 24 Dec 2026 12:30:21 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 12:30:21 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbE1YVGduMVlvck4wZ2JxU0I3Q09TcGZiZlNNOUtkNFFKLVE5Mzg0UGJUU1A0WXhCbXFGeVBKMVd1YmxRWmNwOWxCaU8zd1YxejQ0dVp3OGRJNkp6UFFlYXJLM19nV3hGNW9NVlg1dHN2Rm9PX2J4S3FORmNZcGlVMjZIM0xjZnhINURoWXRhQmRGR1Bac0k4TWVvQzBNazE0Y1hqeVhqaUFKbFhUTVNNaDE3NGFaVV8xOGhqUG1qalVKS2pzOTk1ZVNDRnFmbVFSWERFTFdQOXFvVS1JeGc?oc=5"
+      },
+      {
+        "title": "Senadores acionam PGR por suspeita de interferência da indústria farmacêutica na Anvisa - Portal 96FM",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 24 Dec 2026 09:22:03 GMT+5 | 키워드+20 | 순위:9위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPNUx1TEFxMXdCMUlGUkxUaE5kdWVHM3hfaVBPbWgzTlJORzJUb1VObUlaQWc5bmFYdWZ3VUNyYUFRMlc2M19jU3FWN2RXcUJ4dHE1eDZXVi1HT2ZjV21FeHc0ajJieUxfNWpXY0ZweT",
+        "published_time": "Thu, 24 Dec 2026 09:22:03 GMT",
+        "modified_time": "",
+        "time": "Thu, 24 Dec 2026 09:22:03 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNUx1TEFxMXdCMUlGUkxUaE5kdWVHM3hfaVBPbWgzTlJORzJUb1VObUlaQWc5bmFYdWZ3VUNyYUFRMlc2M19jU3FWN2RXcUJ4dHE1eDZXVi1HT2ZjV21FeHc0ajJieUxfNWpXY0ZweTVKckl1cWdVRUVCVjl5bG1pZmMtZzM3SG1Sd3pzU29pQTd4VndRUFNSYVpLYkRsYTlYWjZ3Zm4wWEt3YWhkd1VtMnJiLVMwNGM?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}
