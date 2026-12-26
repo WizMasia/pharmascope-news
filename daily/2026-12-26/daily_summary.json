@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-26",
+  "total": 298,
+  "version": 1,
+  "generated_at": "2026-12-26T06:30:39.361384+09:00",
+  "korean": {
+    "total": 144,
+    "categories": {
+      "의약품": 22,
+      "의약산업": 25,
+      "의약정책": 15,
+      "의약단체": 19,
+      "의약관련정부기관": 7,
+      "의료현장": 12,
+      "약국·약사": 3,
+      "의료정책·인력": 19,
+      "전통의학": 0,
+      "감염·보건": 22
+    },
+    "top_articles": [
+      {
+        "title": "신약 보호 단축-복제약 진입 촉진…유럽, 의약품법 '대수술'",
+        "source": "데일리팜",
+        "importance": 61,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:1일+10 | 키워드+25 | 순위:128위+2",
+        "snippet": "유럽연합(EU)이 20여년 만에 의약품 규제체계를 전면 개편했다. 신약의 보호기간을 단축하는 대신 미충족 의료수요를 해소하거나 유럽 내 임상개발에 기여한 의약품에 추가 인센티브를 부여하는 것이 골자다. 의약품 허가 심사기간을 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.dailypharm.com/user/news/346109"
+      },
+      {
+        "title": "약가인하 앞둔 제약업계…101개 기업 '유예&#183;제외' 신청",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:1일+10 | 키워드+20 | 순위:88위+2",
+        "snippet": "내년 4월 기등재 의약품 약가인하를 앞두고 1차 재평가 결과 사전열람 대상 제약사 가운데 약 35%가 재평가 차수 조정 또는 제외를 신청한 것으로 나타났다. 결과에 따라 약가인하 시점과 대상이 달라질 수 있을 전망이다.",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=425045"
+      },
+      {
+        "title": "KRPIA &quot;글로벌 제약사 국내 기여 반영한 인증체계 개선 필요&quot;",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:1일+10 | 키워드+20 | 순위:107위+2",
+        "snippet": "한국글로벌의약산업협회(KRPIA)는 24일 보건복지부의 혁신형 제약기업 인증제도 개선을 의미 있는 제도적 진전으로 평가하면서도 신규 인증을 받은 글로벌 제약기업이 2곳에 그친 데 아쉬움을 표했다. KRPIA는 &quot;글로벌 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=425058"
+      },
+      {
+        "title": "에스티팜 공급 혈액암 신약, 일본 희귀약 지정…원료 수주 확대 기대",
+        "source": "medicopharma",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:medicopharma+24 | 최신:12시간+15 | 키워드+10 | 순위:124위+2",
+        "snippet": "[메디코파마뉴스=정재노 기자] 에스티팜이 원료의약품(API)을 공급하는 미국 제론의 혈액암 치료제 '라이텔로'(성분명 이메텔스타트)가 일본에서 희귀의약품으로 지정됐다. 미국 판매 증가와 유럽 시장 진출에 이어 일본에서도 ...",
+        "published_time": "12시간",
+        "modified_time": "",
+        "time": "12시간",
+        "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71093"
+      },
+      {
+        "title": "[단독] 약사회장 &quot;2순위 업체로 해라&quot;…없던 조건 붙이자 1순위 &quot;포기&quot;",
+        "source": "TV조선뉴스",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:TV조선뉴스+28 | 최신:13시간+10 | 키워드+10 | 순위:109위+2",
+        "snippet": "대한약사회가 산하기관장 해임과 법적 다툼으로 내홍을 겪고 있습니다. 지난 5월 약학정보원장이 돌연 해임됐는데, 그 배경에는 대한약사회 회장이 '빅데이터 사업 입찰'에 부당하게 개입했다는 주장이 나왔습니다. 약학정보원이 지난 ...",
+        "published_time": "13시간",
+        "modified_time": "",
+        "time": "13시간",
+        "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590140.html"
+      },
+      {
+        "title": "[현장] 약국 자동화의 다음 단계…약국에 들어온 '피지컬 AI'",
+        "source": "메디파나 뉴스",
+        "importance": 49,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:1일+10 | 키워드+10 | 순위:16위+5",
+        "snippet": "&quot;안녕하세요. 옵티마대학약국에 오신 걸 환영해요. 저는 약국 재고를 살피는 약매니저봇이에요.&quot; 23일 오후 2시 인천 옵티마대학약국. 가슴에 '약매니저봇'이라는 이름표를 단 키 120㎝가량의 휴머노이드 로봇이 두 발로 약국 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424992"
+      },
+      {
+        "title": "국내 제약사 ‘안도’, 글로벌 제약사 ‘아쉬움’⋯혁신형 제약기업 인증에 온도차",
+        "source": "코메디닷컴",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:코메디닷컴+10 | 최신:1일+10 | 키워드+25 | 순위:136위+2",
+        "snippet": "정부가 혁신형 제약기업 10곳을 신규 인증한 가운데 국내 주요 제약사는 약가 우대 혜택을 확보한 반면 신청 기업 10곳 중 2곳만 선정된 외국계 제약업계는 국내 연구개발 투자 기여도를 충분히 반영할 수 있도록 평가체계 개선을 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://kormedi.com/2931373/"
+      },
+      {
+        "title": "대전협 “상급종합병원 지정 따른 전공의 수련 대책 마련해야”",
+        "source": "의학신문",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:의학신문+10 | 최신:1일+10 | 키워드+25 | 순위:71위+2",
+        "snippet": "대전협은 “미흡한 수련에 대한 조치가 지정 제외에 그친다면, 그 부담은 해당 병원에서 수련을 지속해야 하는 전공의에게 전가된다”며 “수련에 대한 평가는 지정 여부를 결정하는 데 그치지 않고, 실질적인 수련환경 개선으로 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019787"
+      },
+      {
+        "title": "[2026년 결산] 국산 신약 42~45호 탄생…첨단 모달리티 확장",
+        "source": "약업닷컴",
+        "importance": 46,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:1일+10 | 키워드+10 | 순위:122위+2",
+        "snippet": "&#169;약업신문=김홍식 기자올해 국내 신약 개발 분야에서 양적 확대와 모달리티 다변화가 동시에 나타난 해로 기록됐다. 올해 식품의약품안전처 품목허가를 획득한 국산 신약은 상반기 2개 품목과 하반기 2개 품목을 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=all&amp;nid=336604"
+      },
+      {
+        "title": "국산 비만약&#183;CAR-T 탄생…K-신약, 글로벌 상업화 속도",
+        "source": "데일리팜",
+        "importance": 46,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:1일+10 | 키워드+10 | 순위:127위+2",
+        "snippet": "올해 국내 제약바이오 산업에서는 장기간 연구개발(R&amp;D)을 이어온 신약들이 잇따라 상업화 성과를 냈다. 첫 국산 비만치료제와 키메라 항원 수용체 T세포(CAR-T) 치료제가 품목허가를 획득하는 등 국산 신약 개발 영역이 한층 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.dailypharm.com/user/news/346051"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        21
+      ],
+      [
+        "비만",
+        6
+      ],
+      [
+        "약가",
+        6
+      ],
+      [
+        "급여",
+        6
+      ],
+      [
+        "허가",
+        3
+      ],
+      [
+        "심사",
+        3
+      ],
+      [
+        "한약",
+        3
+      ],
+      [
+        "R&D",
+        3
+      ],
+      [
+        "임상",
+        2
+      ],
+      [
+        "FDA",
+        2
+      ],
+      [
+        "특허",
+        2
+      ],
+      [
+        "수출",
+        2
+      ],
+      [
+        "제네릭",
+        1
+      ],
+      [
+        "CDMO",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "약사공론",
+        6
+      ],
+      [
+        "의학신문",
+        5
+      ],
+      [
+        "메디파나 뉴스",
+        4
+      ],
+      [
+        "medicaldaily.co.kr",
+        4
+      ],
+      [
+        "메디포뉴스",
+        4
+      ],
+      [
+        "데일리팜",
+        3
+      ],
+      [
+        "약업닷컴",
+        3
+      ],
+      [
+        "코메디닷컴",
+        3
+      ],
+      [
+        "메디칼업저버",
+        3
+      ],
+      [
+        "팜뉴스 on MSN",
+        3
+      ],
+      [
+        "kmpnews.co.kr",
+        3
+      ],
+      [
+        "paxmedicalnews",
+        3
+      ],
+      [
+        "서울신문 on MSN",
+        3
+      ],
+      [
+        "비즈워치",
+        2
+      ],
+      [
+        "히트뉴스",
+        2
+      ]
+    ]
+  },
+  "english": {
+    "total": 81,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 19,
+      "Pharma Associations": 4,
+      "Regulatory Agencies": 5,
+      "Traditional & Complementary Medicine": 3
+    },
+    "top_articles": [
+      {
+        "title": "IANS Year Ender: India’s Ayush sector strengthens global leadership in traditional medicine - IANS LIVE",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 09:41:00 GMT+5 | 키워드+30 | 순위:12위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUXpsaVkya3pidkhOdmw0eWJVakVjaFFldFAwRnNGdHNFbTZCOGE4NWduZi15bWRXYjA1eTR3cjRibW1oYnNibG1hWEhySlk1TmFxUGh1LUZPcWxEME01MFJ0N0lnbFdjQWFfM3B5dD",
+        "published_time": "Fri, 25 Dec 2026 09:41:00 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 09:41:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUXpsaVkya3pidkhOdmw0eWJVakVjaFFldFAwRnNGdHNFbTZCOGE4NWduZi15bWRXYjA1eTR3cjRibW1oYnNibG1hWEhySlk1TmFxUGh1LUZPcWxEME01MFJ0N0lnbFdjQWFfM3B5dDRuRDdyWlg0eDB1Z0R6VERvcVhPM3VIbGJjeHB6TUN5cGJxVEl6U1dKcEUtcmJJS2dibDBiY0U5em1ubnNCb3d1ZUp2NjZMLVZzaTZuUWRPY19TelU?oc=5"
+      },
+      {
+        "title": "Grouping rare EGFR mutations could expand treatment options for lung cancer - Drug Discovery News",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 15:58:54 GMT+5 | 키워드+25 | 순위:13위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOVTNxenpoRFFJTEp6eDJFbThMeHhHSHVDZDg3X0FYcnU4UmRlSmpUbGx1aXZTa1ozVlJMOEhaOTl4ZTdLVGVtSHVBX2Iwby1wdWE1MFExVzJKQktzbUk5cFpCR1JybDFaOExVeHZZSH",
+        "published_time": "Fri, 25 Dec 2026 15:58:54 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 15:58:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVTNxenpoRFFJTEp6eDJFbThMeHhHSHVDZDg3X0FYcnU4UmRlSmpUbGx1aXZTa1ozVlJMOEhaOTl4ZTdLVGVtSHVBX2Iwby1wdWE1MFExVzJKQktzbUk5cFpCR1JybDFaOExVeHZZSHgtVm9VbmhKVWNlOVFCOENhY3o3T25HV0JWM1prVVNfaDdrdEZqM2c1c0tVc2dGa1R4dUxLbXE4YlBpbnpDSVFiWWhVWEx2dw?oc=5"
+      },
+      {
+        "title": "Ayush Ministry year-end review 2026: Ayush sector supports 17.6 lakh livelihoods as India expands traditional healthcare network - DD India",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 09:18:40 GMT+5 | 키워드+25 | 순위:11위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUWpuS2VGODJ6c0lEZUhGQjdJUkx6c3g3elNVdElBdlNlbjZieEpiTEI0bmhWSkptcm55NTZrRXMya0VzRlZfdnd6TmNhcXpIZXN1RmVybE1INC1xanJ0a3RwUGIxaEJCQm1lOUVtSD",
+        "published_time": "Fri, 25 Dec 2026 09:18:40 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 09:18:40 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUWpuS2VGODJ6c0lEZUhGQjdJUkx6c3g3elNVdElBdlNlbjZieEpiTEI0bmhWSkptcm55NTZrRXMya0VzRlZfdnd6TmNhcXpIZXN1RmVybE1INC1xanJ0a3RwUGIxaEJCQm1lOUVtSDN6dHRaZC1LNktZNUtpZFJqTVAzRHM5OXUyXzl4N2s5RnEzZHFEaUd0VFF6eXRaRW01WURsV3ItR1BHQkJlVHpjU2JFQ3cwd25taGd6SW5UbnQ0QWU4bDU0eDJIcXQxV3ZuQnVjTlpka19oT3VXdWNWZ2JMNnpRU1dTWE90cTUzYw?oc=5"
+      },
+      {
+        "title": "A different way to treat inflammation - Drug Discovery News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 09:22:16 GMT+5 | 키워드+30 | 순위:92위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0tJVXBqUVNHaURFSmZkV0lWeG5uSVgtaDR2RVFZd3RVNE9IQ2sxdTdLOVl0LUhBTExmeEVEVlhkQXJ1LTZ4SkhfYXAwbmRHM19mMDdhWHVnXzBjb2Ricnl1WHN2bTNfUDRuazhUVE",
+        "published_time": "Fri, 25 Dec 2026 09:22:16 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 09:22:16 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0tJVXBqUVNHaURFSmZkV0lWeG5uSVgtaDR2RVFZd3RVNE9IQ2sxdTdLOVl0LUhBTExmeEVEVlhkQXJ1LTZ4SkhfYXAwbmRHM19mMDdhWHVnXzBjb2Ricnl1WHN2bTNfUDRuazhUVEs0SDNHdXFnN3czWk9OWFpKUTVrWQ?oc=5"
+      },
+      {
+        "title": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 09:18:59 GMT+5 | 키워드+30 | 순위:94위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRF",
+        "published_time": "Fri, 25 Dec 2026 09:18:59 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 09:18:59 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5"
+      },
+      {
+        "title": "China adds 107 drugs to insurance list, expands access to costly treatments - China's State Council Information Office",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 08:33:58 GMT+5 | 키워드+30 | 순위:96위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZVlFDN3dsbWtqLUNvSWQxeFBvNk05MVJjbkRfT1VrRGFjckFvdkxsVW83OFJHYU5sbzBhUWtXaG5VZDVSY1pqMmtZck5fU0MydUhvRXpMZEIyYjlBVjg0RVFIZDJNSlliMlU0NFpEVl",
+        "published_time": "Fri, 25 Dec 2026 08:33:58 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 08:33:58 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZVlFDN3dsbWtqLUNvSWQxeFBvNk05MVJjbkRfT1VrRGFjckFvdkxsVW83OFJHYU5sbzBhUWtXaG5VZDVSY1pqMmtZck5fU0MydUhvRXpMZEIyYjlBVjg0RVFIZDJNSlliMlU0NFpEVllORjRWVGJCSklB?oc=5"
+      },
+      {
+        "title": "Grouping rare EGFR mutations could expand treatment options for lung cancer - Drug Discovery News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 15:58:54 GMT+5 | 키워드+30 | 순위:98위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOVTNxenpoRFFJTEp6eDJFbThMeHhHSHVDZDg3X0FYcnU4UmRlSmpUbGx1aXZTa1ozVlJMOEhaOTl4ZTdLVGVtSHVBX2Iwby1wdWE1MFExVzJKQktzbUk5cFpCR1JybDFaOExVeHZZSH",
+        "published_time": "Fri, 25 Dec 2026 15:58:54 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 15:58:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVTNxenpoRFFJTEp6eDJFbThMeHhHSHVDZDg3X0FYcnU4UmRlSmpUbGx1aXZTa1ozVlJMOEhaOTl4ZTdLVGVtSHVBX2Iwby1wdWE1MFExVzJKQktzbUk5cFpCR1JybDFaOExVeHZZSHgtVm9VbmhKVWNlOVFCOENhY3o3T25HV0JWM1prVVNfaDdrdEZqM2c1c0tVc2dGa1R4dUxLbXE4YlBpbnpDSVFiWWhVWEx2dw?oc=5"
+      },
+      {
+        "title": "Second City police dog to help keep drugs out of Fairmont - Bluefield Daily Telegraph",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 13:15:00 GMT+5 | 키워드+30 | 순위:99위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ3VwX3gxdWw5STFlSmIwNFdFZllrRWhZTUItN1FMeF82QzJWQjFOVHltZEJLQ2ppYnhZbUd0UFBpRjJ2cG8yTkJVM2hmSFd4bTBkaTU1RUtYc3lJdlk4MHFMMWQ5MWhOTHNzbEItSE",
+        "published_time": "Fri, 25 Dec 2026 13:15:00 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 13:15:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ3VwX3gxdWw5STFlSmIwNFdFZllrRWhZTUItN1FMeF82QzJWQjFOVHltZEJLQ2ppYnhZbUd0UFBpRjJ2cG8yTkJVM2hmSFd4bTBkaTU1RUtYc3lJdlk4MHFMMWQ5MWhOTHNzbEItSEhHN0p4QXlqYmMyb2JrSFYwSHpPeDRPeEN6WDhfUHN1ME1pbl8xSHBTVkpuLXFMNURrZTNCTDRkNVRiMlIwNkZvb1pLdUc3RWZpVmZWSm5xVkZRakhCcllMQ3JlOFMxZHZhMTFXeXpVRk5SQmZqZVo3bjQwbVN6RUU?oc=5"
+      },
+      {
+        "title": "Jawaharlal Nehru University and Mankind Pharma sign MoU to advance cancer drug discovery - Indian Pharma Post",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 08:41:22 GMT+5 | 키워드+30 | 순위:102위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOVDR3cDdxUF9adDNvX2FFR1c1bEUyS1lHakhXcDV2eUtOU0phVVlQdjBHWUNNNmhhSVcwT3dUN2h6Mk4xMXFUemQ2b052YW1CdWhkT1YwWUotN0pNVDByLUlEbXJ5QlUza2NybFNtMk",
+        "published_time": "Fri, 25 Dec 2026 08:41:22 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 08:41:22 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVDR3cDdxUF9adDNvX2FFR1c1bEUyS1lHakhXcDV2eUtOU0phVVlQdjBHWUNNNmhhSVcwT3dUN2h6Mk4xMXFUemQ2b052YW1CdWhkT1YwWUotN0pNVDByLUlEbXJ5QlUza2NybFNtMkJuVW8wM1FfZ3M2VFc2aVkzaW55bjlUUWJ3Ykp6OU9TLXpraWRRdmQyMWQ2YnBmNHZOVFBJb25BN015RVlPclRSMkdzZ0tIaUVHWkhYUFYyQlJsRWJMdUpPMEd30gHQAUFVX3lxTE9yM2hMallpajQxSDhaOXNvT2VFUlRJeHQzQk9nUF9RbjFvSzNRTWNkYURmV2gyc2wtR01vZHMtT1N6YWxXcmFpeHB0cDVHNkhqMndidVo3UEJWeHJycEl1ZGlIRExoM1ZGLTlZbmFMcUxVMmwyVGN0ZkpCLThfa0NjblViUDZScmthdDZIOUhBeVpaNUJNbENzNkJDeVhFNUFUanRWVFlBOHBQMmdtNE1jSUdBRXlreUczU3BGVW5sYWViMTc0QTMwMC1KbWdBdDY?oc=5"
+      },
+      {
+        "title": "Jordan enacts updated regulations for biosimilar drug registration - وكالة الانباء الاردنية",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 08:16:10 GMT+5 | 키워드+30 | 순위:104위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVhMMHlEWkwtUDhxbWVLenFGWm1ZVU1NZHFPNkZJemdlWjc0N09waHFlenhnclk0Nkw2SUlJSlRwNGNoZklFeFdiQldCbVRFTXFwSFlXNU44SEpBQ3lfaVV5OW9XWlpxYkw4b1R6bX",
+        "published_time": "Fri, 25 Dec 2026 08:16:10 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 08:16:10 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVhMMHlEWkwtUDhxbWVLenFGWm1ZVU1NZHFPNkZJemdlWjc0N09waHFlenhnclk0Nkw2SUlJSlRwNGNoZklFeFdiQldCbVRFTXFwSFlXNU44SEpBQ3lfaVV5OW9XWlpxYkw4b1R6bXI3VnlKYUlXbkpoc3l6UE5DVm0zTUUxenVWMFFjdmllRnNTSmhldkVYeERZSXgtc0lqMVQxRGI0ZVJvSFZsZWxsMDNobw?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        8
+      ],
+      [
+        "manufacturing",
+        2
+      ],
+      [
+        "shortage",
+        1
+      ],
+      [
+        "biosimilar",
+        1
+      ],
+      [
+        "regulation",
+        1
+      ],
+      [
+        "recall",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 73,
+    "languages": {
+      "French / 프랑스어": 6,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 2,
+      "Italian / 이탈리아어": 1,
+      "Portuguese / 포르투갈어": 0,
+      "Dutch / 네덜란드어": 5,
+      "Swedish / 스웨덴어": 1,
+      "Polish / 폴란드어": 1,
+      "Turkish / 터키어": 4,
+      "Russian / 러시아어": 10,
+      "Japanese / 일본어": 2,
+      "Chinese Simplified / 중국어": 7,
+      "Chinese Traditional / 대만": 1,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 1,
+      "Indonesian / 인도네시아어": 9,
+      "Hindi / 힌디어": 7,
+      "Arabic / 아랍어": 3,
+      "Hebrew / 히브리어": 3,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "بحلول عام 2026، تهدف مقاطعة لاو كاي إلى استقبال 300 ألف زيارة لإجراء الفحوصات الطبية والعلاجات باستخدام الطب التقليدي. - Vietnam.vn",
+        "source": "",
+        "importance": 58,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 11:01:23 GMT+5 | 키워드+25 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNaG54WTVvMEI2d3BXendMdTJ3MGItM0xnOXQzUEU1UjNtVXU3UUR5QlNKMEJnaDZqcXRTRVZyV0cxU1FDNnBIelJySGd2blN4NFJpRklhRFN6eDJvRmxEVGJsTVU4NzBhSzhZbGxoSz",
+        "published_time": "Fri, 25 Dec 2026 11:01:23 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 11:01:23 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaG54WTVvMEI2d3BXendMdTJ3MGItM0xnOXQzUEU1UjNtVXU3UUR5QlNKMEJnaDZqcXRTRVZyV0cxU1FDNnBIelJySGd2blN4NFJpRklhRFN6eDJvRmxEVGJsTVU4NzBhSzhZbGxoSzVfTDNNVW9Nd3pCZFlobHd6SU5LdDAxSUhGMUNhY3ZVZ1RzcVJMa0l0MnV3?oc=5"
+      },
+      {
+        "title": "הגנה על זכויות קניין רוחני בחדשנות בתעשיית התרופות. - Vietnam.vn",
+        "source": "",
+        "importance": 58,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 13:18:50 GMT+5 | 키워드+25 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOSnpHbUtxTmhsZHg0TTRyaXlwV0tnYWNZUC10NVNLclAtTzFSN1dvWGFLbVhwQWpLTkVZNC1hcjRiTW84UnpYZURvaEpWb3FZY3cwZmM0UnI1VWZlZ3Ytc3lDYnFaSG1LRGdzVkN0Ul",
+        "published_time": "Fri, 25 Dec 2026 13:18:50 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 13:18:50 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSnpHbUtxTmhsZHg0TTRyaXlwV0tnYWNZUC10NVNLclAtTzFSN1dvWGFLbVhwQWpLTkVZNC1hcjRiTW84UnpYZURvaEpWb3FZY3cwZmM0UnI1VWZlZ3Ytc3lDYnFaSG1LRGdzVkN0UllPUWU4UWkteDNVaFlGTkp0ZEx2ZXlxbEh2YnFsQndxUTNFVVROeERN?oc=5"
+      },
+      {
+        "title": "Skydd av immateriella rättigheter inom innovation inom läkemedelsindustrin. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 13:57:21 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPLTU5cl9XS2owLWNJeUxud1dQQ3F5a2FnUzFGMU5WMHZQZUQ4WEJXc19tamZXelJLZ3lSVDRGdGhGS3h1djNYSW9LUnFkbXl3X3Bpc1JuVkt4RmVXU2ZVdjdqZDRwUXVsTVd1MThodD",
+        "published_time": "Fri, 25 Dec 2026 13:57:21 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 13:57:21 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLTU5cl9XS2owLWNJeUxud1dQQ3F5a2FnUzFGMU5WMHZQZUQ4WEJXc19tamZXelJLZ3lSVDRGdGhGS3h1djNYSW9LUnFkbXl3X3Bpc1JuVkt4RmVXU2ZVdjdqZDRwUXVsTVd1MThodDZLSHhFLTdRVlhpTXhiWEFaYml0anVrS0VNVE80ZUZUVG1hYUZNTWww?oc=5"
+      },
+      {
+        "title": "Melindungi hak kekayaan intelektual dalam inovasi di industri farmasi. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 13:30:08 GMT+5 | 키워드+25 | 순위:10위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOeXk1cUZicm5GcVR5bEw2M3lYaXJxRFFSVXZaVV9fbmdkeXZYS3hSaEVXd3VuUmtSREdBeU91WHV4eG9hZVcyaDRCNWNVYTNjRzN1LVN2U0ZzTm83ckFkdkY0b3FxLTlVWFFmN0Jlb0",
+        "published_time": "Fri, 25 Dec 2026 13:30:08 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 13:30:08 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeXk1cUZicm5GcVR5bEw2M3lYaXJxRFFSVXZaVV9fbmdkeXZYS3hSaEVXd3VuUmtSREdBeU91WHV4eG9hZVcyaDRCNWNVYTNjRzN1LVN2U0ZzTm83ckFkdkY0b3FxLTlVWFFmN0Jlb01SbUM2ZUF1NkZodHVTaG1UMHpNNmF3bUJlT1F6RXZOd1pMeGVhcDU4?oc=5"
+      },
+      {
+        "title": "2026年薬業界10大ニュース‐混迷続く中、明るい話題も - 薬事日報",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Fri, 25 Dec 2026 13:43:24 GMT+5 | 키워드+20 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WSzBDMFBwM0lEck52djBFQnppQ1Zuc2tGTk9VN0V2dVIyV0RmZXR2cTNYZlNWWmg2bkZSRm9hdmsyY1prRzk0bDVOME1JbTBoZXhn?oc=5\" target=\"_blank\">2026年薬業界10大ニュース",
+        "published_time": "Fri, 25 Dec 2026 13:43:24 GMT",
+        "modified_time": "",
+        "time": "Fri, 25 Dec 2026 13:43:24 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WSzBDMFBwM0lEck52djBFQnppQ1Zuc2tGTk9VN0V2dVIyV0RmZXR2cTNYZlNWWmg2bkZSRm9hdmsyY1prRzk0bDVOME1JbTBoZXhn?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}
