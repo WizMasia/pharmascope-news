@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-28",
+  "total": 270,
+  "version": 1,
+  "generated_at": "2026-12-28T06:30:36.819808+09:00",
+  "korean": {
+    "total": 129,
+    "categories": {
+      "의약품": 20,
+      "의약산업": 23,
+      "의약정책": 25,
+      "의약단체": 11,
+      "의약관련정부기관": 1,
+      "의료현장": 19,
+      "약국·약사": 1,
+      "의료정책·인력": 10,
+      "전통의학": 1,
+      "감염·보건": 18
+    },
+    "top_articles": [
+      {
+        "title": "CAR-T부터 비만치료제까지…국산 신약 4종 허가[K-바이오 성적표①]",
+        "source": "뉴시스",
+        "importance": 65,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:뉴시스+28 | 최신:7시간+15 | 키워드+20 | 순위:120위+2",
+        "snippet": "[서울=뉴시스]이소헌 기자 = 올해 국내 기업이 직접 개발해 품목허가를 받고 '국산 신약'으로 이름을 올린 치료제는 4개로 나타났다. CAR-T부터 비만까지 다양한 분야의 치료제가 허가됐다.27일 제약바이오업계에 따르면 올해 ...",
+        "published_time": "7시간",
+        "modified_time": "",
+        "time": "7시간",
+        "url": "https://www.newsis.com/view/NISX20261224_0003923756"
+      },
+      {
+        "title": "한약사 면허 만든 정부, 32년째 한의약분업 미이행…업무 제한 입법에 학생들 반발",
+        "source": "newsspirit",
+        "importance": 65,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:newsspirit+10 | 최신:51분+20 | 키워드+20 | 순위:6위+15",
+        "snippet": "기사의 본문 내용은 이 글자크기로 변경됩니다. 정부가 한약사 면허제도를 도입해 전문인력을 양성한 지 32년이 지났지만, 정작 한약사가 한의사의 처방에 따라 한약을 조제하는 한의약분업은 전면적으로 시행되지 않고 있다. 이런 ...",
+        "published_time": "51분",
+        "modified_time": "",
+        "time": "51분",
+        "url": "https://www.newsspirit.kr/news/articleView.html?idxno=33752"
+      },
+      {
+        "title": "창고형 약국 확산에 약국 시장 경쟁구도 변화…동네 약국 ‘긴장’",
+        "source": "중부일보",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:중부일보+10 | 최신:6시간+20 | 키워드+10 | 순위:6위+15",
+        "snippet": "창고형 약국이 빠르게 늘어나면서 기존 약국 시장의 경쟁구도가 달라지는 모양새다.약국 간 경쟁이 기존의 입지와 복약지도 중심에서 매장 규모와 상품 구색, 가격 경쟁력, 주차 편의성 등으로 확대되면서다.",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.joongboo.com/news/articleView.html?idxno=363746256"
+      },
+      {
+        "title": "[2026년 결산] 의료대란 상흔 추스르며 쉼 없이 달려온 1년(1)",
+        "source": "병원신문",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:병원신문+28 | 최신:5시간+20 | 키워드+5 | 순위:56위+2",
+        "snippet": "2026년 병원계는 의료대란이 남긴 상흔을 추스르면서도 새로운 변화에 대응해야 했던 한 해였다. 의료현장의 회복 움직임 속에서도 인력 수급과 병원 경영의 어려움은 여전했고 정부가 추진한 지역&#183;필수&#183;공공의료 강화와 의료전달체계 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.khanews.com/news/articleView.html?idxno=254722"
+      },
+      {
+        "title": "노연홍 한국제약바이오협회장, “위기 해답은 신약 혁신”",
+        "source": "메트로신문",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메트로신문+10 | 최신:4시간+20 | 키워드+20 | 순위:66위+2",
+        "snippet": "약가제도 개편 등 정책적 변화가 제약바이오 업계의 경영 환경과 연구개발(R&amp;D) 투자를 압박하는 가운데, 한국제약바이오협회가 ‘끊임없는 혁신’과 ‘정부와의 긴밀한 소통’을 통해 위기를 돌파하고 글로벌 블록버스터 신약 시대를 ...",
+        "published_time": "4시간",
+        "modified_time": "",
+        "time": "4시간",
+        "url": "https://www.metroseoul.co.kr/article/20261227500489"
+      },
+      {
+        "title": "대한전공의협의회, 제6기 상급종합병원 지정에 따른 '수련의 질 평가' 전면 개편 및 정책 대책 촉구",
+        "source": "kmpnews.co.kr",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:kmpnews.co.kr+10 | 최신:10시간+15 | 키워드+25 | 순위:111위+2",
+        "snippet": "대한전공의협의회(회장 이의주, 이하 대전협)는 지난 24일 보건복지부가 발표한 제6기(2027~2029년) 상급종합병원 47개소 지정 결과와 관련해, 상급종합병원 지정 평가 체계 내 '전공의 수련의 질' 반영 비중이 ...",
+        "published_time": "10시간",
+        "modified_time": "",
+        "time": "10시간",
+        "url": "https://www.kmpnews.co.kr/news/articleView.html?idxno=74787"
+      },
+      {
+        "title": "2026년 메디게이트뉴스 2290만 클릭…의대증원&#183;전공의 임금&#183;아주대병원 압수수색 이슈 중심",
+        "source": "MEDI:GATE NEWS",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:MEDI:GATE NEWS+10 | 최신:3시간+20 | 키워드+20 | 순위:113위+2",
+        "snippet": "2026년 메디게이트뉴스 결산 ①2026년 2290만 클릭…의대증원&#183;전공의 임금&#183;아주대병원 압수수색 이슈 중심 ②2026년 댓글 8400개, 좋아요 3만개&#183;싫어요 3만개…독자들은 어디에 반응했나 [메디게이트뉴스 임솔 기자] ...",
+        "published_time": "3시간",
+        "modified_time": "",
+        "time": "3시간",
+        "url": "https://www.medigatenews.com/news/2598934968"
+      },
+      {
+        "title": "독감 무료 예방접종 대상과 방법 총정리",
+        "source": "재경일보",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:재경일보+10 | 최신:3시간+20 | 키워드+20 | 순위:105위+2",
+        "snippet": "2026~2027절기 독감 국가예방접종은 생후 6개월부터 14세까지 어린이, 임신부, 65세 이상 어르신이 무료로 받을 수 있다. 접종은 주소지와 관계없이 전국 위탁의료기관과 보건소에서 가능하며, 대상별 기간은 2027년 ...",
+        "published_time": "3시간",
+        "modified_time": "",
+        "time": "3시간",
+        "url": "https://news.jkn.co.kr/post/1200834"
+      },
+      {
+        "title": "[2026 결산] 한국 임상연구 투자 1조원대…판매시장 넘어 혁신 파트너로",
+        "source": "약업닷컴",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:5시간+20 | 키워드+5 | 순위:135위+2",
+        "snippet": "2026년 국내에서 활동하는 글로벌 제약사들은 의약품 공급뿐 아니라 연구개발(R&amp;D)과 생산 인프라 구축, 국내 바이오기업과의 기술협력 등으로 사업 영역을 확대했다. AI를 활용해 만든 이미지.2026년 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=12&amp;cat2=121&amp;cat3=0&amp;nid=336531"
+      },
+      {
+        "title": "[2026 결산] 한국 임상연구 투자 1조원대…판매시장 넘어 혁신 파트너로",
+        "source": "약업닷컴",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:5시간+20 | 키워드+5 | 순위:64위+2",
+        "snippet": "2026년 국내에서 활동하는 글로벌 제약사들은 의약품 공급뿐 아니라 연구개발(R&amp;D)과 생산 인프라 구축, 국내 바이오기업과의 기술협력 등으로 사업 영역을 확대했다. AI를 활용해 만든 이미지.2026년 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=12&amp;cat2=121&amp;cat3=0&amp;nid=336531"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        16
+      ],
+      [
+        "급여",
+        16
+      ],
+      [
+        "임상",
+        11
+      ],
+      [
+        "허가",
+        6
+      ],
+      [
+        "항암",
+        6
+      ],
+      [
+        "비만",
+        3
+      ],
+      [
+        "제네릭",
+        3
+      ],
+      [
+        "바이오시밀러",
+        3
+      ],
+      [
+        "약가",
+        3
+      ],
+      [
+        "FDA",
+        3
+      ],
+      [
+        "특허",
+        3
+      ],
+      [
+        "한약",
+        2
+      ],
+      [
+        "심사",
+        1
+      ],
+      [
+        "백신",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "약업닷컴",
+        2
+      ],
+      [
+        "medicaldaily.co.kr",
+        2
+      ],
+      [
+        "약사공론",
+        2
+      ],
+      [
+        "MEDI:GATE NEWS",
+        2
+      ],
+      [
+        "뉴시스",
+        1
+      ],
+      [
+        "한국아이닷컴 on MSN",
+        1
+      ],
+      [
+        "IT조선 on MSN",
+        1
+      ],
+      [
+        "FETV",
+        1
+      ],
+      [
+        "팜뉴스 on MSN",
+        1
+      ],
+      [
+        "헬스코리아뉴스",
+        1
+      ],
+      [
+        "의학신문",
+        1
+      ],
+      [
+        "메트로신문",
+        1
+      ],
+      [
+        "kmpnews.co.kr",
+        1
+      ],
+      [
+        "국제뉴스",
+        1
+      ],
+      [
+        "대전일보",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 74,
+    "categories": {
+      "Drugs & Therapies": 12,
+      "Pharma Industry": 25,
+      "Pharma Policy": 15,
+      "Pharma Associations": 18,
+      "Regulatory Agencies": 2,
+      "Traditional & Complementary Medicine": 2
+    },
+    "top_articles": [
+      {
+        "title": "More cancer drugs are reaching patients, but are they improving outcomes? - Drug Discovery News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 11:59:39 GMT+5 | 키워드+30 | 순위:37위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkktR0poWEJuakdBVUh5clFLZWdvbkJmV3lZdDlLZmhBZGxsdFJYVnNmY1RYTFBIVVloQlBNZ2pDMVZIbzJXSGhkZXBhci1HM3AzLWdlYjNjaXpEcWRXUy1fTWRBamVsTEhZWkc2SG",
+        "published_time": "Sun, 27 Dec 2026 11:59:39 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 11:59:39 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkktR0poWEJuakdBVUh5clFLZWdvbkJmV3lZdDlLZmhBZGxsdFJYVnNmY1RYTFBIVVloQlBNZ2pDMVZIbzJXSGhkZXBhci1HM3AzLWdlYjNjaXpEcWRXUy1fTWRBamVsTEhZWkc2SG4tc0F4M1VwZlhkaXlNWUJoTVlmZGY0dzJwOXR3VGpfODdJbUk2ZHVqRGRxXzA0elFnNTN6VWoybUhRZ2lzSGNVVA?oc=5"
+      },
+      {
+        "title": "Global agenda: US clinical trial reform, cancer drug approvals and crackdown on collusion - Новости GxP",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 21:23:18 GMT+5 | 키워드+30 | 순위:38위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ3RJY1dBcDN6UjJRclowMjVjV3VUbUZCMlZTbTVTOFBDNHNkM3k2blAtcWZ3T1d2SDZIbUhBUjZFanJZbUJObVdEcFZwb1Z3bUt1WklnYVhPVWNROWg0VEZVSldPdWRJUHNyTkJ4aF",
+        "published_time": "Sun, 27 Dec 2026 21:23:18 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 21:23:18 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ3RJY1dBcDN6UjJRclowMjVjV3VUbUZCMlZTbTVTOFBDNHNkM3k2blAtcWZ3T1d2SDZIbUhBUjZFanJZbUJObVdEcFZwb1Z3bUt1WklnYVhPVWNROWg0VEZVSldPdWRJUHNyTkJ4aFB5SzRhdFVKSlJ2UHJzcTJyMGlZcFAtbk9lOGIyNlNURkxiRUtkWEFzZFp5cDdjRV91NWVxeGs5M212bjN2RGNXRnBJbVppWUREU2Nn0gG7AUFVX3lxTE1ndEljV0FwM3pSMlFyWjAyNWNXdVRtRkIyVlNtNVM4UEM0c2QzeTZuUC1xZndPV3ZINkhtSEFSNkVqclltQk5tV0RwVnBvVndtS3VaSWdhWE9VY1E5aDRURlVKV091ZElQc3JOQnhoUHlLNGF0VUpKUnZQcnNxMnIwaVlwUC1uT2U4YjI2U1RGTGJFS2RYQXNkWnlwN2NFX3U1ZXF4azkzbXZuM3ZEY1dGcEltWmlZRERTY2c?oc=5"
+      },
+      {
+        "title": "A new pancreatic cancer drug puts the Swiss healthcare system to the test - SWI swissinfo.ch",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 09:00:00 GMT+5 | 키워드+30 | 순위:40위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjRGUzVHeGlmaFR1d0RMYmZDem5XaHk1TE9VT1VkWDYxQktfaDJ6ZWpKZ05MUF9TSURRQ01LM0psakpaVC1aLVpQaDZua3ZKZ252WVUxdmctM1N2Vmp4Ni01S3JjeEdTY3hqUFNRR3",
+        "published_time": "Sun, 27 Dec 2026 09:00:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 09:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjRGUzVHeGlmaFR1d0RMYmZDem5XaHk1TE9VT1VkWDYxQktfaDJ6ZWpKZ05MUF9TSURRQ01LM0psakpaVC1aLVpQaDZua3ZKZ252WVUxdmctM1N2Vmp4Ni01S3JjeEdTY3hqUFNRR3U4V1ZhakRIc0QtNWhCV01KdHBueHd2RGJxRlJrb2Q1bWVMSVpaT2dETEczdUM5NXN1allBOVNmdmpKS0xiWDJ3cGJxMVJEYlo5aDNZazlKWkVwOUVhUE9pMlU1VE0wQQ?oc=5"
+      },
+      {
+        "title": "A different way to treat inflammation - Drug Discovery News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 09:19:59 GMT+5 | 키워드+30 | 순위:46위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0tJVXBqUVNHaURFSmZkV0lWeG5uSVgtaDR2RVFZd3RVNE9IQ2sxdTdLOVl0LUhBTExmeEVEVlhkQXJ1LTZ4SkhfYXAwbmRHM19mMDdhWHVnXzBjb2Ricnl1WHN2bTNfUDRuazhUVE",
+        "published_time": "Sun, 27 Dec 2026 09:19:59 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 09:19:59 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0tJVXBqUVNHaURFSmZkV0lWeG5uSVgtaDR2RVFZd3RVNE9IQ2sxdTdLOVl0LUhBTExmeEVEVlhkQXJ1LTZ4SkhfYXAwbmRHM19mMDdhWHVnXzBjb2Ricnl1WHN2bTNfUDRuazhUVEs0SDNHdXFnN3czWk9OWFpKUTVrWQ?oc=5"
+      },
+      {
+        "title": "Global agenda: US clinical trial reform, cancer drug approvals and crackdown on collusion - Новости GxP",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 21:23:18 GMT+5 | 키워드+30 | 순위:98위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ3RJY1dBcDN6UjJRclowMjVjV3VUbUZCMlZTbTVTOFBDNHNkM3k2blAtcWZ3T1d2SDZIbUhBUjZFanJZbUJObVdEcFZwb1Z3bUt1WklnYVhPVWNROWg0VEZVSldPdWRJUHNyTkJ4aF",
+        "published_time": "Sun, 27 Dec 2026 21:23:18 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 21:23:18 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ3RJY1dBcDN6UjJRclowMjVjV3VUbUZCMlZTbTVTOFBDNHNkM3k2blAtcWZ3T1d2SDZIbUhBUjZFanJZbUJObVdEcFZwb1Z3bUt1WklnYVhPVWNROWg0VEZVSldPdWRJUHNyTkJ4aFB5SzRhdFVKSlJ2UHJzcTJyMGlZcFAtbk9lOGIyNlNURkxiRUtkWEFzZFp5cDdjRV91NWVxeGs5M212bjN2RGNXRnBJbVppWUREU2Nn0gG7AUFVX3lxTE1ndEljV0FwM3pSMlFyWjAyNWNXdVRtRkIyVlNtNVM4UEM0c2QzeTZuUC1xZndPV3ZINkhtSEFSNkVqclltQk5tV0RwVnBvVndtS3VaSWdhWE9VY1E5aDRURlVKV091ZElQc3JOQnhoUHlLNGF0VUpKUnZQcnNxMnIwaVlwUC1uT2U4YjI2U1RGTGJFS2RYQXNkWnlwN2NFX3U1ZXF4azkzbXZuM3ZEY1dGcEltWmlZRERTY2c?oc=5"
+      },
+      {
+        "title": "Experts Seek Stronger Local Drug Manufacturing, SWIPHA Unveils $20m Investment Plan - LEADERSHIP Newspapers",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 14:45:33 GMT+5 | 키워드+30 | 순위:123위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1JENmg4b0RlYVNBNjFjQTJZdHNlMml2NXJmV01hWUxWTnh4bTlCbzJ5UElBQzZ1QkFnSnZuNjVqUWk2Z0ZIMHZ4NFBVZ2FsdmhlUk9YaUsyR2RoaWJWM19RUTFGZ3dFXzZsRk5Cb2",
+        "published_time": "Sun, 27 Dec 2026 14:45:33 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 14:45:33 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1JENmg4b0RlYVNBNjFjQTJZdHNlMml2NXJmV01hWUxWTnh4bTlCbzJ5UElBQzZ1QkFnSnZuNjVqUWk2Z0ZIMHZ4NFBVZ2FsdmhlUk9YaUsyR2RoaWJWM19RUTFGZ3dFXzZsRk5Cb2V4ZU5xWW1WbEZqTkFhNDFpdFc4VlZpSHViYV9aWnZmak9yQXFKckZxTHo5TmZUUUphTUljVGZqZw?oc=5"
+      },
+      {
+        "title": "Removing obstacles and promoting the development of the domestic pharmaceutical industry. - Vietnam.vn",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 15:26:48 GMT+5 | 키워드+30 | 순위:128위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNMm1mTk1SSnlUV216Q1c3ZnJBd3hURVNkeDZPQWR3eG9lbkkzeHIxYU1yVmtsZVlYNm1FeEV1X2RoRUQ3TXZVOTVhSFlyM1FGMVNBQ2o0ODJtSDR1eUs1aC1SQnJnX2pxY05HMmpKOV",
+        "published_time": "Sun, 27 Dec 2026 15:26:48 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 15:26:48 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMm1mTk1SSnlUV216Q1c3ZnJBd3hURVNkeDZPQWR3eG9lbkkzeHIxYU1yVmtsZVlYNm1FeEV1X2RoRUQ3TXZVOTVhSFlyM1FGMVNBQ2o0ODJtSDR1eUs1aC1SQnJnX2pxY05HMmpKOVJkTFBuaHJGNnRhNlNTODdSU2xPdTNnTGZfMDNsNw?oc=5"
+      },
+      {
+        "title": "Japan's METI to Subsidize Up to 50% of Drug Discovery Investment, ¥100 Billion Over Five Years to Curb Drug Loss - BigGo Finance",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 10:05:00 GMT+5 | 키워드+30 | 순위:46위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBLdHp0ckFtcGwzc3R2RVhVQThjOUhLTlRkZy1TSk02TnF3eDNVa3BSLTV5aW54NkhITmNEMWo1NUJDSmtIcHZtMzBFTUJ0akZrT0F5ZkJwTlVLMWJ4U09DcURuamVPV2xFbjRScWtHNE",
+        "published_time": "Sun, 27 Dec 2026 10:05:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 10:05:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLdHp0ckFtcGwzc3R2RVhVQThjOUhLTlRkZy1TSk02TnF3eDNVa3BSLTV5aW54NkhITmNEMWo1NUJDSmtIcHZtMzBFTUJ0akZrT0F5ZkJwTlVLMWJ4U09DcURuamVPV2xFbjRScWtHNEJqdDI3cVE?oc=5"
+      },
+      {
+        "title": "A new pancreatic cancer drug puts the Swiss healthcare system to the test - SWI swissinfo.ch",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 09:00:00 GMT+5 | 키워드+30 | 순위:49위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjRGUzVHeGlmaFR1d0RMYmZDem5XaHk1TE9VT1VkWDYxQktfaDJ6ZWpKZ05MUF9TSURRQ01LM0psakpaVC1aLVpQaDZua3ZKZ252WVUxdmctM1N2Vmp4Ni01S3JjeEdTY3hqUFNRR3",
+        "published_time": "Sun, 27 Dec 2026 09:00:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 09:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjRGUzVHeGlmaFR1d0RMYmZDem5XaHk1TE9VT1VkWDYxQktfaDJ6ZWpKZ05MUF9TSURRQ01LM0psakpaVC1aLVpQaDZua3ZKZ252WVUxdmctM1N2Vmp4Ni01S3JjeEdTY3hqUFNRR3U4V1ZhakRIc0QtNWhCV01KdHBueHd2RGJxRlJrb2Q1bWVMSVpaT2dETEczdUM5NXN1allBOVNmdmpKS0xiWDJ3cGJxMVJEYlo5aDNZazlKWkVwOUVhUE9pMlU1VE0wQQ?oc=5"
+      },
+      {
+        "title": "Titan Recovery Center, a Los Angeles Drug Rehab, Offers Free Anthem, Aetna and UMR Benefit Checks as Deductibles Reset - EIN News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 13:58:00 GMT+5 | 키워드+30 | 순위:53위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUjJMQ0pUQ1ZiMno5WEN1OFRyT0hvOUQyc25na1I0RnVqbU5VMXhLTGxxajVtOVo0QVdNVnlDckJvRlp0OUd2V3ZobjN3NFQ5Q0dqWDEwR096aGxoZllhNl9KNVhKdEJwOXlPMFZ6cW",
+        "published_time": "Sun, 27 Dec 2026 13:58:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 13:58:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUjJMQ0pUQ1ZiMno5WEN1OFRyT0hvOUQyc25na1I0RnVqbU5VMXhLTGxxajVtOVo0QVdNVnlDckJvRlp0OUd2V3ZobjN3NFQ5Q0dqWDEwR096aGxoZllhNl9KNVhKdEJwOXlPMFZ6cWJIcmd3YzhNRXhNOWkyR2c0cW9YdGprajBtNk42R25BQ2NWM1Jyb0tVQ2RmNVdnQkZnVHFyNmY2RFpqZ0FDQ3Y2QjJsUGlHY0g1MXdxb18ycHBxZ0drZnZsblQwaWctcXNaQXlfbHd3Mld2V0U1bnNtWDE2TXVCb2prWDlKbm1B?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "clinical trial",
+        3
+      ],
+      [
+        "approval",
+        2
+      ],
+      [
+        "manufacturing",
+        2
+      ],
+      [
+        "FDA",
+        1
+      ],
+      [
+        "recall",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 67,
+    "languages": {
+      "French / 프랑스어": 1,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 2,
+      "Italian / 이탈리아어": 1,
+      "Portuguese / 포르투갈어": 2,
+      "Dutch / 네덜란드어": 5,
+      "Swedish / 스웨덴어": 1,
+      "Polish / 폴란드어": 1,
+      "Turkish / 터키어": 2,
+      "Russian / 러시아어": 5,
+      "Japanese / 일본어": 1,
+      "Chinese Simplified / 중국어": 2,
+      "Chinese Traditional / 대만": 2,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 5,
+      "Indonesian / 인도네시아어": 10,
+      "Hindi / 힌디어": 5,
+      "Arabic / 아랍어": 6,
+      "Hebrew / 히브리어": 6,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "Yerli ilaç endüstrisinin önündeki engelleri kaldırmak ve gelişimini teşvik etmek. - Vietnam.vn",
+        "source": "",
+        "importance": 58,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 16:02:56 GMT+5 | 키워드+25 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWREcXMxRi1jZ191OUVNOGRjOVd0UjBzNUp2ZWFFZ0tEYm9XSGZ3M3NuSXg0LUZpdEQ0Q3VMcjdBcFNWcFJLMTZUb3VSamNQbVJ1UzJxbEVuMllBVnRhamxxQTc1ZUMtaExHYXpFbW",
+        "published_time": "Sun, 27 Dec 2026 16:02:56 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 16:02:56 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWREcXMxRi1jZ191OUVNOGRjOVd0UjBzNUp2ZWFFZ0tEYm9XSGZ3M3NuSXg0LUZpdEQ0Q3VMcjdBcFNWcFJLMTZUb3VSamNQbVJ1UzJxbEVuMllBVnRhamxxQTc1ZUMtaExHYXpFbW5uQVVXaWtiNEFmckEyNzhqYVRYMGhoVW9QOEplbg?oc=5"
+      },
+      {
+        "title": "Eliminare gli ostacoli e promuovere lo sviluppo dell'industria farmaceutica nazionale. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 16:00:28 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPYmlEUFROU2puZXV1bnNwZ0EwUURQanp3MnRwZHk3TWtwQlVQWkZNUVE0elBFOGlCeV9uTGpsQUtvdHJQZ1pXRzlKQUxuc0RUYk5kb2JBcDVzanBEVk1qYVNZTmtQNTIwRV91N1U4cF",
+        "published_time": "Sun, 27 Dec 2026 16:00:28 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 16:00:28 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYmlEUFROU2puZXV1bnNwZ0EwUURQanp3MnRwZHk3TWtwQlVQWkZNUVE0elBFOGlCeV9uTGpsQUtvdHJQZ1pXRzlKQUxuc0RUYk5kb2JBcDVzanBEVk1qYVNZTmtQNTIwRV91N1U4cFlGZGFBUTlmVmdKWWJBbGl6b1JFV0wxZ0l0NmNiVw?oc=5"
+      },
+      {
+        "title": "Att undanröja hinder och främja utvecklingen av den inhemska läkemedelsindustrin. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 17:20:28 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3JEY29oZ3ZGU2lvSS1IcGctZWJSWHpkQVhtVUw1ZmE5T3JnTEhLVDFOTl94Q0JVQ0trRUVvMWV3UzU2dWNyMDJVVjNYdUZEXzVrNzUyekQ0QVZ4RXJiVTN0cmZzcm9NV3J1aE9hRT",
+        "published_time": "Sun, 27 Dec 2026 17:20:28 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 17:20:28 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3JEY29oZ3ZGU2lvSS1IcGctZWJSWHpkQVhtVUw1ZmE5T3JnTEhLVDFOTl94Q0JVQ0trRUVvMWV3UzU2dWNyMDJVVjNYdUZEXzVrNzUyekQ0QVZ4RXJiVTN0cmZzcm9NV3J1aE9hRTlQbmV4a0haOHZPWjh3bmZIUGhJQnVSMlpGVVdCZw?oc=5"
+      },
+      {
+        "title": "देश में बनेंगे 3 बड़े केमिकल पार्क: विदेशी रसायनों पर कम होगी निर्भरता, दवा-खाद और प्लास्टिक उद्योग को मिलेगी ताकत - 3 new chemical parks in india boost for pharma plastic fertilizers - Jagran",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 15:00:00 GMT+5 | 키워드+25 | 순위:6위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNmkzVm9BMGs3X1hJeGVLS3dwelFFXzVMTi1sV3Y3c3RHN19YVGs1RnNSMzZGY09RZGxTc1psNm5mdFNzLTN4bmhjcTdOY2pDSGpqVUxka2h6NEpaUm5kLS1KbXY0akQ0NXRJMkJ5d2",
+        "published_time": "Sun, 27 Dec 2026 15:00:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 15:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNmkzVm9BMGs3X1hJeGVLS3dwelFFXzVMTi1sV3Y3c3RHN19YVGs1RnNSMzZGY09RZGxTc1psNm5mdFNzLTN4bmhjcTdOY2pDSGpqVUxka2h6NEpaUm5kLS1KbXY0akQ0NXRJMkJ5d2VxTzd2aW5uUVVVVjJoa1hPSEY0M21pSnFwUWpaaWR1ODItM3llb29pdEI4RzNkT1E5VUdsdk1EY3daMF8xcnk4TGFmSWJuQ1Nt?oc=5"
+      },
+      {
+        "title": "מי אחראי על איכות התרופות שלנו? הכירו את תפקיד הרוקח האחראי בתעשיית התרופות - ערוץ 7",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sun, 27 Dec 2026 10:49:00 GMT+5 | 키워드+25 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTFBodkN0aDlfOVgweEVvbVg2dDg2QkVfSmVyTFJ2emNhQ2Q2djZwd0JMREFFaGJTS2dneF96U1VjMXhfVEFpM0VPYw?oc=5\" target=\"_blank\">מי אחראי על איכות התרופות שלנ",
+        "published_time": "Sun, 27 Dec 2026 10:49:00 GMT",
+        "modified_time": "",
+        "time": "Sun, 27 Dec 2026 10:49:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBodkN0aDlfOVgweEVvbVg2dDg2QkVfSmVyTFJ2emNhQ2Q2djZwd0JMREFFaGJTS2dneF96U1VjMXhfVEFpM0VPYw?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-28",
+  "total_articles": 270,
+  "language_breakdown": {"korean": 129, "english": 74, "multilingual": 67},
+  "issues": [
+    {
+      "topic": "국산 신약 허가 확대와 개발 역량",
+      "domain": "drug",
+      "significance": "high",
+      "article_count": 1,
+      "avg_importance": 65,
+      "key_articles": [{"title": "CAR-T부터 비만치료제까지…국산 신약 4종 허가[K-바이오 성적표①]", "importance": 65, "url": "https://www.newsis.com/view/NISX20261224_0003923756"}],
+      "summary_kr": "2026년 국내 기업이 직접 개발해 허가받은 국산 신약은 CAR-T부터 비만 치료제까지 4종으로 집계됐다. 치료 영역의 다변화는 긍정적이나, 허가 이후 실제 처방·급여 접근성과 장기 안전성 및 임상적 유용성 확인이 성과의 관건이다.",
+      "summary_en": "Four domestically developed medicines, spanning CAR-T to obesity treatment, received approval in Korea in 2026. Post-approval uptake, reimbursement access, and evidence of long-term safety and clinical benefit will determine their impact."
+    },
+    {
+      "topic": "창고형 약국 확산과 약국 경쟁구도 변화",
+      "domain": "policy",
+      "significance": "medium",
+      "article_count": 1,
+      "avg_importance": 55,
+      "key_articles": [{"title": "창고형 약국 확산에 약국 시장 경쟁구도 변화…동네 약국 ‘긴장’", "importance": 55, "url": "https://www.joongboo.com/news/articleView.html?idxno=363746256"}],
+      "summary_kr": "창고형 약국 확산으로 경쟁 기준이 입지와 복약지도뿐 아니라 규모·상품 구성·가격·주차 편의로 넓어지고 있다. 가격 경쟁이 소비자 선택을 넓힐 수 있지만, 지역 약국의 접근성·상담 기능과 의약품 취급 및 광고 기준을 함께 살필 필요가 있다.",
+      "summary_en": "The growth of warehouse-style pharmacies is shifting competition toward store scale, product range, prices, and parking as well as location and counselling. Any market response should preserve access to professional advice and appropriate medicine-handling standards."
+    },
+    {
+      "topic": "의료대란 이후 병원 현장의 회복과 구조적 과제",
+      "domain": "clinical",
+      "significance": "medium",
+      "article_count": 1,
+      "avg_importance": 55,
+      "key_articles": [{"title": "[2026년 결산] 의료대란 상흔 추스르며 쉼 없이 달려온 1년(1)", "importance": 55, "url": "https://www.khanews.com/news/articleView.html?idxno=254722"}],
+      "summary_kr": "연말 결산 기사는 의료현장이 의료대란의 여파를 수습하는 가운데 인력 수급과 병원 경영의 어려움이 계속됐다고 짚는다. 지역·필수·공공의료 강화와 의료전달체계 개선이 현장 회복으로 이어지는지 지속적인 인력·운영 지표 확인이 필요하다.",
+      "summary_en": "A year-end review describes hospitals working through the effects of the healthcare crisis while staffing and financial pressures persist. Progress on regional, essential, and public care should be assessed against workforce and service-capacity indicators."
+    },
+    {
+      "topic": "한의약분업 미이행과 한약사 업무 범위 논쟁",
+      "domain": "policy",
+      "significance": "medium",
+      "article_count": 1,
+      "avg_importance": 65,
+      "key_articles": [{"title": "한약사 면허 만든 정부, 32년째 한의약분업 미이행…업무 제한 입법에 학생들 반발", "importance": 65, "url": "https://www.newsspirit.kr/news/articleView.html?idxno=33752"}],
+      "summary_kr": "한약사 제도 도입 후 한의약분업이 시행되지 않은 상황에서 업무 범위 제한 입법을 둘러싼 반발이 보도됐다. 직역 갈등의 해소와 환자 안전을 위해서는 처방·조제 책임, 교육·면허 범위, 현행 법령 간 정합성을 근거 중심으로 정리할 필요가 있다.",
+      "summary_en": "A report highlights opposition to proposed limits on herbal pharmacists amid the long-delayed implementation of Korean medicine separation of prescribing and dispensing. Clarifying scope, accountability, training, and legal consistency is important for patient safety and resolving professional disputes."
+    }
+  ],
+  "cross_language_issues": [
+    {"keyword": "허가", "kr_count": 6, "en_count": 2, "significance": "medium"},
+    {"keyword": "임상", "kr_count": 11, "en_count": 3, "significance": "medium"}
+  ],
+  "notable_absences": ["분석 준비 데이터의 주요 군집에는 국내 식약처/MFDS 규제기관 이슈가 포함되지 않음"],
+  "trend_shift": {"from_yesterday": [], "changes": ["이전 날짜의 심층 분석 자료를 확인할 수 없어 전일 대비 추세를 비교하지 않음"]},
+  "connections": ["국산 신약의 허가 이후 성과는 약국의 실제 접근성·복약지도 및 병원 현장의 지속 가능한 인력·진료 역량과 맞물림", "한의약분업과 한약사 업무범위 논쟁도 직역 경계와 환자 안전을 함께 다뤄야 하는 보건의료 거버넌스 과제임"],
+  "generated_at": "2026-12-28T07:30:00+09:00"
+}
