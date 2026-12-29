@@ -1,0 +1,552 @@
+{
+  "date": "2026-12-29",
+  "total": 373,
+  "version": 1,
+  "generated_at": "2026-12-29T06:30:37.251805+09:00",
+  "korean": {
+    "total": 194,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 25,
+      "의약단체": 12,
+      "의약관련정부기관": 17,
+      "의료현장": 25,
+      "약국·약사": 9,
+      "의료정책·인력": 25,
+      "전통의학": 6,
+      "감염·보건": 25
+    },
+    "top_articles": [
+      {
+        "title": "라파엘 홀딩스, 레미베타덱스 FDA 우선심사..PDUFA 내년 6월",
+        "source": "매일경제",
+        "importance": 70,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:매일경제+28 | 최신:7분+20 | 키워드+20 | 순위:100위+2",
+        "snippet": "FDA, 레미베타덱스 NDA 접수&#183;우선심사 지정 및 PDUFA 2027년 6월 28일 3상 1차 평가변수 미달, 병용군 분석 p값 0.046 제시 계속기업 불확실성&#183;NYSE 상장 유지 요건 리스크 상존 ...",
+        "published_time": "7분",
+        "modified_time": "",
+        "time": "7분",
+        "url": "https://www.mk.co.kr/news/stock/12244573"
+      },
+      {
+        "title": "백신 넘어 암&#183;희귀질환 치료제로…mRNA 신약 상용화 가시권",
+        "source": "데일리팜",
+        "importance": 66,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:9시간+15 | 키워드+25 | 순위:150위+2",
+        "snippet": "모더나가 메신저리보핵산(mRNA) 기술을 활용한 희귀 유전질환 치료제 개발에서 성과를 거뒀다. 체내에서 결핍된 단백질을 생성하도록 유도하는 방식으로 희귀 대사질환 치료제의 상용화 가능성을 높였다. 최근 개인 맞춤형 항암백신이 ...",
+        "published_time": "9시간",
+        "modified_time": "",
+        "time": "9시간",
+        "url": "https://www.dailypharm.com/user/news/346151"
+      },
+      {
+        "title": "처방전 기반 복약지도 지원 AI…DRxS, 베타 테스트 약국 100곳 모집",
+        "source": "약업닷컴",
+        "importance": 66,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:6시간+20 | 키워드+20 | 순위:51위+2",
+        "snippet": "내손안의약국의 처방전 기반 약사 업무 지원 서비스 ‘약사보조AI’ 이미지. &#169;DRxS처방 약물과 환자 특성을 바탕으로 복약지도에 필요한 정보를 자동으로 제시하는 약사 업무 지원 인공지능(AI) 서비스가 약국 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=17&amp;cat3=0&amp;nid=337166"
+      },
+      {
+        "title": "약사회, 위기가구 발굴 우수사례 시상…총상금 2400만원",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:5시간+20 | 키워드+10 | 순위:65위+2",
+        "snippet": "대한약사회가 약국 기반 위기가구 발굴사업의 참여를 확대하기 위해 총상금 2400만원 규모의 우수사례 시상에 나선다. 약사회는 전국 약사들의 활동을 격려하고 우수 사례를 확산하기 위해 2027년 3월 개최를 목표로 시상식을 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=425274"
+      },
+      {
+        "title": "[인터뷰] 말기암 환자 복약 부담 완화…약사 주도 '탈처방' 모델 개발",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:5시간+20 | 키워드+10 | 순위:67위+2",
+        "snippet": "적극적인 항암치료에서 완화의료로 전환되는 말기암 환자의 약물요법을 재평가하고, 불필요한 약물을 감량하거나 중단하는 약사 주도 탈처방 (deprescribing) 서비스 개발 연구가 추진된다. 박소미 분당서울대학교병원 종양 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=all&amp;nid=337156"
+      },
+      {
+        "title": "셀트리온, 혈액암 치료제 ‘트룩시마’ 日 허가…현지 항암제 포트폴리오 확대",
+        "source": "더바이오",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:더바이오+10 | 최신:5시간+20 | 키워드+20 | 순위:149위+2",
+        "snippet": "[더바이오 유수인 기자] 셀트리온은 일본 후생노동성(MHLW)으로부터 혈액암 치료제 ‘트룩시마(개발코드명 CT-P10, 성분 리툭시맙)’의 품목허가를 획득했다고 28일 밝혔다.이번 허가로 셀트리온은 일본에서 기존 고형암 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.thebionews.net/news/articleView.html?idxno=31824"
+      },
+      {
+        "title": "약가 인하, P-CAB 판도 변화, IPO시장 해빙... 새해 제약 관전 포인트 10",
+        "source": "히트뉴스",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:5시간+20 | 키워드+5 | 순위:161위+2",
+        "snippet": "2027년 제약바이오업계는 연초부터 시험대에 오른다. 1월 케이캡, 4월 HLB 간암 신약이 미국 허가의 갈림길에 서고, 4월에는 약 1만2000개 품목의 약값 조정이 시작된다. 안방에서는 비만약과 위식도역류질환 치료제 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82016"
+      },
+      {
+        "title": "이영신 KRPIA 부회장 &quot;혁신신약 접근성 확대의 변곡점&quot;",
+        "source": "메디파나 뉴스",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:9시간+15 | 키워드+10 | 순위:63위+2",
+        "snippet": "이영신 한국글로벌의약산업협회(KRPIA) 부회장이 2027년 정미년(丁未年) 새해를 맞아 혁신신약의 가치를 합리적으로 평가하고 환자의 치료 기회를 확대할 수 있는 제도적 환경 마련의 중요성을 강조했다. 이 부회장은 신년사를 ...",
+        "published_time": "9시간",
+        "modified_time": "",
+        "time": "9시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=425227"
+      },
+      {
+        "title": "약국서 발견한 복지 사각지대…약사회, 우수사례에 2400만원 시상",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:5시간+20 | 키워드+10 | 순위:64위+2",
+        "snippet": "대한약사회와 한국사회보장정보원이 함께 추진하는 약국 기반 위기가구 발굴사업은 약사가 복약상담 과정에서 환자의 경제적 어려움이나 건강 악화, 사회적 고립, 돌봄 공백 등 위기 징후를 발견하면 '복지위기 알림' 앱을 통해 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552227"
+      },
+      {
+        "title": "[2027 달라제는 세무&#183;노무] 약국 살림살이 이렇게 바뀐다",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:5시간+20 | 키워드+10 | 순위:53위+2",
+        "snippet": "약국 환산지수 109.4원…3일분 조제수가 7280원 2027년 약국 환산지수는 105.5원에서 109.4원으로 인상된다. 2026년 수가협상에서 타결된 3.7%의 인상률이 반영된 것으로 1월 1일부터 적용된다.",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552105"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        27
+      ],
+      [
+        "급여",
+        14
+      ],
+      [
+        "허가",
+        13
+      ],
+      [
+        "약가",
+        10
+      ],
+      [
+        "수출",
+        9
+      ],
+      [
+        "임상",
+        6
+      ],
+      [
+        "FDA",
+        6
+      ],
+      [
+        "특허",
+        6
+      ],
+      [
+        "항암",
+        5
+      ],
+      [
+        "심사",
+        4
+      ],
+      [
+        "GLP-1",
+        3
+      ],
+      [
+        "비만",
+        2
+      ],
+      [
+        "제네릭",
+        2
+      ],
+      [
+        "한약",
+        2
+      ],
+      [
+        "백신",
+        2
+      ],
+      [
+        "R&D",
+        2
+      ],
+      [
+        "GMP",
+        1
+      ],
+      [
+        "바이오시밀러",
+        1
+      ],
+      [
+        "식약처",
+        1
+      ],
+      [
+        "원료의약품",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "약업닷컴",
+        4
+      ],
+      [
+        "약사공론",
+        4
+      ],
+      [
+        "의학신문",
+        4
+      ],
+      [
+        "메디파나 뉴스",
+        3
+      ],
+      [
+        "데일리팜",
+        2
+      ],
+      [
+        "머니투데이",
+        2
+      ],
+      [
+        "히트뉴스",
+        2
+      ],
+      [
+        "폴리뉴스",
+        2
+      ],
+      [
+        "더바이오",
+        1
+      ],
+      [
+        "대한데일리",
+        1
+      ],
+      [
+        "financialpost",
+        1
+      ],
+      [
+        "뷰어스",
+        1
+      ],
+      [
+        "전자신문 on MSN",
+        1
+      ],
+      [
+        "비즈워치",
+        1
+      ],
+      [
+        "핀포인트뉴스",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 104,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 0,
+      "Traditional & Complementary Medicine": 4
+    },
+    "top_articles": [
+      {
+        "title": "Moderna/Recordati mRNA drug hits the mark in rare disease PA - pharmaphorum",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 12:17:13 GMT+5 | 키워드+30 | 순위:85위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXp1aGxzNlZucGJyenVhc2lvX0RRSjJrTVA1Z2VQNktWWG5iM1dUMXowelFMaUVld0k5SVNvSEJIR1ltVFN0bU9MNjVMcHhvYlVGMzlHdW1kZmNEcExhSnRiclBTMTQyS1J5Ymo2OT",
+        "published_time": "Mon, 28 Dec 2026 12:17:13 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 12:17:13 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXp1aGxzNlZucGJyenVhc2lvX0RRSjJrTVA1Z2VQNktWWG5iM1dUMXowelFMaUVld0k5SVNvSEJIR1ltVFN0bU9MNjVMcHhvYlVGMzlHdW1kZmNEcExhSnRiclBTMTQyS1J5Ymo2OTBqWE1jR1VzV1RoS3IxTW5NNGdKVjM4LThLclE?oc=5"
+      },
+      {
+        "title": "Japan’s year-end approvals: drugs for obesity, Sjögren’s, more - BioWorld News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 20:38:18 GMT+5 | 키워드+30 | 순위:87위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQQzAtcFlXcEtDaG00S2VyQV9PbVdoRE82T1F5Z2hQR3ZkckxKLS0yNjkwc0VubUljb1J5V0NtNlJkSkMtM0RhbGVGMVVTZWxtd0RIblRNeVcxZlVSUG1pRjFhdmJOMXFDU1o2SU9WTT",
+        "published_time": "Mon, 28 Dec 2026 20:38:18 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 20:38:18 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQzAtcFlXcEtDaG00S2VyQV9PbVdoRE82T1F5Z2hQR3ZkckxKLS0yNjkwc0VubUljb1J5V0NtNlJkSkMtM0RhbGVGMVVTZWxtd0RIblRNeVcxZlVSUG1pRjFhdmJOMXFDU1o2SU9WTTM1RC15Q2ZYczYyYmd6XzM5bVhkZjRINWNRVF8wTjNKbThUcDJLOFJvelI4RklldWc?oc=5"
+      },
+      {
+        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs - The Guardian",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 17:34:00 GMT+5 | 키워드+30 | 순위:88위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQRE10ekFCdkVmbXFYZE03bmh1dkRhbEk2eGR0TTg4VUdOcnZzWFNDVEY3WHQ2bTZYV2txaGRRN3lCOXMzbXZaYlJwTXZqRXcxa1licVZ1dkY3WmxjVE5QNU10SFpUcG9qdWhZRzdkNU",
+        "published_time": "Mon, 28 Dec 2026 17:34:00 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 17:34:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRE10ekFCdkVmbXFYZE03bmh1dkRhbEk2eGR0TTg4VUdOcnZzWFNDVEY3WHQ2bTZYV2txaGRRN3lCOXMzbXZaYlJwTXZqRXcxa1licVZ1dkY3WmxjVE5QNU10SFpUcG9qdWhZRzdkNU9BSjR0R0ZmMnZ3WThmX0R3OV9DR0RLcFNYSHl0V1A3SXp0U1p5em1qajg5WExfbkp0djV3?oc=5"
+      },
+      {
+        "title": "NHS in 2026: Drug Firsts and Faster Access to Treatment - Medscape",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 08:02:07 GMT+5 | 키워드+30 | 순위:89위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQbEFZb3BCLUZ2VjR3RDRkbjhsQWxGbk5uMTkwRGQ5QW8xM0NaVFdhdi13WXhWeEJHdTgwZlh3RkpuM2lWSEI2a0J2UnlYNzJOLXd4UFhEZml0TWUzRENQWXFFSENlOFlvM3FIVWNCeG",
+        "published_time": "Mon, 28 Dec 2026 08:02:07 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 08:02:07 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbEFZb3BCLUZ2VjR3RDRkbjhsQWxGbk5uMTkwRGQ5QW8xM0NaVFdhdi13WXhWeEJHdTgwZlh3RkpuM2lWSEI2a0J2UnlYNzJOLXd4UFhEZml0TWUzRENQWXFFSENlOFlvM3FIVWNCeGgyT1Jta3ZaalVvZ3EzazRhNEhJOG1ocTktV1pza0VZMUFzd3E1QklVamRUQnBuNTQ?oc=5"
+      },
+      {
+        "title": "Lundbeck epilepsy drug wins orphan status in Japan - MedWatch",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 10:21:23 GMT+5 | 키워드+30 | 순위:93위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5adVl2Qll1Z0ZBRG9DWTRTRmZVTzNMTkZzcXM3c25JUktfRjRZdFlaUkNjTEVzdFdTSlVTeU82UGFpVDJFR2NZczlEOFpkaE03RGhLM3FrMk1GSTlyRDdQUms5cWd6dDNVdVgyUGUzZw",
+        "published_time": "Mon, 28 Dec 2026 10:21:23 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 10:21:23 GMT",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5adVl2Qll1Z0ZBRG9DWTRTRmZVTzNMTkZzcXM3c25JUktfRjRZdFlaUkNjTEVzdFdTSlVTeU82UGFpVDJFR2NZczlEOFpkaE03RGhLM3FrMk1GSTlyRDdQUms5cWd6dDNVdVgyUGUzZw?oc=5"
+      },
+      {
+        "title": "Moderna Falls 7% Despite Positive Drug Trial Updates - www.timothysykes.com",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 14:35:00 GMT+5 | 키워드+30 | 순위:98위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9yZlc4eV9jRU9kOEd3LVJfTmdFRVMxYW9lX0NvenNpNEMxci1fNGdqdVJ1TXJZZWYwMWhyNnR3aXBnQ3F3OG4tZGxtY0JJeTJ1TEN5NTRLdEdLVGhzenppazYzWHVJSjl6OFZVWHpzX0",
+        "published_time": "Mon, 28 Dec 2026 14:35:00 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 14:35:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yZlc4eV9jRU9kOEd3LVJfTmdFRVMxYW9lX0NvenNpNEMxci1fNGdqdVJ1TXJZZWYwMWhyNnR3aXBnQ3F3OG4tZGxtY0JJeTJ1TEN5NTRLdEdLVGhzenppazYzWHVJSjl6OFZVWHpzX0l4X3dzYXc?oc=5"
+      },
+      {
+        "title": "Bayer to reopen UK cancer drug scheme after VAT change - Traders Union",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 14:41:44 GMT+5 | 키워드+30 | 순위:102위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWpuQzdBeEI3YXZYNThzVlIySHUyZEducmNXTWVMT2hQSnprTnlBeXNtdlV5MnVKOHVPQmx3M2YzdkdydzJDMWh0ZDFIdnlKVWFweWxicTlFclBSdWVBZkUyaXJIRDIzMUFjWXdPU0",
+        "published_time": "Mon, 28 Dec 2026 14:41:44 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 14:41:44 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWpuQzdBeEI3YXZYNThzVlIySHUyZEducmNXTWVMT2hQSnprTnlBeXNtdlV5MnVKOHVPQmx3M2YzdkdydzJDMWh0ZDFIdnlKVWFweWxicTlFclBSdWVBZkUyaXJIRDIzMUFjWXdPU0hPNHg4R2k1Um5QM3ZZR18wV2Z1Q3hfOEtpaEFiOHFR?oc=5"
+      },
+      {
+        "title": "GLP-1 Drugs Linked to New-Onset Muscle Disease - MedPage Today",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 19:13:42 GMT+5 | 키워드+30 | 순위:104위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9GZHF1SDVvcEJQTU9TUEo2cWMwMXZ3TndDbGNDUUJlM0tEdG00WjMxY3Rzc0s4RGx0Y1QyRkRDQ2E1eDM0NGFhem80STRqQTkyd09SOW9yRnRZVVhoWkhwVGcteFBQWDlxR0FrdEVzOA",
+        "published_time": "Mon, 28 Dec 2026 19:13:42 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 19:13:42 GMT",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GZHF1SDVvcEJQTU9TUEo2cWMwMXZ3TndDbGNDUUJlM0tEdG00WjMxY3Rzc0s4RGx0Y1QyRkRDQ2E1eDM0NGFhem80STRqQTkyd09SOW9yRnRZVVhoWkhwVGcteFBQWDlxR0FrdEVzOA?oc=5"
+      },
+      {
+        "title": "Rafael Holdings Announces FDA Acceptance for Filing and Granted Priority Review of New Drug Application for Remibetadex for the Treatment of Niemann-Pick Disease Type C - The Manila Times",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 12:12:34 GMT+5 | 키워드+30 | 순위:107위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3wJBVV95cUxORldCX1RJMGVXR3psVmZUQzRPdWpITDN2S18xamFydy1oQ2xlY25yNmExWG52YTJaazlOMFk0Z2xfdy1TVXJEZmFqbHJVOXRPeW9FMmVRWV9SLU9WTHBoN2FCbU1KSDItV1BDemxqWV",
+        "published_time": "Mon, 28 Dec 2026 12:12:34 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 12:12:34 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxORldCX1RJMGVXR3psVmZUQzRPdWpITDN2S18xamFydy1oQ2xlY25yNmExWG52YTJaazlOMFk0Z2xfdy1TVXJEZmFqbHJVOXRPeW9FMmVRWV9SLU9WTHBoN2FCbU1KSDItV1BDemxqWVBjUUQ0X2FTV3BSTTVITkQwQWZTMFVrb09nUzNyZ1hJck9hT0FXVmMwRkloU2plZDl6M3V1d0pmbGFrSzROSWZqOG9sSzdaSFpGSzcyRVZxUm1RSTVEbk82bUI5WFUtdk9PVGRJZHNkaTQ0R28xcnRCQjh5QmdkSWtUeWk0c2xjVEFiMFgyYUVpSWwtX2d3UDJEeWFKZVhwT3pjbzljZ0h0ck1nVUJKcHhWSGt1X3V1S2dzbGM0eEpiS3Y2ZXZ5VE8xZFR0SkxNcHAwQmZTZVJKNmZPMWxzXzZPSExDMy1BYkRST0ZHcDBDTEc5T3U0VUnSAeQCQVVfeXFMTkZtZWRLa09JcGE2US1ZZU9LYWpuWk8xSnlTRjRkMU5Dd25WUFpmUkllMkYwb1NQSUdGVktZSDBOSVZMZFVqVXB1SjAxa3JpQUNHYWRCbjRLS1l5S1F0eDY3OHhOQ0Y3cGRVSVFWZTlLOTJRUWg3TktLV0NQRldUMmhLaGRPa2dvXzdiaXlubm1SOE9IYWVHTzI2UWVoRkdMaEpkenNYXzRtREI2WHZ4ZWxFeUszWkJOckF4NmdlLVVuY20xN0MxTTVuWnZ3My1HY2xtT1lHV2lkSXJzeUROaEd2b3laY3paSFhqcVhqeF9ydm5aa1dhRVhNcThKdnJSb0kxV3pmRWozSU9QMVViOGlNcE5XeFJoSUZOci0xNmtxOUdrb0Y3N2c5ZC1ZZlFuV3RJLXAwOF9uMGJOOFdjTVlMSTJkQkhJMXdjSllCaEhFeExqTHJxNnptTWhQbnJqdzMxQl8?oc=5"
+      },
+      {
+        "title": "Bayer Resumes Free UK NHS Cancer Drug Scheme After £25m VAT U-Turn - The Daily Dazzling Dawn",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 16:09:59 GMT+5 | 키워드+30 | 순위:112위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDdQU2JUNzgtNWNLYUh4dzFQM0FvaXdad2l3dldEYVBrUmRTY091S3JReHhib3N1bGlwcEZGWU9uaWVOTkItRS16dWVTdFdXRjUwakRTSV9VbXlQMm5VUC0wMlVyQlRiNWVoc0p4U2",
+        "published_time": "Mon, 28 Dec 2026 16:09:59 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 16:09:59 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDdQU2JUNzgtNWNLYUh4dzFQM0FvaXdad2l3dldEYVBrUmRTY091S3JReHhib3N1bGlwcEZGWU9uaWVOTkItRS16dWVTdFdXRjUwakRTSV9VbXlQMm5VUC0wMlVyQlRiNWVoc0p4U25jVXlsTnpneTRzM1dxNGpZZFBldjJsVFM5dWt1UFowQnVTUWhFcVpuMnZBQi1FbmRDQTNvVFJR?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "GLP-1",
+        5
+      ],
+      [
+        "FDA",
+        3
+      ],
+      [
+        "manufacturing",
+        3
+      ],
+      [
+        "obesity",
+        2
+      ],
+      [
+        "clinical trial",
+        1
+      ],
+      [
+        "approval",
+        1
+      ],
+      [
+        "generic",
+        1
+      ],
+      [
+        "regulation",
+        1
+      ],
+      [
+        "pricing",
+        1
+      ],
+      [
+        "patent",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 75,
+    "languages": {
+      "French / 프랑스어": 8,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 9,
+      "Italian / 이탈리아어": 3,
+      "Portuguese / 포르투갈어": 0,
+      "Dutch / 네덜란드어": 3,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 1,
+      "Turkish / 터키어": 1,
+      "Russian / 러시아어": 10,
+      "Japanese / 일본어": 1,
+      "Chinese Simplified / 중국어": 5,
+      "Chinese Traditional / 대만": 2,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 2,
+      "Indonesian / 인도네시아어": 6,
+      "Hindi / 힌디어": 6,
+      "Arabic / 아랍어": 7,
+      "Hebrew / 히브리어": 1,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "売れなかった石鹸から、累計40,000件以上の薬事支援へ。元創薬研究者が生み出した「薬機法ライティング」の誕生秘話を公開 - ニコニコニュース",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 09:21:22 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE03cXhfY0RyNHZjLVN2d1FTN0hhSTQtTjRKQUVYM2NDYkNadjhnRjA3RGhmbkNiazN2cmFWZTVRYWlkV1dfZ052bGw4MmtUcFliVXNaZ1g3bldsTzREbDh6bER2Tkh5VHBYVjgyenB2aW",
+        "published_time": "Mon, 28 Dec 2026 09:21:22 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 09:21:22 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03cXhfY0RyNHZjLVN2d1FTN0hhSTQtTjRKQUVYM2NDYkNadjhnRjA3RGhmbkNiazN2cmFWZTVRYWlkV1dfZ052bGw4MmtUcFliVXNaZ1g3bldsTzREbDh6bER2Tkh5VHBYVjgyenB2aW91ZnlCeEE?oc=5"
+      },
+      {
+        "title": "Paracétamol : les premières boîtes du médicament fabriqué en France arriveront dans les pharmacies en juillet 2027 - Le Monde.fr",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 09:14:31 GMT+5 | 키워드+20 | 순위:9위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxOSGE5RmRkVDJ3czExQXhHNGYwYWxzU1dfNGt0ektnZUYwc3VSdkdNd3F5SmhtYVFJRXdfZkRhMFhCSlNwUkwydG54VENZdDdmSHBaYTFnMkF1a2YxY1BPOXdtT1d2emd2OGpoSUJoeH",
+        "published_time": "Mon, 28 Dec 2026 09:14:31 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 09:14:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSGE5RmRkVDJ3czExQXhHNGYwYWxzU1dfNGt0ektnZUYwc3VSdkdNd3F5SmhtYVFJRXdfZkRhMFhCSlNwUkwydG54VENZdDdmSHBaYTFnMkF1a2YxY1BPOXdtT1d2emd2OGpoSUJoeHBqaE9FNU5VSWU2b0h3V2xRZFJRR01kMG5WbXFYYWFEVjlHY3RDWDdEekpUajh3bml3NElkZjBQcV9PTGc5eU54RXlQQXo5RnpqaXg1U29rRHM3bl83ZlhYcGIzTmNTclZvS1FzVENILW01TlZSMnM0amJrVWVtVUVfSm5RdlNFdXhWRXlGMDlZWjVTbHRGdkRzYjRGd2d1LTFid0ZMeXc?oc=5"
+      },
+      {
+        "title": "2026年医保药品目录新增品种“医药保学面对面”（第九站山东济南-走进山东大学）活动在济南举行 - 中国网",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 08:14:05 GMT+5 | 키워드+20 | 순위:6위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wNE1OZWdvbTFFWUJmc19VOGJGclhoRENUWWswQUNHWi1ZV0ZWRDVQUjlHMEdsc216Vk9KTy1JYVg3TVNmOVlya3NwMnA5d1k5S0E4dlN5N3RkUHRJM0VKc3J0NFFjN1Y1?oc=5\" tar",
+        "published_time": "Mon, 28 Dec 2026 08:14:05 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 08:14:05 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wNE1OZWdvbTFFWUJmc19VOGJGclhoRENUWWswQUNHWi1ZV0ZWRDVQUjlHMEdsc216Vk9KTy1JYVg3TVNmOVlya3NwMnA5d1k5S0E4dlN5N3RkUHRJM0VKc3J0NFFjN1Y1?oc=5"
+      },
+      {
+        "title": "福元医药(601089):北京福元医药股份有限公司关于泊沙康唑口服混悬液获得药品注册证书 - 中财网",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 09:41:56 GMT+5 | 키워드+20 | 순위:9위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rcWJWUFlCSzNNdGZISTJzSHdFNkZvcjZ4REpXRnIyRjZOZjZ3MG5hSldvbWZOdjU2Tm80ZS1EcEd3NTZVb0dXZmdXSWdHM1p5SlFuYTJn?oc=5\" target=\"_blank\">福元医药(601089",
+        "published_time": "Mon, 28 Dec 2026 09:41:56 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 09:41:56 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rcWJWUFlCSzNNdGZISTJzSHdFNkZvcjZ4REpXRnIyRjZOZjZ3MG5hSldvbWZOdjU2Tm80ZS1EcEd3NTZVb0dXZmdXSWdHM1p5SlFuYTJn?oc=5"
+      },
+      {
+        "title": "Vietnam bertujuan untuk mengurangi ketergantungannya pada impor bahan baku farmasi. - Vietnam.vn",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 28 Dec 2026 12:12:27 GMT+5 | 키워드+20 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPbjlmbWwyeG9GbDRtX05pNTk5Wl82bkhmVk9uT2ZuRDVOOXRfX0ZseWoySWFuVmowaGNvcWZldUxXZTU4aUhBWnZfbF9QX2p1c081WnZZUU9Ja09hQ2xqSFZfR0I2WFYwbWxPVmJNLU",
+        "published_time": "Mon, 28 Dec 2026 12:12:27 GMT",
+        "modified_time": "",
+        "time": "Mon, 28 Dec 2026 12:12:27 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbjlmbWwyeG9GbDRtX05pNTk5Wl82bkhmVk9uT2ZuRDVOOXRfX0ZseWoySWFuVmowaGNvcWZldUxXZTU4aUhBWnZfbF9QX2p1c081WnZZUU9Ja09hQ2xqSFZfR0I2WFYwbWxPVmJNLU9qdUpPUXpJR0ZKSXh2cGRvWHBTS3hZT2JyUmFzYVJvNjRnZTh5?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}
