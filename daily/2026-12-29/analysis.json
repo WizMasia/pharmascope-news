@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "total_articles": 373,
-  "language_breakdown": {"korean": 194, "english": 110, "multilingual": 69},
+  "language_breakdown": {"korean": 194, "english": 104, "multilingual": 75},
   "issues": [
     {"topic":"레미베타덱스 FDA 우선심사 및 신약 허가·개발 동향","domain":"drug","significance":"high","article_count":22,"avg_importance":48,"key_articles":[{"title":"라파엘 홀딩스, 레미베타덱스 FDA 우선심사..PDUFA 내년 6월","importance":70,"url":"https://www.mk.co.kr/news/stock/12244573"},{"title":"백신 넘어 암·희귀질환 치료제로…mRNA 신약 상용화 가시권","importance":66,"url":"https://www.dailypharm.com/user/news/346151"}],"summary_kr":"라파엘 홀딩스의 레미베타덱스가 FDA 우선심사를 받았다는 국내 보도가 포착됐다. 별도로 mRNA 치료제 상용화 및 일본 허가 동향도 수집됐으나, 세부 적응증·심사 일정은 원문과 규제기관 자료 확인이 필요하다.","summary_en":"Coverage points to a priority FDA review for Rafael Holdings' remibetadex and broader mRNA and international approval developments; confirm details against primary sources."},
     {"topic":"약국의 복지 사각지대 발굴과 약사 역할","domain":"policy","significance":"medium","article_count":2,"avg_importance":53,"key_articles":[{"title":"약사회, 위기가구 발굴 우수사례 시상…총상금 2400만원","importance":56,"url":"https://www.medipana.com/news/articleView.html?idxno=425274"},{"title":"약국서 발견한 복지 사각지대…약사회, 우수사례에 2400만원 시상","importance":50,"url":"https://www.kpanews.co.kr/news/articleView.html?idxno=552227"}],"summary_kr":"약사회가 약국 기반 위기가구 발굴 사례를 시상했다. 지역사회 접점인 약국의 복지 연계 역할이 강조된 사례로, 실제 사업 확산 여부는 후속 운영자료가 필요하다.","summary_en":"Korean pharmacy-association coverage highlights pharmacies identifying vulnerable households and connecting them with support."},
