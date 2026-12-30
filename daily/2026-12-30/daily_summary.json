@@ -1,0 +1,552 @@
+{
+  "date": "2026-12-30",
+  "total": 402,
+  "version": 1,
+  "generated_at": "2026-12-30T06:30:37.327947+09:00",
+  "korean": {
+    "total": 204,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 25,
+      "의약단체": 25,
+      "의약관련정부기관": 14,
+      "의료현장": 24,
+      "약국·약사": 9,
+      "의료정책·인력": 25,
+      "전통의학": 9,
+      "감염·보건": 23
+    },
+    "top_articles": [
+      {
+        "title": "삼성바이오, 유럽 제약사 위탁생산 계약 1803억원 증액",
+        "source": "조선비즈",
+        "importance": 75,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:조선비즈+28 | 최신:3시간+20 | 키워드+25 | 순위:162위+2",
+        "snippet": "삼성바이오로직스 (1,467,000원 ▲ 3,000 0.2%) 는 유럽 소재 제약사와 체결한 의약품 위탁생산 (CMO) 계약 규모가 2738억원으로 늘었다고 29일 공시했다. 지난 10월 2일 최초 계약 체결 당시 ...",
+        "published_time": "3시간",
+        "modified_time": "",
+        "time": "3시간",
+        "url": "https://biz.chosun.com/science-chosun/bio/2026/12/29/PWFU73SEBZGHVAQ2V4WRIGLQYE/"
+      },
+      {
+        "title": "한약사회 &quot;공동이용탕전실, 누가&#183;얼마나 조제하느냐 빠져&quot;",
+        "source": "데일리팜",
+        "importance": 61,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:11시간+15 | 키워드+20 | 순위:52위+2",
+        "snippet": "보건복지부가 28일 발표한 공동이용탕전실 제도개선 방안과 관련해 한약사단체가 직접 조제 보장과 조제 업무량에 따른 인력기준 마련을 촉구했다. 대한한약사회(회장 임채윤)는 '약침제 인증 의무화, 조제한약 품질관리 강화 및 공동이용탕전실의 법적 근거 마련 등 한약의 안전성을 높이려는 정책 방향에 공감한다'면서 '다만 한약의 안전성을 확보하기 위한 가장 기본적인",
+        "published_time": "11시간",
+        "modified_time": "",
+        "time": "11시간",
+        "url": "https://www.dailypharm.com/user/news/346231"
+      },
+      {
+        "title": "히트뉴스 기자들이 골랐습니다, 2026년 엄지척 의약품 8選",
+        "source": "히트뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:5시간+20 | 키워드+10 | 순위:156위+2",
+        "snippet": "한 해 동안 제약바이오산업 현장을 취재하며 기자들의 뇌리에 남은 의약품은 무엇일까. 새로운 시장을 개척하거나 매출 신기록을 세운 약제부터 사회적 논쟁의 중심에 섰던 약제, 허가와 급여, 특허를 둘러싼 치열한 경쟁 속에서 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82086"
+      },
+      {
+        "title": "처방전 기반 복약지도 지원 AI…DRxS, 베타 테스트 약국 100곳 모집",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:1일+10 | 키워드+20 | 순위:49위+2",
+        "snippet": "내손안의약국의 처방전 기반 약사 업무 지원 서비스 ‘약사보조AI’ 이미지. &#169;DRxS처방 약물과 환자 특성을 바탕으로 복약지도에 필요한 정보를 자동으로 제시하는 약사 업무 지원 인공지능(AI) 서비스가 약국 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=17&amp;cat3=0&amp;nid=337166"
+      },
+      {
+        "title": "키트루다 피하주사, 내년 1월부터 건강보험 급여 적용",
+        "source": "헬스조선",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:헬스조선+28 | 최신:11시간+15 | 키워드+10 | 순위:148위+2",
+        "snippet": "한국MSD 면역항암제 '키트루다 피하주사(성분명 펨브롤리주맙)'가 내년 1월 1일부터 13개 암종 19개 적응증에서 건강보험 급여를 적용받는다. 기존 정맥주사(IV) 제형과 동일한 급여 기준이 적용된다. 급여 대상에는 전이성 ...",
+        "published_time": "11시간",
+        "modified_time": "",
+        "time": "11시간",
+        "url": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122900977.html"
+      },
+      {
+        "title": "이원택 약사, 대한약사회에 발전성금 기탁",
+        "source": "팜뉴스",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:팜뉴스+10 | 최신:5시간+20 | 키워드+20 | 순위:144위+2",
+        "snippet": "[팜뉴스=김응민 기자] 대한약사회(회장 권영희)는 지난 29일 경기지부 시흥시분회 소속 이원택 약사가 약사발전성금 300만원을 기탁했다고 30일 밝혔다. 이번 기탁은 경기 시흥 지역에서 약국을 운영하는 회원의 자발적 참여로 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.pharmnews.com/news/articleView.html?idxno=309365"
+      },
+      {
+        "title": "이원택 약사, 대한약사회에 발전성금 300만원 기탁",
+        "source": "kmpnews.co.kr",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:kmpnews.co.kr+10 | 최신:5시간+20 | 키워드+20 | 순위:145위+2",
+        "snippet": "대한약사회(회장 권영희)는 29일, 경기지부 시흥시분회 소속 이원택 약사가 약사발전성금 300만원을 기탁했다고 밝혔다.이원택 약사는 “지금은 우리 세대는 물론 미래 약사들에게도 약국의 생존과 직결된 매우 중요한 시기라고 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.kmpnews.co.kr/news/articleView.html?idxno=74824"
+      },
+      {
+        "title": "경기도 분회장들, 약정원 데이터 사업 입찰 의혹 대한약사회 감사단에 특별감사 요청",
+        "source": "kmpnews.co.kr",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:kmpnews.co.kr+10 | 최신:4시간+20 | 키워드+20 | 순위:146위+2",
+        "snippet": "경기도 지역 시&#183;군 분회장들이 약학정보원(이하 약정원) 처방&#183;조제 데이터 사업 입찰을 둘러싼 의혹과 관련해 대한약사회 감사단에 감사를 공식 요청했다.경기도 분회장들은 대한약사회 감사단에 '특별감사 요청서'를 제출하고, 대한약사회 정관 제16조와 제33조 제1항에 따른 수시감사를 실시해 달라고 밝혔다. 정관 제33조 제1항은 감사를 정기감사",
+        "published_time": "4시간",
+        "modified_time": "",
+        "time": "4시간",
+        "url": "https://www.kmpnews.co.kr/news/articleView.html?idxno=74817"
+      },
+      {
+        "title": "의사&#183;간호사&#183;약사 업무 범위 갈등 푼다…복지부 조정기구 출범",
+        "source": "쿠키뉴스 on MSN",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:쿠키뉴스 on MSN+10 | 최신:6시간+20 | 키워드+20 | 순위:139위+2",
+        "snippet": "의사와 간호사, 약사 등 보건의료 직역 간 업무 범위를 둘러싼 갈등을 조정할 공식 논의기구가 출범했다. 의료계와 환자&#183;시민단체, 정부가 함께 업무 범위와 협업 방안을 논의한다. 보건복지부는 29일 서울 강남구 섬유센터에서 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%98%EC%82%AC-%EA%B0%84%ED%98%B8%EC%82%AC-%EC%95%BD%EC%82%AC-%EC%97%85%EB%AC%B4-%EB%B2%94%EC%9C%84-%EA%B0%88%EB%93%B1-%ED%91%BC%EB%8B%A4-%EB%B3%B5%EC%A7%80%EB%B6%80-%EC%A1%B0%EC%A0%95%EA%B8%B0%EA%B5%AC-%EC%B6%9C%EB%B2%94/ar-AA2kw0ca?ocid=BingNewsVerp"
+      },
+      {
+        "title": "대한한약사회 “공동이용탕전실 한약사 1명 이하 82.9%…적정 인력기준 마련해야”",
+        "source": "로이슈",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:로이슈+10 | 최신:4시간+20 | 키워드+20 | 순위:50위+2",
+        "snippet": "대한한약사회는 보건복지부가 지난 28일 발표한 ‘공동이용탕전실 제도개선 방안’과 관련해 한약사의 직접 조제 보장과 업무량에 따른 인력 배치 기준 마련을 촉구했다.한약사회는 약침제 인증 의무화와 조제한약 품질관리 강화 등 정책 방향에는 공감하면서도 조제 주체와 인력 운영에 관한 구체적인 ...",
+        "published_time": "4시간",
+        "modified_time": "",
+        "time": "4시간",
+        "url": "https://www.lawissue.co.kr/view.php?ud=202612291022502181f34b3b3f63_12"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        23
+      ],
+      [
+        "급여",
+        18
+      ],
+      [
+        "한약",
+        14
+      ],
+      [
+        "임상",
+        13
+      ],
+      [
+        "허가",
+        9
+      ],
+      [
+        "약가",
+        8
+      ],
+      [
+        "FDA",
+        8
+      ],
+      [
+        "비만",
+        6
+      ],
+      [
+        "심사",
+        4
+      ],
+      [
+        "수출",
+        3
+      ],
+      [
+        "바이오시밀러",
+        2
+      ],
+      [
+        "항암",
+        2
+      ],
+      [
+        "특허",
+        2
+      ],
+      [
+        "CDMO",
+        2
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "GMP",
+        1
+      ],
+      [
+        "제네릭",
+        1
+      ],
+      [
+        "식약처",
+        1
+      ],
+      [
+        "백신",
+        1
+      ],
+      [
+        "R&D",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "의학신문",
+        4
+      ],
+      [
+        "약사공론",
+        4
+      ],
+      [
+        "뉴스더보이스헬스케어",
+        3
+      ],
+      [
+        "데일리팜",
+        3
+      ],
+      [
+        "medicaldaily.co.kr",
+        3
+      ],
+      [
+        "재경일보",
+        2
+      ],
+      [
+        "뷰어스",
+        2
+      ],
+      [
+        "약업닷컴",
+        2
+      ],
+      [
+        "청년의사",
+        2
+      ],
+      [
+        "폴리뉴스",
+        2
+      ],
+      [
+        "팜뉴스",
+        2
+      ],
+      [
+        "kmpnews.co.kr",
+        2
+      ],
+      [
+        "메디파나 뉴스",
+        2
+      ],
+      [
+        "데일리메디",
+        2
+      ],
+      [
+        "국제뉴스",
+        2
+      ]
+    ]
+  },
+  "english": {
+    "total": 114,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 10,
+      "Traditional & Complementary Medicine": 4
+    },
+    "top_articles": [
+      {
+        "title": "Why rival cell therapy firms are building shared infrastructure - Drug Discovery News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 14:07:19 GMT+5 | 키워드+30 | 순위:234위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzdjLS1MQWZDWlNieEMtM3hyc2w0eUVwbnl6azV2LXpCeDNiLTVuMzBEeEZWTmdvdW5PWl9xdDJMZElfODRmb0ZyeHB0emZoUFBlZGtpYURfUTUwaTZtSmJCaEpFcUloWmNEazFLN1",
+        "published_time": "Tue, 29 Dec 2026 14:07:19 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 14:07:19 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzdjLS1MQWZDWlNieEMtM3hyc2w0eUVwbnl6azV2LXpCeDNiLTVuMzBEeEZWTmdvdW5PWl9xdDJMZElfODRmb0ZyeHB0emZoUFBlZGtpYURfUTUwaTZtSmJCaEpFcUloWmNEazFLN1Q5MmhvZXk5OEJGYi11VWl5UllvaEM2NHRWWjEtY0R0eTRRbGU3STUtdGxmQVl6MHpKZDh0eVpR?oc=5"
+      },
+      {
+        "title": "Japan’s year-end approvals: drugs for obesity, Sjögren’s, more - BioWorld News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 17:00:00 GMT+5 | 키워드+30 | 순위:236위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW9OMFFob0RpRG5ZRDFuX1FjZVpmM3pJSkdzOGFtemJYNWZPeW1COEFmUWlNYnhCN3VDdWFvLWtZYnV6NUVESUVTMDRrUlhkOWQ2QmJYUjdnWHEtc3BkVGtMZU1JdlR3M2hiSFNuOV",
+        "published_time": "Tue, 29 Dec 2026 17:00:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 17:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW9OMFFob0RpRG5ZRDFuX1FjZVpmM3pJSkdzOGFtemJYNWZPeW1COEFmUWlNYnhCN3VDdWFvLWtZYnV6NUVESUVTMDRrUlhkOWQ2QmJYUjdnWHEtc3BkVGtMZU1JdlR3M2hiSFNuOVJWY3lidEY2RThubDdBZ1JTclVCLVJjLUY2MHlERzNoS0dUOERwNW84MURUc3AtOUk?oc=5"
+      },
+      {
+        "title": "SynAct says dengue drug shows promise in phase 2 - pharmaphorum",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 13:24:00 GMT+5 | 키워드+30 | 순위:240위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOMURKQ2tCd0tZdEIxV0NZSm5zeUdaTDNyU0hsS2U0Q0toZXA2V1hTeDk0UUc4U3Y5b3N6QlNoRl9rLUI4c1cwOUdtc3puMFRXZy1TNng3OEFtXzlYQ01wbHFnX0JjVGpPX2trRWVWOT",
+        "published_time": "Tue, 29 Dec 2026 13:24:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 13:24:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMURKQ2tCd0tZdEIxV0NZSm5zeUdaTDNyU0hsS2U0Q0toZXA2V1hTeDk0UUc4U3Y5b3N6QlNoRl9rLUI4c1cwOUdtc3puMFRXZy1TNng3OEFtXzlYQ01wbHFnX0JjVGpPX2trRWVWOTJhUmFvM01tZUpXWXdrS0pPaA?oc=5"
+      },
+      {
+        "title": "Women’s Health: Most-Read Stories of 2026 - Drug Topics",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 16:09:25 GMT+5 | 키워드+30 | 순위:241위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE83bjF4akVrVXY5M1hIaXA4M2pxOWVKZGZGdWNaYTU4UkVHLWI1Vkg2OWdCamJHT2t3QmJSLW5pU3lNU3pWbHVZRjlCNm4zeGt4MkJfZFBBTWo3dTlQQmJKak5BakZmbGhHRk9jNm44T1",
+        "published_time": "Tue, 29 Dec 2026 16:09:25 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 16:09:25 GMT",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83bjF4akVrVXY5M1hIaXA4M2pxOWVKZGZGdWNaYTU4UkVHLWI1Vkg2OWdCamJHT2t3QmJSLW5pU3lNU3pWbHVZRjlCNm4zeGt4MkJfZFBBTWo3dTlQQmJKak5BakZmbGhHRk9jNm44T1AtZjNZckFyR1dyN18?oc=5"
+      },
+      {
+        "title": "How can Hong Kong’s new drug regulator accelerate innovation? - chinadailyhk",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 09:21:43 GMT+5 | 키워드+30 | 순위:242위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BS3o5Z0xnQWNEUWQwRXRobjM2Y1VxTHo5akZNd0YwUzNxVzgyb2RZdkdvakoyUG9CS1RSY3NMYU5ZVkF1SDR0amN0OHNxTWxYQVBXd0p2QnM?oc=5\" target=\"_blank\">How can ",
+        "published_time": "Tue, 29 Dec 2026 09:21:43 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 09:21:43 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BS3o5Z0xnQWNEUWQwRXRobjM2Y1VxTHo5akZNd0YwUzNxVzgyb2RZdkdvakoyUG9CS1RSY3NMYU5ZVkF1SDR0amN0OHNxTWxYQVBXd0p2QnM?oc=5"
+      },
+      {
+        "title": "Genmab prepares to start in-house drug production at former Pfizer plant in US - MedWatch",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 13:02:00 GMT+5 | 키워드+30 | 순위:243위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE93TVpHMS1zYnNiZUVtS0M1SEZxdVl2OXNzSDU5czl0alJ2ZlE3RE5FbHJvdkx0VXdMVmhCUEFUdl8xZjFXSXNpckNlMTBuRUd5SzRMSVRQenM2UThlWjZmMTJmcU1FQUlPWGtVeVNPZw",
+        "published_time": "Tue, 29 Dec 2026 13:02:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 13:02:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93TVpHMS1zYnNiZUVtS0M1SEZxdVl2OXNzSDU5czl0alJ2ZlE3RE5FbHJvdkx0VXdMVmhCUEFUdl8xZjFXSXNpckNlMTBuRUd5SzRMSVRQenM2UThlWjZmMTJmcU1FQUlPWGtVeVNPZw?oc=5"
+      },
+      {
+        "title": "Therapeutics Co. Revives Cancer Drug Program With a New Combination Strategy - Streetwise Reports",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 10:07:01 GMT+5 | 키워드+30 | 순위:245위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQY25vRmVpVld5MUNscUNYbTJxVHozeG9UUVN4WWtGUHpfcGczY2NiTzc0Wkx4d2hIei13eTdKN2pmUGRsRlNjSVlZNXE4VC1sQ2hlbTMxOWljRXJXZUwwZFpCR1Vod015bVZkU3pXZX",
+        "published_time": "Tue, 29 Dec 2026 10:07:01 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 10:07:01 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY25vRmVpVld5MUNscUNYbTJxVHozeG9UUVN4WWtGUHpfcGczY2NiTzc0Wkx4d2hIei13eTdKN2pmUGRsRlNjSVlZNXE4VC1sQ2hlbTMxOWljRXJXZUwwZFpCR1Vod015bVZkU3pXZXBJSnJTbGpiUGJHZHE1bktNUnAtMWQtOHpHdl9aTGRIZTU3YmZodFZ5QWRiZzFaRmdXM0NBandSR2xXLVEyZnpucGN0YXJNVTJGRmNrcGhZMGNTa1RpdE1ucTdrYXVxQQ?oc=5"
+      },
+      {
+        "title": "Compass Pathways wins FDA acceptance for psychedelic depression drug and secures priority review - Indian Pharma Post",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 08:36:26 GMT+5 | 키워드+30 | 순위:248위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRkRuS25UR0lGdjhhRzBvT2FtTmZKbmxrRElsUklHMHRLNDlTdEltUFZuUnZRWnJYQm9GZy1LaHdZV05ic3F3dTljdFYxVlFjanFIZ0VZdDNoLWtNa2FCZFY0VjVFTGU1WnY4Q09sN1",
+        "published_time": "Tue, 29 Dec 2026 08:36:26 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 08:36:26 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRkRuS25UR0lGdjhhRzBvT2FtTmZKbmxrRElsUklHMHRLNDlTdEltUFZuUnZRWnJYQm9GZy1LaHdZV05ic3F3dTljdFYxVlFjanFIZ0VZdDNoLWtNa2FCZFY0VjVFTGU1WnY4Q09sN1BIQ0VSZ1Y0ZHNtcmtaaTF3SnUxOERNOW5MMzZZVlZ2NVg5enJlSXlLUDZBM2hKVS12ZDVIdXoyM1RRUFI0ZmR2cGpjbmU3akJxRnNrcEtFM3pXbHdvUm5ud05IWGFtZEtGMlJIT19XZmNiXzJhazFv0gHmAUFVX3lxTE9DMEJYRWowRGdSd3ZrZV9ZMVZKbTdvbWNPSFR3bFB1OUlOQ05YVEhMRUdOT09aMmctWkExTGF5RENjSDNPOEdfV2oweVBRQmh0dXh1SDRTODRvaXZJZDdTT0M4eU10ZVFidzV1RW94WlFKbDl6MnBGZHJic2c0NGZibGxobzRyWFBsVGZQYUY1UWVtb080ZTBPS2NmV1ZrWVlfRjg5aVpTdHY5RTB1dUJPSjZLXzd6MTZKR1NpbThwN05wczJfb05oOHNTVmRHSTJlcExxUHhLMEJpRDZfNEU2OUlzMmVB?oc=5"
+      },
+      {
+        "title": "South Korea’s Dong-A ST Receives Regulatory Approval for Triple-Combination Diabetes Drug 'Suganova' - BigGo Finance",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 08:15:00 GMT+5 | 키워드+30 | 순위:249위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9sa0lrSlVBTnNPdEpMVzlIQVZYc1lpQWFBeFBTUVdrdTFJcnFQNkNzMnhxaFJFdDFoUjhINWNjNHMtaFhvQk9VWFBOdGtIczN4X2FzZFFNbWlWbnhYVnN4cVB5VDZjQWFrQXF1eUVIQU",
+        "published_time": "Tue, 29 Dec 2026 08:15:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 08:15:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sa0lrSlVBTnNPdEpMVzlIQVZYc1lpQWFBeFBTUVdrdTFJcnFQNkNzMnhxaFJFdDFoUjhINWNjNHMtaFhvQk9VWFBOdGtIczN4X2FzZFFNbWlWbnhYVnN4cVB5VDZjQWFrQXF1eUVIQU13VE5MLVE?oc=5"
+      },
+      {
+        "title": "Time taken for drugs to be approved 'too long', HSE CCO says - RTE.ie",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 10:06:55 GMT+5 | 키워드+30 | 순위:252위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFA1cV94VUZPWE1FcFV3b3JGbTNzeENvSkhnZ1lIckpOSFpmOGloZk81elNGbkM3aUh0MG9fdXFDRW5uRDVvQUYtTTYwMHBLM05fTGl5MzRIX2R2RnJCXy1FV0hMRXdsaWZ6Y0dj?oc=5\"",
+        "published_time": "Tue, 29 Dec 2026 10:06:55 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 10:06:55 GMT",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1cV94VUZPWE1FcFV3b3JGbTNzeENvSkhnZ1lIckpOSFpmOGloZk81elNGbkM3aUh0MG9fdXFDRW5uRDVvQUYtTTYwMHBLM05fTGl5MzRIX2R2RnJCXy1FV0hMRXdsaWZ6Y0dj?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        11
+      ],
+      [
+        "approval",
+        11
+      ],
+      [
+        "obesity",
+        5
+      ],
+      [
+        "manufacturing",
+        2
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "biosimilar",
+        1
+      ],
+      [
+        "generic",
+        1
+      ],
+      [
+        "inspection",
+        1
+      ],
+      [
+        "recall",
+        1
+      ],
+      [
+        "safety",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 84,
+    "languages": {
+      "French / 프랑스어": 5,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 0,
+      "Portuguese / 포르투갈어": 10,
+      "Dutch / 네덜란드어": 4,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 2,
+      "Turkish / 터키어": 1,
+      "Russian / 러시아어": 8,
+      "Japanese / 일본어": 0,
+      "Chinese Simplified / 중국어": 9,
+      "Chinese Traditional / 대만": 0,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 6,
+      "Indonesian / 인도네시아어": 3,
+      "Hindi / 힌디어": 10,
+      "Arabic / 아랍어": 4,
+      "Hebrew / 히브리어": 2,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "Le marché pharmaceutique a atteint 8,8 milliards de dollars, créant ainsi une opportunité exceptionnelle pour les médicaments produits localement. - Vietnam.vn",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 12:38:23 GMT+5 | 키워드+20 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOQklTUWtRYmY2OG5YTnM3MTVCb0hrSW9mb2ctQXRwY0laSXM1UGJ5d2RUMmRDZW9KVUJxVkZQTHlmLUlMV2prVktZVExTNlFXM2kxbXdyNVRqTzNqaWdCVmlyOGRqcDRtN2VOX2ktYk",
+        "published_time": "Tue, 29 Dec 2026 12:38:23 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 12:38:23 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQklTUWtRYmY2OG5YTnM3MTVCb0hrSW9mb2ctQXRwY0laSXM1UGJ5d2RUMmRDZW9KVUJxVkZQTHlmLUlMV2prVktZVExTNlFXM2kxbXdyNVRqTzNqaWdCVmlyOGRqcDRtN2VOX2ktYkEyT1p4eDBlVkQxdERWMnZYeFQ3bmdSSlBleF9CS0xjdzZDNVpR?oc=5"
+      },
+      {
+        "title": "Painel S.A.: Indústria farmacêutica renova combate a canetas de farmácia de manipulação em 2027 - Folha de S.Paulo",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 19:51:00 GMT+5 | 키워드+25 | 순위:13위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbXIwdmw1UUwycm01UHpIZlJXOURnVzRWcXNrcUQ2NFl0UjR2Y010ZWtoMmtsRHVSSUNYZXdRUUtlUER4RTRla1ctUDRTNGoyRU5QN3JqZjZRanJFSnRTZWI5T1hjQUc1ZFpFUXZ4SG",
+        "published_time": "Tue, 29 Dec 2026 19:51:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 19:51:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbXIwdmw1UUwycm01UHpIZlJXOURnVzRWcXNrcUQ2NFl0UjR2Y010ZWtoMmtsRHVSSUNYZXdRUUtlUER4RTRla1ctUDRTNGoyRU5QN3JqZjZRanJFSnRTZWI5T1hjQUc1ZFpFUXZ4SGNHSWR3OHRiNEREaFlURFZ2RmJ4VnZDWURJOEhfRWF3Q1E2WFFXcTUtM2ZFdTRJcFBDSUVFVFl0bWVldXdNZW81NlFmbWtncWVtYVNUaG9jOFIyc0tpcmw4dGIxbm1EVzM0amRoWWoza1RMVm8?oc=5"
+      },
+      {
+        "title": "上海医药集团股份有限公司（02607.HK）玛巴洛沙韦片获药品注册证书-证券之星 - 证券之星",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 10:42:22 GMT+5 | 키워드+20 | 순위:10위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yYUJUT2dRc2Vadm1HdEZTaWpnU2FUaDZtaDEzbjJHQllYUFBNWFVSVEs0VGNncXh5MkZlNXZfVUhrTHZZV0dWcS03WVZhV2JVUUtpSmo0RHhKVENETXc?oc=5\" target=\"_blank\">",
+        "published_time": "Tue, 29 Dec 2026 10:42:22 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 10:42:22 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yYUJUT2dRc2Vadm1HdEZTaWpnU2FUaDZtaDEzbjJHQllYUFBNWFVSVEs0VGNncXh5MkZlNXZfVUhrTHZZV0dWcS03WVZhV2JVUUtpSmo0RHhKVENETXc?oc=5"
+      },
+      {
+        "title": "标准筑基 品牌领航 ——第七届中国中药品牌建设大会暨中医药品牌集群年会在京召开 - 中华网",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 10:19:48 GMT+5 | 키워드+25 | 순위:15위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iUEYzalYyd0ZaMGh1c2NJSnNkX3FpUlE0VjVkeGhFRk5xejhXaWR5R01GXzR3OHRFS1NqM0xjcDlSa2p4SkhIejdJY2tUQWJOZFdWbExjR1poUDJ0N0E?oc=5\" target=\"_blank\">",
+        "published_time": "Tue, 29 Dec 2026 10:19:48 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 10:19:48 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iUEYzalYyd0ZaMGh1c2NJSnNkX3FpUlE0VjVkeGhFRk5xejhXaWR5R01GXzR3OHRFS1NqM0xjcDlSa2p4SkhIejdJY2tUQWJOZFdWbExjR1poUDJ0N0E?oc=5"
+      },
+      {
+        "title": "กรมการแพทย์แผนไทยฯ ชวนเลือกซื้อ 4 กลุ่มผลิตภัณฑ์สมุนไพรไทยจัดกระเช้าปีใหม่ 2570 เพื่อสุขภาพทุกวัย พร้อมกระจายรายได้สู่เกษตรกรและชุมชน - กรมประชาสัมพันธ์",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 29 Dec 2026 08:10:45 GMT+5 | 키워드+20 | 순위:9위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1BVHJVTmRRaDZSV09iMlBaWVBOOVduc1B6a1FTQWk2ekFkb2pwLWhsdjVENHhxUmRUUHloa2Y5T2xmd2lPQ1pxY05LVkdtT09wRW82Mk5EWHlMSkEybWZhTWVVSEJwV2lNczhUV1hQal",
+        "published_time": "Tue, 29 Dec 2026 08:10:45 GMT",
+        "modified_time": "",
+        "time": "Tue, 29 Dec 2026 08:10:45 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BVHJVTmRRaDZSV09iMlBaWVBOOVduc1B6a1FTQWk2ekFkb2pwLWhsdjVENHhxUmRUUHloa2Y5T2xmd2lPQ1pxY05LVkdtT09wRW82Mk5EWHlMSkEybWZhTWVVSEJwV2lNczhUV1hQaldpWldUSHc?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}

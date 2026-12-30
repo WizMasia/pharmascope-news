@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-18",
+  "total": 414,
+  "version": 1,
+  "generated_at": "2026-12-18T06:31:08.742636+09:00",
+  "korean": {
+    "total": 184,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 25,
+      "의약단체": 25,
+      "의약관련정부기관": 23,
+      "의료현장": 19,
+      "약국·약사": 3,
+      "의료정책·인력": 7,
+      "전통의학": 7,
+      "감염·보건": 25
+    },
+    "top_articles": [
+      {
+        "title": "삼성바이오로직스, 亞 제약사 위탁생산 계약 795억원 증액",
+        "source": "조선비즈",
+        "importance": 70,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:조선비즈+28 | 최신:8시간+15 | 키워드+25 | 순위:154위+2",
+        "snippet": "삼성바이오로직스는 지난 16일 아시아 소재 제약사와 맺은 의약품 위탁생산 계약금액이 기존 약 1191억원에서 약 1986억원으로 변경됐다고 정정 공시했다. 계약금액은 기존 8892만달러에서 1억4823만달러로 늘었다.",
+        "published_time": "8시간",
+        "modified_time": "",
+        "time": "8시간",
+        "url": "https://biz.chosun.com/science-chosun/bio/2026/12/17/YQ45OFPIMJHPFHKSENQ7FOBUA4/"
+      },
+      {
+        "title": "[기자평] 약가제도 개편, 사후평가 미리 준비해야",
+        "source": "데일리팜",
+        "importance": 66,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+20 | 순위:151위+2",
+        "snippet": "“건강보험 재정에 미치는 영향 외에 제약회사의 연구개발 투자에 미치는 영향 등 여러 측면에서 분석하는 연구가 추가로 수행될 필요가 있겠다.” 지난 2016년 건강보험심사평가원이 발간한 ‘약가일괄인하 정책 관련 의약품 처방행태 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.dailypharm.com/user/news/345879"
+      },
+      {
+        "title": "새해 첫 글로벌 무대 오르는 K제약바이오…JP모건서 승부",
+        "source": "약사공론",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:5시간+20 | 키워드+20 | 순위:143위+2",
+        "snippet": "국내 제약&#183;바이오 기업들이 새해 초 미국에서 열리는 글로벌 헬스케어 업계의 주요 행사에 집결한다. 삼성바이오로직스와 셀트리온 등 국내 5개 기업은 공식 발표 무대에서 사업 전략과 주요 성과를 소개하고, 다수의 바이오텍도 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551672"
+      },
+      {
+        "title": "한의약, 중동서 뜬다…&quot;UAE, 한의사 면허 첫 발급&quot;",
+        "source": "NEWSIS on MSN",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:NEWSIS on MSN+28 | 최신:6시간+20 | 키워드+10 | 순위:40위+2",
+        "snippet": "아랍에미리트(UAE)에서 처음으로 한국 한의사에게 현지 면허가 발급됐다. 한국한의약진흥원은 UAE를 거점으로 한의약의 중동 지역 진출을 지원할 계획이다. 17일 한국한의약진흥원에 따르면 최근 자생한방병원 소속 한의사가 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.msn.com/ko-kr/news/national/%ED%95%9C%EC%9D%98%EC%95%BD-%EC%A4%91%EB%8F%99%EC%84%9C-%EB%9C%AC%EB%8B%A4-uae-%ED%95%9C%EC%9D%98%EC%82%AC-%EB%A9%B4%ED%97%88-%EC%B2%AB-%EB%B0%9C%EA%B8%89/ar-AA2jIwuf?ocid=BingNewsVerp"
+      },
+      {
+        "title": "건보공단, 약가협상체계 국제표준 인증 16년 연속 유지",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:1일+10 | 키워드+20 | 순위:165위+2",
+        "snippet": "국민건강보험공단 (이사장 강청희)은 ‘약가협상체계 품질경영시스템 (ISO9001)’ 갱신심사에서 최종 ‘적합’ 판정을 받았다고 밝혔다. 이로써 공단은 2011년 최초 인증 이후 16년 연속 인증을 유지하게 됐다.",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=11&amp;cat3=0&amp;nid=336701"
+      },
+      {
+        "title": "KRPIA, 글로벌 제약사 AI 준법관리 사례 공유",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:1일+10 | 키워드+20 | 순위:150위+2",
+        "snippet": "인공지능(AI) 활용이 확대되는 가운데 글로벌 제약기업들이 AI 도구 관리와 위험도별 심의, 생성 정보에 대한 사람의 최종 검토 등 준법경영 체계를 마련한 사례가 공유됐다. 환자 중심 활동과 조직문화 전반에 윤리경영 원칙을 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424309"
+      },
+      {
+        "title": "12년 전 가입 심사받던 한국, 이제 중국 GMP를 평가하다",
+        "source": "히트뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:15시간+10 | 키워드+20 | 순위:131위+2",
+        "snippet": "[히트뉴스=최선재 기자] 최근 한국 의약품제조&#183;품질관리기준(GMP) 규제의 위상을 보여주는 반가운 소식이 전해졌다. 김정연 식품의약품안전처 의약품품질과장이 중국의 의약품실사상호협력기구(PIC/S) 가입 적합성 평가에 한국 ...",
+        "published_time": "15시간",
+        "modified_time": "",
+        "time": "15시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81774"
+      },
+      {
+        "title": "PMC박병원, 응급의료기관 평가 최고등급…경기 남부 응급의료 역량 입증",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:6시간+20 | 키워드+10 | 순위:114위+2",
+        "snippet": "경기 평택 소재 종합병원인 PMC박병원이 보건복지부의 응급의료기관 평가에서 최고등급인 A등급을 획득하며 경기 남부 지역 응급의료기관으로서의 역량을 입증했다. 지역의료기관의 응급환자 대응 능력과 필수의료 제공 역량의 중요성이 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424386"
+      },
+      {
+        "title": "KRPIA, 글로벌 제약사 준법경영 실천 사례 공유",
+        "source": "약사공론",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:1일+10 | 키워드+25 | 순위:144위+2",
+        "snippet": "한국글로벌의약산업협회 (KRPIA)는 글로벌 제약기업의 준법경영 현황과 윤리경영 실천 사례를 공유하기 위해 링크드인 기반의 소통 활동을 진행하고 있다고 16일 밝혔다. KRPIA는 올해 1월부터 링크드인에 'KRPIA ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551557"
+      },
+      {
+        "title": "제약바이오 기술수출 21조 역대 최대…해외 허가 글로벌 진출 확대",
+        "source": "약사공론",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:11시간+15 | 키워드+20 | 순위:147위+2",
+        "snippet": "국내 제약바이오기업의 기술수출 계약 규모가 21조원을 넘어 역대 최대 실적을 기록했다. 해외 규제기관의 의약품 허가도 단년도 기준 가장 많은 9건을 기록하면서 국내 기업의 글로벌 시장 진출이 확대된 것으로 나타났다. 한국보건산업진흥원은 국내외 바이오헬스산업의 주요 성과와 정책 동향을 담은 '2025 바이오헬스산업백서'를 발간했다고 17일 밝혔다. 백서에 .",
+        "published_time": "11시간",
+        "modified_time": "",
+        "time": "11시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551594"
+      }
+    ],
+    "top_keywords": [
+      [
+        "약가",
+        21
+      ],
+      [
+        "신약",
+        19
+      ],
+      [
+        "식약처",
+        11
+      ],
+      [
+        "수출",
+        9
+      ],
+      [
+        "임상",
+        8
+      ],
+      [
+        "비만",
+        7
+      ],
+      [
+        "허가",
+        7
+      ],
+      [
+        "심사",
+        5
+      ],
+      [
+        "바이오시밀러",
+        4
+      ],
+      [
+        "급여",
+        4
+      ],
+      [
+        "FDA",
+        4
+      ],
+      [
+        "CDMO",
+        4
+      ],
+      [
+        "제네릭",
+        3
+      ],
+      [
+        "마운자로",
+        2
+      ],
+      [
+        "위고비",
+        1
+      ],
+      [
+        "GMP",
+        1
+      ],
+      [
+        "ADC",
+        1
+      ],
+      [
+        "항암",
+        1
+      ],
+      [
+        "공급망",
+        1
+      ],
+      [
+        "백신",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "의학신문",
+        7
+      ],
+      [
+        "약사공론",
+        7
+      ],
+      [
+        "메디파나 뉴스",
+        5
+      ],
+      [
+        "약업닷컴",
+        4
+      ],
+      [
+        "데일리메디",
+        3
+      ],
+      [
+        "메디칼업저버",
+        3
+      ],
+      [
+        "데일리팜",
+        2
+      ],
+      [
+        "biobookmedia",
+        2
+      ],
+      [
+        "nursenews",
+        2
+      ],
+      [
+        "코메디닷컴",
+        1
+      ],
+      [
+        "더바이오",
+        1
+      ],
+      [
+        "뉴스토마토",
+        1
+      ],
+      [
+        "조선비즈",
+        1
+      ],
+      [
+        "theggnews",
+        1
+      ],
+      [
+        "전자신문",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 129,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 25,
+      "Traditional & Complementary Medicine": 4
+    },
+    "top_articles": [
+      {
+        "title": "UC Davis Receives $500,000 to Expand Drug Treatment Options for Sheep and Goats - Vet Candy",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 20:17:39 GMT+5 | 키워드+30 | 순위:352위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNSVVva3RNbHFnSWVYZEk2MVd5Y3VKdUdpQWlZZm9Nek5OTDBGNGNMaXJjTTV4eGRaT2xpUnBXclVOTTgtY0pKdzVrZTEzbHdOUUcxREhwX0NGbXZnX09BREZNaDdrckNFSmRBNUJIM1",
+        "published_time": "Thu, 17 Dec 2026 20:17:39 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 20:17:39 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSVVva3RNbHFnSWVYZEk2MVd5Y3VKdUdpQWlZZm9Nek5OTDBGNGNMaXJjTTV4eGRaT2xpUnBXclVOTTgtY0pKdzVrZTEzbHdOUUcxREhwX0NGbXZnX09BREZNaDdrckNFSmRBNUJIM1VfbFYwcGFMTzRyV0FHd284VmUydVpfUk1FM3JNSVRZcTZQb3BkRHpfOExjdGRUU3RCNDJmWkpjMDktNi1lN0ZRUU9yejRRYlpfMk42Nw?oc=5"
+      },
+      {
+        "title": "Rethinking Refill Rules That Leave Patients Without Medication | ASHP Midyear 2026 - Drug Topics",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 15:55:21 GMT+5 | 키워드+30 | 순위:353위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOd092R3owME1nazFzUmxxSVNuQlFaRk9ZWXhaMms2RVEtZ24wNXI2WThFQ0RyQVlTdHp0em1wai1ielMxNFFmaFhCZmdjSEp4UUNVRXl4U2I1V3VWTUR4RnhvdkFRNEVRTE92alZQZn",
+        "published_time": "Thu, 17 Dec 2026 15:55:21 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 15:55:21 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd092R3owME1nazFzUmxxSVNuQlFaRk9ZWXhaMms2RVEtZ24wNXI2WThFQ0RyQVlTdHp0em1wai1ielMxNFFmaFhCZmdjSEp4UUNVRXl4U2I1V3VWTUR4RnhvdkFRNEVRTE92alZQZnpBV244NEg1SEotVUg2Mk4wOWdURDNKM3I1WUlmenUxZHdtdEE1Xzd4Y093?oc=5"
+      },
+      {
+        "title": "Chong Kun Dang Expands New Drug Pipeline With Next-Generation Anticancer Technology - 조선일보",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 15:33:01 GMT+5 | 키워드+30 | 순위:354위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSGI0cDBmUnVtX1hDZzd3eUViRHFjQTBKQ25FbHFwb3BkNzlIQjFuNk5pYi1kcUtxeksweHpJbmFKc2hyWHR4X2ZXM3hMQXNFbmRmYmFZMHB6b1RYWHczZXJaZFhPcEhWNTRtQmxtaX",
+        "published_time": "Thu, 17 Dec 2026 15:33:01 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 15:33:01 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSGI0cDBmUnVtX1hDZzd3eUViRHFjQTBKQ25FbHFwb3BkNzlIQjFuNk5pYi1kcUtxeksweHpJbmFKc2hyWHR4X2ZXM3hMQXNFbmRmYmFZMHB6b1RYWHczZXJaZFhPcEhWNTRtQmxtaXoxNE9BOUpENm1QVmRCMzBKTXhBTk9xUGpR?oc=5"
+      },
+      {
+        "title": "He Has Bladder Cancer at 67 as a New Vaccine Clears an Early Test. A Shot Given in a Clinic Falls Outside Medicare's $2,400 Drug Cap, and His Share Has No Limit - 24/7 Wall St.",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 16:05:00 GMT+5 | 키워드+30 | 순위:355위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirwJBVV95cUxNc1AxYzMyaF96em9nV1VCbXFQcnB2UjNqdS1TdWY1MWJPQ3lxckRkS0VPdHhpQjN1cXRSQnU0VUpFU2daVkJqX3h1c0tmMkN6NlJqTmJndnh3NkxQUFhJUWhvN0hibzQ2VXg1Z2dlZj",
+        "published_time": "Thu, 17 Dec 2026 16:05:00 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 16:05:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNc1AxYzMyaF96em9nV1VCbXFQcnB2UjNqdS1TdWY1MWJPQ3lxckRkS0VPdHhpQjN1cXRSQnU0VUpFU2daVkJqX3h1c0tmMkN6NlJqTmJndnh3NkxQUFhJUWhvN0hibzQ2VXg1Z2dlZjdNb3czNlpXamxGSjB4YXJ4ZGYxN2VNYWZWS3Nxc2JNN0R3dnpmaXVlOHdQRDlJSUxLajNldXFrLWVfMUVyRTJ2eEZGcWlyRzZqUjg3SjI2Z20tcFFrVmY1Szdrd09YMkl2NXBRc3FldzFaVVlHNjRmZVc1TVBuQlVWWEtQamVIWUlkdlNMZnV0b0VNZ3h0dGk1elpjWkVabVNKSU4xLWRxUVY2YnU0bFdzZldGRF80MEIzZ0hoRlB6VmYyZ0VhQTA?oc=5"
+      },
+      {
+        "title": "Mira Pharmaceuticals reports blood stability data for obesity drug SKNY-1 - StreetInsider",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 13:05:49 GMT+5 | 키워드+30 | 순위:360위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOd2lnUlFxUlo3WjdSZU9DbHNhQVVsSkhRY1ctZ3Rra3N1VDhOMDBXeFh4c3QzenlyZHBWbmhaXzV5aV9nSi1QR202TEJVRWlmRzNmT2x2Ujl5ZUswUDNPZWRvU1U0MzNILW10Y1JmOF",
+        "published_time": "Thu, 17 Dec 2026 13:05:49 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 13:05:49 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd2lnUlFxUlo3WjdSZU9DbHNhQVVsSkhRY1ctZ3Rra3N1VDhOMDBXeFh4c3QzenlyZHBWbmhaXzV5aV9nSi1QR202TEJVRWlmRzNmT2x2Ujl5ZUswUDNPZWRvU1U0MzNILW10Y1JmOFAtVGxjSUU5dG44X1JzS25iUFdob1JURDIzcEJkcE5EMVNiUXJpS1BVQndyU2VGZ2hFZS1pVE9ncnhjUGNMWVE4OVd1WXdfMFBjbzRibF9nRGZEcUNUVUtYbnlPM2U?oc=5"
+      },
+      {
+        "title": "Pfizer Talzenna-Xtandi combination drug wins EC approval for prostate cancer treatment - The News International",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 12:52:00 GMT+5 | 키워드+30 | 순위:365위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOYkkxNFlZUUl5eUVlbl9EaGI5Mm91ODRrNnVWVFlPZWR3b211eC1fWUNGaXptTEJDMDQ0cDBFMmh3NkMtcDJwclRTbHNRRVB3OGsyYnRsek80eXliaktlYTVzQWdRQk95OHVPQ1dKbH",
+        "published_time": "Thu, 17 Dec 2026 12:52:00 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 12:52:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYkkxNFlZUUl5eUVlbl9EaGI5Mm91ODRrNnVWVFlPZWR3b211eC1fWUNGaXptTEJDMDQ0cDBFMmh3NkMtcDJwclRTbHNRRVB3OGsyYnRsek80eXliaktlYTVzQWdRQk95OHVPQ1dKbHZOOHcyOURob2hoVWlmakxJZUw5MElzSFA1VlZrdU1JM2NEeVB4RTB0ZEE1bGRCbk1LWGdDam0yWkVnR2FpMlJNM0EwTzJCMS1CRW5kSkdZLU9zODdvV1ln0gHDAUFVX3lxTE1UY2pZV3NqLXl0OFQ5SnJEYUxCT1E3Tld6blhnUGRXUWJJWjl1YVNYWGdYTGxxbFJsS2hhZGFDUXdid0VUUk1LZzIwQTZ2UW94cGlNb0NOZWRVNldzX1JtejlXZUxMMmIwWmp1ZkRsbXRZdWRibFBlQ3FSZ2Q0dEd2VXhNckZoNGdNb041N2pnUjBadWxBdko4MDIxLTFWbmg0MGNxczYxdFI1bkRLdjB6LVZEeVQ3OV92empYTndTZE5XUQ?oc=5"
+      },
+      {
+        "title": "FDA rejects Praxis epilepsy drug over clinical trial concerns - The Pharma Letter",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 11:07:16 GMT+5 | 키워드+30 | 순위:378위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGlPQUFFSXZ6N29pYlZvU1dkelh4bFhPYjFfOHkxN1V4ZnppOEYyTjBhT0Nydzl0YkYzTW9OQngwd1ZBb09XRXl5OEpxM05YSm8wWTJTaXQ2TlJFT2VPRWt5N1pKUUVsS08xSWRzTk",
+        "published_time": "Thu, 17 Dec 2026 11:07:16 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 11:07:16 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGlPQUFFSXZ6N29pYlZvU1dkelh4bFhPYjFfOHkxN1V4ZnppOEYyTjBhT0Nydzl0YkYzTW9OQngwd1ZBb09XRXl5OEpxM05YSm8wWTJTaXQ2TlJFT2VPRWt5N1pKUUVsS08xSWRzTkpfa2RxWjBLcWtpMXhLVDRNM0ZtY2dHLVEyazU3X0ljWllDNl94X1dSYzRXb1NEOTBHZF9BczFPaTA?oc=5"
+      },
+      {
+        "title": "AstraZeneca agrees $11.2bn deal for rare obesity drugmaker Rhythm - EMJ",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 19:41:37 GMT+5 | 키워드+30 | 순위:379위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbzAyanNEOVZ5OWV0S09MVnFlWTFKVjJIOHptLUNrLXFTa25Ld0EyUDlPZUdVTWdONVk5Qm5wQkN5RDAtNzZ0dTMtbFpCQ0d1aFFubE5wejJpbUNOTl9JNmRfYlRhQTZuai1RSjBkRl",
+        "published_time": "Thu, 17 Dec 2026 19:41:37 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 19:41:37 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbzAyanNEOVZ5OWV0S09MVnFlWTFKVjJIOHptLUNrLXFTa25Ld0EyUDlPZUdVTWdONVk5Qm5wQkN5RDAtNzZ0dTMtbFpCQ0d1aFFubE5wejJpbUNOTl9JNmRfYlRhQTZuai1RSjBkRlVYVFI5c1ZnZ2ttS0l4YXJ4S0MwbDU5Wlk2Y2t0U0pON1JjV3dRak53dFU1N1l3SGowdTcwSGQwSlFKdw?oc=5"
+      },
+      {
+        "title": "Mira Pharmaceuticals Reports Laboratory Stability and Metabolism Results for Obesity Drug Candidate SKNY-1 - Yahoo Finance",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 13:41:49 GMT+5 | 키워드+30 | 순위:380위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2pHTDBQei02cjM1UlNiYlBWRFlRUEdTMTZHRDJ3ODRJWGpNTGlWQTFyM09jbzEwVzloRVFWb1hhcXNzdlJ4NzNQMjJaSmVOb2ZtNVBZUDA4dzYtTG50MkZsNEUwcm5aLVdvRlpENW",
+        "published_time": "Thu, 17 Dec 2026 13:41:49 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 13:41:49 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2pHTDBQei02cjM1UlNiYlBWRFlRUEdTMTZHRDJ3ODRJWGpNTGlWQTFyM09jbzEwVzloRVFWb1hhcXNzdlJ4NzNQMjJaSmVOb2ZtNVBZUDA4dzYtTG50MkZsNEUwcm5aLVdvRlpENWVxcEtlQ1RCVU80cUpIeGxZU3RpcllRLW1lTFFFellGMS1tR1o2Mzk0WmM4c2tDdWRuRDhTYTZoMmtWWEVXb3pJ?oc=5"
+      },
+      {
+        "title": "NEW SLEEP DRUG OFF TO A ROUSING START | Los Angeles Times - newspaper - Magzter",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 16:18:51 GMT+5 | 키워드+30 | 순위:387위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQSlNiUGVmVjVUVmo5OGJGdTFhNmFrV3Q3TlUzd0d5RXpMTmdYQ2xsd1RvQmN2cG5TTHZ5NzNtSElVejlXQ3dwQ2NucFMxYWFDaVNCS0VZZ25fN3JiaGdhM2dJWlhqYVhvd1pxMHVrX3",
+        "published_time": "Thu, 17 Dec 2026 16:18:51 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 16:18:51 GMT",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlNiUGVmVjVUVmo5OGJGdTFhNmFrV3Q3TlUzd0d5RXpMTmdYQ2xsd1RvQmN2cG5TTHZ5NzNtSElVejlXQ3dwQ2NucFMxYWFDaVNCS0VZZ25fN3JiaGdhM2dJWlhqYVhvd1pxMHVrX3JucUc4OHVSNEZjc2k1VS1sSDBPdnI5cE0xUzcyUjhUSE5WM2U1bFBVS1RuS3dMdw?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        14
+      ],
+      [
+        "approval",
+        6
+      ],
+      [
+        "manufacturing",
+        5
+      ],
+      [
+        "obesity",
+        4
+      ],
+      [
+        "clinical trial",
+        4
+      ],
+      [
+        "vaccine",
+        4
+      ],
+      [
+        "pricing",
+        4
+      ],
+      [
+        "patent",
+        4
+      ],
+      [
+        "generic",
+        1
+      ],
+      [
+        "quality",
+        1
+      ],
+      [
+        "recall",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 101,
+    "languages": {
+      "French / 프랑스어": 6,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 10,
+      "Portuguese / 포르투갈어": 10,
+      "Dutch / 네덜란드어": 4,
+      "Swedish / 스웨덴어": 1,
+      "Polish / 폴란드어": 1,
+      "Turkish / 터키어": 5,
+      "Russian / 러시아어": 5,
+      "Japanese / 일본어": 1,
+      "Chinese Simplified / 중국어": 3,
+      "Chinese Traditional / 대만": 2,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 4,
+      "Indonesian / 인도네시아어": 10,
+      "Hindi / 힌디어": 8,
+      "Arabic / 아랍어": 7,
+      "Hebrew / 히브리어": 4,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "制药工业部公布2027年国内市场药品供应保障措施| 阿尔及利亚新闻社 - وكالة الأنباء الجزائرية",
+        "source": "",
+        "importance": 58,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 18:12:00 GMT+5 | 키워드+25 | 순위:5위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi5AJBVV95cUxQaWNkT3BwVXhscWpfLVRoZkh6Nzk1S1Y3M190TXRhYWtUZzdDeVk0cFU5YlZUN0kwLTdoQWhTWGM2Mld4ZmRIODU5QkRZdGF2Mnp6dGtSYzdyTUlvUUc5blR2bU5LajluUEE1YUlsN2",
+        "published_time": "Thu, 17 Dec 2026 18:12:00 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 18:12:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQaWNkT3BwVXhscWpfLVRoZkh6Nzk1S1Y3M190TXRhYWtUZzdDeVk0cFU5YlZUN0kwLTdoQWhTWGM2Mld4ZmRIODU5QkRZdGF2Mnp6dGtSYzdyTUlvUUc5blR2bU5LajluUEE1YUlsN2gtcC1DTTJZMl90MjFZZC10Z3JkWnNpMzVISENPX0hyRGlEQkg1QWhuU1VKRTlOZ3VtT3Z5ZmR2b0FXeDdqY1dGTFNIdGwxRl9NTmtfWUFBeTVoOVVjaEIwM2FfWk5ENkpyS3BsX0tmYXVuaDExQXFGTDFJQlZlSnVPZGMxaXBPcnZwRXRUOXpaYS1nNktXOWtwMEdwcGVjVlh3RzdmYnl5ZlZhRjVtemh2VjlXWmdZOFI1NHdMTmNZOTB5WkxGRnR4aDBLX1FiYlg0bWdxckVTXzJtS2ZONHhKTXRxWVdJbi13amhzSHNyXzctbnZ4aDZnOExxZQ?oc=5"
+      },
+      {
+        "title": "Ankara Ulus'taki Tarihi İstanbul Eczanesi müze oldu: Atatürk'ün ilaç kayıtları sergileniyor - Yeniçağ Gazetesi",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 11:34:04 GMT+5 | 키워드+25 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOd1huSXF1bzRmaXBWV1N0cjVvMVJTZWl4cDF2b0QwVHlSMFdlZEtEbEEwU2ZCWVlQUEEtNVY2TmdGYW51OTI2dVBTb1lQU0ptTHZVSVhXdE5MR2JKUXJlQnBwTDUtd0RabFl2QzY0Wm",
+        "published_time": "Thu, 17 Dec 2026 11:34:04 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 11:34:04 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd1huSXF1bzRmaXBWV1N0cjVvMVJTZWl4cDF2b0QwVHlSMFdlZEtEbEEwU2ZCWVlQUEEtNVY2TmdGYW51OTI2dVBTb1lQU0ptTHZVSVhXdE5MR2JKUXJlQnBwTDUtd0RabFl2QzY0WmN0QThkelEzYWdkOHFZUWxVai1UVW9fbjE3dDhvdVhJakE0dGwxbTNVYnhOVUE1Z19qYWtyTGhGWGRZX2R5QmJOZ2VaQU5tSThPaGt1RHlFQlNNa3JHV1hoTFVVSms4Zw?oc=5"
+      },
+      {
+        "title": "90 katılımcı, ilaçların mesleki bilgisi ve güvenli kullanımı konusunda eğitim aldı. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 09:58:38 GMT+5 | 키워드+25 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQT3hCUkR4UWFQQlBHZWxWN3FadFpWMm5DSmdxbVRQS19YNEFqalRNTHdIS3kwQk5JRDR4c012VWU1T2NvemF2SU85dldYNzhkZDZsSC1scjN6MTVVZ19zRVFSUWRtWjVJMkhrQ3BGQU",
+        "published_time": "Thu, 17 Dec 2026 09:58:38 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 09:58:38 GMT",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3hCUkR4UWFQQlBHZWxWN3FadFpWMm5DSmdxbVRQS19YNEFqalRNTHdIS3kwQk5JRDR4c012VWU1T2NvemF2SU85dldYNzhkZDZsSC1scjN6MTVVZ19zRVFSUWRtWjVJMkhrQ3BGQUtJSmZuWXg2SGx4V3NoTTJOMGYtS0ZPVkpDRms3SmdCQVNJcGhUOVdFYndVdk1mUQ?oc=5"
+      },
+      {
+        "title": "Phytopharma, Vietnam'da ilaç üretimi alanında iş birliğini ve teknoloji transferini genişletiyor. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 13:43:26 GMT+5 | 키워드+25 | 순위:10위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOTWc1U2N0bnVZeWRCZmlyNS1Hb2I2NjZxRDR6NFBaSDdFZjBsMEg4RFBYYi04SjNkZjhHLURod2pNMEhFNVgwWWhqNEF2Ujcwdldud2p0QzIxX3BoMHY4SGpXTXNYamFiUzlVNDNQdV",
+        "published_time": "Thu, 17 Dec 2026 13:43:26 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 13:43:26 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTWc1U2N0bnVZeWRCZmlyNS1Hb2I2NjZxRDR6NFBaSDdFZjBsMEg4RFBYYi04SjNkZjhHLURod2pNMEhFNVgwWWhqNEF2Ujcwdldud2p0QzIxX3BoMHY4SGpXTXNYamFiUzlVNDNQdVI0UEtDeTVpa0JxWmtnMURvZGxXX1pWcF92VnA1MU8xeDhuS0FBS0R5VVdJVEl3clh5UzRGWVNR?oc=5"
+      },
+      {
+        "title": "【新製品】6種の生薬が胸焼けに効果‐「ガストケア」発売 アリナミン製薬 - 薬事日報",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 17 Dec 2026 21:09:28 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TUGdYSXJILTVWdmY5Y3Y3YjhuZ2t3UE5CLVAtWEhZNFNCVDBaSWFEVlcyRlRIbUR4SWhqWEJiSVpSXzNOZ21SVnp3ZVJJU2pXN2Zv?oc=5\" target=\"_blank\">【新製品】6種の生薬が胸焼けに",
+        "published_time": "Thu, 17 Dec 2026 21:09:28 GMT",
+        "modified_time": "",
+        "time": "Thu, 17 Dec 2026 21:09:28 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TUGdYSXJILTVWdmY5Y3Y3YjhuZ2t3UE5CLVAtWEhZNFNCVDBaSWFEVlcyRlRIbUR4SWhqWEJiSVpSXzNOZ21SVnp3ZVJJU2pXN2Zv?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}

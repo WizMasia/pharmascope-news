@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-27",
+  "total": 172,
+  "version": 1,
+  "generated_at": "2026-12-27T06:30:39.167240+09:00",
+  "korean": {
+    "total": 69,
+    "categories": {
+      "의약품": 9,
+      "의약산업": 18,
+      "의약정책": 8,
+      "의약단체": 1,
+      "의약관련정부기관": 2,
+      "의료현장": 7,
+      "약국·약사": 2,
+      "의료정책·인력": 16,
+      "전통의학": 0,
+      "감염·보건": 6
+    },
+    "top_articles": [
+      {
+        "title": "FDA, 연말 임상시험 현대화 가속… 글로벌 R&amp;D 지형 바꾼다",
+        "source": "medicaldaily.co.kr",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:medicaldaily.co.kr+10 | 최신:6시간+20 | 키워드+20 | 순위:104위+2",
+        "snippet": "미국 식품의약국(FDA)이 올해 마지막까지 임상시험 정책 현대화에 박차를 가하고 있다. 효율적인 임상 설계와 데이터 관리 체계 개선을 통해 신약 개발의 속도와 안전성을 동시에 확보하려는 움직임으로, 글로벌 제약바이오 업계의 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.medicaldaily.co.kr/post/128915"
+      },
+      {
+        "title": "구로구, 독감 유행에 &quot;무료 예방접종 서두르세요&quot;…15~64세 취약계층도 구 예산 지원",
+        "source": "톱뉴스",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:톱뉴스+10 | 최신:10시간+15 | 키워드+20 | 순위:35위+2",
+        "snippet": "서울 구로구 (구청장 장인홍)는 인플루엔자 (독감) 유행이 이어짐에 따라 아직 백신을 맞지 않은 구민에게 조속한 예방접종을 권고했다. 질병관리청에 따르면 12월 둘째 주 전국 의원급 의료기관을 찾은 외래환자 1,000명당 ...",
+        "published_time": "10시간",
+        "modified_time": "",
+        "time": "10시간",
+        "url": "https://www.seoultopnews.kr/news/articleView.html?idxno=101037"
+      },
+      {
+        "title": "연간 9190억 원 일반의약품 급여시장…본인부담률 최고 90% 차등 적용 제안",
+        "source": "헬스코리아뉴스",
+        "importance": 45,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:헬스코리아뉴스+18 | 최신:2시간+20 | 키워드+5 | 순위:44위+2",
+        "snippet": "[헬스코리아뉴스 / 이창용] 건강보험이 적용되는 일반의약품의 치료적 가치와 대체약제 대비 이점 등을 평가해 환자의 본인부담률을 최고 90%까지 높이거나 급여 대상에서 제외하는 방안이 제시됐다. 쏘팔메토와 브로멜라인 등 5개 ...",
+        "published_time": "2시간",
+        "modified_time": "",
+        "time": "2시간",
+        "url": "https://www.hkn24.com/news/articleView.html?idxno=352040"
+      },
+      {
+        "title": "노연홍 제약바이오협회장 “약가제도 개편 등 엄중한 환경… R&amp;D&#183;혁신 멈출 수 없다”",
+        "source": "paxmedicalnews",
+        "importance": 45,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:paxmedicalnews+10 | 최신:1일+10 | 키워드+10 | 순위:6위+15",
+        "snippet": "[팍스메디컬뉴스] 노연홍 한국제약바이오협회 회장이 2027년 정미년 새해를 맞아 약가제도 개편 등 정책 환경 변화에 따른 제약바이오기업의 경영 불확실성을 언급하면서 연구개발 (R&amp;D) 투자와 혁신을 지속해야 한다고 강조했다.",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.paxmedicalnews.com/news/articleView.html?idxno=3771"
+      },
+      {
+        "title": "글로벌 신약 개발 AI 시장 연평균 30% 성장…국내 제약&#183;바이오도 AI 활용 확대해야",
+        "source": "매일경제TV",
+        "importance": 42,
+        "stars": "⭐⭐",
+        "evidence": "출처:매일경제TV+10 | 최신:5시간+20 | 키워드+10 | 순위:107위+2",
+        "snippet": "글로벌 신약 개발 인공지능(AI) 시장이 연평균 30% 가까이 성장할 것으로 전망되면서 국내 제약&#183;바이오 산업의 경쟁력을 높이기 위해 AI를 적극적으로 활용해야 한다는 제언이 나왔습니다. 26일 국회미래연구원의 'AI 기반 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://mbnmoney.mbn.co.kr/mobile/view?news_no=MM1005992290"
+      },
+      {
+        "title": "건강보험심사평가원, 인공지능 전환 위한 직제 개편&#183;인사",
+        "source": "글로벌뉴스통신GNA",
+        "importance": 42,
+        "stars": "⭐⭐",
+        "evidence": "출처:글로벌뉴스통신GNA+10 | 최신:5시간+20 | 키워드+10 | 순위:46위+2",
+        "snippet": "[서울=글로벌뉴스통신] 건강보험심사평가원 (원장 홍승권, 이하 심평원)은 새해를 앞두고 인공지능 전환 (AX) 가속화와 데이터 근거 중심의 정책 혁신을 위한 직제 개편 및 인사를 단행했다고 밝혔다.",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=513383"
+      },
+      {
+        "title": "[의료계 10대 뉴스①] 의대 정원 다시 늘린다…수급추계부터 지역의사제까지",
+        "source": "청년의사",
+        "importance": 42,
+        "stars": "⭐⭐",
+        "evidence": "출처:청년의사+10 | 최신:14시간+10 | 키워드+20 | 순위:91위+2",
+        "snippet": "2026년은 ‘결정’의 해였다. 의대 정원과 의대 3곳 신설, 수가체계 개편, 도수치료 관리급여가 잇따라 확정됐다. 그러나 결정됐다고 해결된 건 아니었다. 책임과 부담을 누가 질지를 두고 현장은 여전히 들끓었다. 청년의사는 ...",
+        "published_time": "14시간",
+        "modified_time": "",
+        "time": "14시간",
+        "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045727"
+      },
+      {
+        "title": "국민건강보험공단, ‘비대면진료 지원 서비스’ 개시",
+        "source": "글로벌뉴스통신GNA",
+        "importance": 42,
+        "stars": "⭐⭐",
+        "evidence": "출처:글로벌뉴스통신GNA+10 | 최신:5시간+20 | 키워드+10 | 순위:92위+2",
+        "snippet": "[서울=글로벌뉴스통신] 국민건강보험공단 (이사장 강청희)은 지난 24일 (목) 개정 「의료법」 시행에 따른 ‘비대면진료 제도화’에 맞춰 ‘비대면진료 지원 서비스’를 개시한다고 밝혔다.",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=513382"
+      },
+      {
+        "title": "심평원 약제 부서 대대적 개편...신약등재부 2개로 확대",
+        "source": "데일리팜",
+        "importance": 41,
+        "stars": "⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:15시간+10 | 키워드+5 | 순위:48위+2",
+        "snippet": "건강보험심사평가원이 약제관리실에서 신약 등재 업무를 분리해 신설되는 약제등재평가실로 이관하고, 신약등재부를 기존 1개에서 2개로 확대한다. 약제관리실에는 항암제 급여기준을 전담하는 부서를 신설하고, 기존 임시조직 2곳을 폐지하는 등 약제 관련 부서 개편이 이뤄진다. 심평원이 24일 발표한 내년 1월 1일자 인사발령에 따르면 김국희 실장이 이끄는 약제등재평가",
+        "published_time": "15시간",
+        "modified_time": "",
+        "time": "15시간",
+        "url": "https://www.dailypharm.com/user/news/346143"
+      },
+      {
+        "title": "식약처, 의료기기 영업자 회수 보고 안내서 개정…대상량 판단 기준 구체화",
+        "source": "메디포뉴스",
+        "importance": 40,
+        "stars": "⭐⭐",
+        "evidence": "출처:메디포뉴스+10 | 최신:14시간+10 | 키워드+10 | 순위:11위+10",
+        "snippet": "식품의약품안전처가 의료기기 회수 대상 여부와 회수대상량의 판단 기준을 구체화하고 제조&#183;수입업체의 단계별 업무 점검표를 마련했다. 식약처는 지난 24일 이 같은 내용을 담은 ‘의료기기 영업자 회수 보고 가이드라인(민원인 안내서 ...",
+        "published_time": "14시간",
+        "modified_time": "",
+        "time": "14시간",
+        "url": "https://www.medifonews.com/news/article.html?no=221453"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        11
+      ],
+      [
+        "비만",
+        4
+      ],
+      [
+        "급여",
+        3
+      ],
+      [
+        "임상",
+        3
+      ],
+      [
+        "심사",
+        2
+      ],
+      [
+        "식약처",
+        2
+      ],
+      [
+        "위고비",
+        1
+      ],
+      [
+        "마운자로",
+        1
+      ],
+      [
+        "약가",
+        1
+      ],
+      [
+        "FDA",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "메디포뉴스",
+        4
+      ],
+      [
+        "medicaldaily.co.kr",
+        3
+      ],
+      [
+        "글로벌뉴스통신GNA",
+        3
+      ],
+      [
+        "헬스코리아뉴스",
+        2
+      ],
+      [
+        "매일경제TV",
+        1
+      ],
+      [
+        "핀포인트뉴스",
+        1
+      ],
+      [
+        "biobookmedia",
+        1
+      ],
+      [
+        "라이센스뉴스",
+        1
+      ],
+      [
+        "데일리팜",
+        1
+      ],
+      [
+        "paxmedicalnews",
+        1
+      ],
+      [
+        "청년의사",
+        1
+      ],
+      [
+        "약사공론",
+        1
+      ],
+      [
+        "국제뉴스",
+        1
+      ],
+      [
+        "라포르시안",
+        1
+      ],
+      [
+        "톱뉴스",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 61,
+    "categories": {
+      "Drugs & Therapies": 24,
+      "Pharma Industry": 7,
+      "Pharma Policy": 20,
+      "Pharma Associations": 7,
+      "Regulatory Agencies": 3,
+      "Traditional & Complementary Medicine": 0
+    },
+    "top_articles": [
+      {
+        "title": "Rare Chest Cancer Drug HLX43 Wins FDA Breakthrough Status After Tumors Shrank in 15 of 33 Patients - Medical Daily",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 14:01:10 GMT+5 | 키워드+30 | 순위:78위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPaU5IbDNPV1F5UGRHX2ttaEJNUmhQeFozS2ZzME41cnFlRzZ4MG1sUmR1RVNkOGF2eXpTb2xqQzJJUUx1U2xXN0gxMzJpOWJSeUg1NkwwSTFPQlZSZWtuMTJXS01keXN1ZE5aNGNrMU",
+        "published_time": "Sat, 26 Dec 2026 14:01:10 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 14:01:10 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaU5IbDNPV1F5UGRHX2ttaEJNUmhQeFozS2ZzME41cnFlRzZ4MG1sUmR1RVNkOGF2eXpTb2xqQzJJUUx1U2xXN0gxMzJpOWJSeUg1NkwwSTFPQlZSZWtuMTJXS01keXN1ZE5aNGNrMU1aT21va3llbmxMejlheWNTeUVhYmVwanl5a0g0U0E1eXdjeXZVem1PTWxWOA?oc=5"
+      },
+      {
+        "title": "NPPA Approved Higher Price Ceilings for Cancer Drugs Carboplatin, Cisplatin, Centre Tells Parliament - Medical Dialogues",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 15:41:43 GMT+5 | 키워드+30 | 순위:79위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPd3pyV1V0Q1NEbE9TaHR0UTVza19BSUtaX2pPUGstREtZMGhpenhheEFUM2duTGY3b21VMmNWZkxxa2tzZUJ0WTltN3FEOE14a3FvQmdkY29lY1dKc0dra3B0NUlPT2lLR1Rvd1lvNU",
+        "published_time": "Sat, 26 Dec 2026 15:41:43 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 15:41:43 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPd3pyV1V0Q1NEbE9TaHR0UTVza19BSUtaX2pPUGstREtZMGhpenhheEFUM2duTGY3b21VMmNWZkxxa2tzZUJ0WTltN3FEOE14a3FvQmdkY29lY1dKc0dra3B0NUlPT2lLR1Rvd1lvNUZrU3UxTHFUSWVLNUdfcEJIcW40TUtKdktDUmtlNXQ0d3ZKMUdXdmQtak1VVXpYUlY0ZFB0ZUs3dDdfLW5VMUdsaU5XQWltZjlPV3NfRmtzcmtmaFhLd21GQ2I4bkhKSXpxeVYxbFFMaHpYemYyRHVwYlJVM2ZOaDdnbXfSAe8BQVVfeXFMUDVlR2Ffc2trdVlkR0l0ZmdBVXY5cVZtS0p4dXc0Z2NYaE1mWXZqM3hOb0pYV3UtYm9DLTFGQnFyaGN4WTBBZlFLVW9IV3JYTDlvdTBTOFctYzdCWXAwZFV2NlpZZUlLd3lSQ2JQWEVRZURSZTlXNWItMDNPRXZHTlA0eGo0RF91WVU1anFzMFhOTE9wSU16Umg1ZzZOa1FwLWs3cTBRSzdfOVlmTzJuVldPcHF0THB5WXJ6OVZpMVNPN0M3RkdpdW1aQmtfTm5GR01iLTd5QmlWMjNNblhrVWluaVhicUtKc3VvQ0JOMlk?oc=5"
+      },
+      {
+        "title": "Díaz-Canel Leverages New Drug Announcement to Highlight Potential US-Cuba Collaboration - CubaHeadlines",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 21:05:23 GMT+5 | 키워드+30 | 순위:81위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3S0FKUXNDRDhTalpVeDhaMEtFRnp3UnRkelZfNXhGd3ktXzVKWUZqQmxIaDhDTVBtOHgxRG4tYTVsZ1otUTZTUWktRTk4RGFMTHhTTHgzaVk?oc=5\" target=\"_blank\">Díaz-Can",
+        "published_time": "Sat, 26 Dec 2026 21:05:23 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 21:05:23 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3S0FKUXNDRDhTalpVeDhaMEtFRnp3UnRkelZfNXhGd3ktXzVKWUZqQmxIaDhDTVBtOHgxRG4tYTVsZ1otUTZTUWktRTk4RGFMTHhTTHgzaVk?oc=5"
+      },
+      {
+        "title": "Experts Seek Stronger Local Drug Manufacturing, SWIPHA Unveils $20m Investment Plan - LEADERSHIP Newspapers",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 20:54:54 GMT+5 | 키워드+30 | 순위:26위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1JENmg4b0RlYVNBNjFjQTJZdHNlMml2NXJmV01hWUxWTnh4bTlCbzJ5UElBQzZ1QkFnSnZuNjVqUWk2Z0ZIMHZ4NFBVZ2FsdmhlUk9YaUsyR2RoaWJWM19RUTFGZ3dFXzZsRk5Cb2",
+        "published_time": "Sat, 26 Dec 2026 20:54:54 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 20:54:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1JENmg4b0RlYVNBNjFjQTJZdHNlMml2NXJmV01hWUxWTnh4bTlCbzJ5UElBQzZ1QkFnSnZuNjVqUWk2Z0ZIMHZ4NFBVZ2FsdmhlUk9YaUsyR2RoaWJWM19RUTFGZ3dFXzZsRk5Cb2V4ZU5xWW1WbEZqTkFhNDFpdFc4VlZpSHViYV9aWnZmak9yQXFKckZxTHo5TmZUUUphTUljVGZqZw?oc=5"
+      },
+      {
+        "title": "Top 10 Best Pharmaceutical Contract Manufacturing Companies In India In 2027 - Inventiva",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 11:18:09 GMT+5 | 키워드+30 | 순위:28위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGNVWjgyenVlbWVoRU4zZzUwMEctOUxNUjBvUVUwcDVMUUhSMElrRkZ1RWZuaFl4NGthdTNrU2RVNXd4bmtmb25aX0huTHJzUW9vbXBPTDI5TWJheW8yLWplS1FwX3hRWjNtTzM2OH",
+        "published_time": "Sat, 26 Dec 2026 11:18:09 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 11:18:09 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGNVWjgyenVlbWVoRU4zZzUwMEctOUxNUjBvUVUwcDVMUUhSMElrRkZ1RWZuaFl4NGthdTNrU2RVNXd4bmtmb25aX0huTHJzUW9vbXBPTDI5TWJheW8yLWplS1FwX3hRWjNtTzM2OHZkd0ZpbmdxRTZLeVF6TWIxNVJuU3U0MkhZek1rcmtycUJHMEpPUTNZbzVJVW5DTXIyUzhnVTRMOHRNa05oSDRPV01R?oc=5"
+      },
+      {
+        "title": "Ozempic, Wegovy among 15 prescription drugs getting major Medicare price cuts Jan. 1 — what patients need to know - New York Post",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 12:00:00 GMT+5 | 키워드+30 | 순위:66위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcEVaMjVqT0tRWHhxbllxd2hFdnhISzNBSW1WQmtCajdRSnpKSU9qTm0yR3d6MmY0c1Vic243QV9fUWxpcTA2YjVYVjRGY2NsbThSdXpXeXpZd3lGT1l6Y3ZoTC0tdWNVUXJOQlB3dH",
+        "published_time": "Sat, 26 Dec 2026 12:00:00 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 12:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcEVaMjVqT0tRWHhxbllxd2hFdnhISzNBSW1WQmtCajdRSnpKSU9qTm0yR3d6MmY0c1Vic243QV9fUWxpcTA2YjVYVjRGY2NsbThSdXpXeXpZd3lGT1l6Y3ZoTC0tdWNVUXJOQlB3dHMwY2NzTzhzSHlpODQzSDIyOEVlYm0zN0RzOWpHTWFMQWczWVdHNjBUV2JIZnlGMUVmenVUQnVQcEgyUU5acWdnUzdfOEIzN3hSOFdsMjBSZGRrdU5MbmUxVV8zR3BvTVZuMGhJYlFvdWZ1cWNFTEgzenVBWWdvS3J3V0E?oc=5"
+      },
+      {
+        "title": "Federal 340B Drug Pricing Program should ensure patients benefit from discounts [letter] - LancasterOnline",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 10:00:00 GMT+5 | 키워드+30 | 순위:67위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimgJBVV95cUxPUVpMc2QzUzhGaUtNLTMzS2ZCdUhjUGlEWEtEQ0MyaEFmWXhOUzZ4MGRleUtiNjZJZW85VHo2Z1J2WUFycFgxUWRKMjNOY3hTZEZRZ1VhY1B3bHF0bHoxaE5acU5XSzBFVDVNVHFzRU",
+        "published_time": "Sat, 26 Dec 2026 10:00:00 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 10:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPUVpMc2QzUzhGaUtNLTMzS2ZCdUhjUGlEWEtEQ0MyaEFmWXhOUzZ4MGRleUtiNjZJZW85VHo2Z1J2WUFycFgxUWRKMjNOY3hTZEZRZ1VhY1B3bHF0bHoxaE5acU5XSzBFVDVNVHFzRU9zU1hUNGxxYmlVSGF3ZWY4THcwOUF1YVQxRlZxT1hYdHBfQWtYZl9zTW10MkRmeTVzcy1QREFtQkVtU2hLMjkwTHdDMTNoa0NvVEVqdGl0blRHUEx1dURLQWpuTFhybktwd0JFR18zQllNczl6UjJNUGVBSG9NU190WWlXMllKOV9YeWV3bXV6MGRTODNhbnVac3lPODVpTjRBaV9GcnFsOExPNHhSblRFN1E?oc=5"
+      },
+      {
+        "title": "Dupixent added to the Saskatchewan Drug Plan - WestCentralOnline",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 18:03:35 GMT+5 | 키워드+30 | 순위:70위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxORUt5cWlRdEdJWmpuajQ2MFo2NU92cU1mMmtqaHROcEMwRzJfVlFkdjV1Y1RGbEdBZ25SOHpBLTEtSFFLMW1TbkktcWw2Mm40Tl80WVZENmM1Z3Z3VV94V3hDc1YzNnJFWHVKT0thVz",
+        "published_time": "Sat, 26 Dec 2026 18:03:35 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 18:03:35 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORUt5cWlRdEdJWmpuajQ2MFo2NU92cU1mMmtqaHROcEMwRzJfVlFkdjV1Y1RGbEdBZ25SOHpBLTEtSFFLMW1TbkktcWw2Mm40Tl80WVZENmM1Z3Z3VV94V3hDc1YzNnJFWHVKT0thVzBDRDhJSUkxRkFac2RweFFmV2VnczJlSGZsdVNWZWR6dGE?oc=5"
+      },
+      {
+        "title": "France speeds up access to new pancreatic cancer drug - The Connexion",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 10:58:43 GMT+5 | 키워드+30 | 순위:74위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVNJUmZSc1J2SGlTdGFFZG9EREt4YjBpbVFMZUg3WkEtLXREUE9IdmdfM2ZHYlRndGJZc29mQmc4dTdPUjFsOWFrLTB2T0E1Y2dVYm1zcnk0T1VPUlc1NXNBY3FhWTl4MktBblk1Mz",
+        "published_time": "Sat, 26 Dec 2026 10:58:43 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 10:58:43 GMT",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVNJUmZSc1J2SGlTdGFFZG9EREt4YjBpbVFMZUg3WkEtLXREUE9IdmdfM2ZHYlRndGJZc29mQmc4dTdPUjFsOWFrLTB2T0E1Y2dVYm1zcnk0T1VPUlc1NXNBY3FhWTl4MktBblk1MzdOd0tDeE9BMTZLYXJHczJPTXlWaTN4eWJ0dXFUaVVOdTVodE1MTFZrLVpJUDVqX1dR?oc=5"
+      },
+      {
+        "title": "The Ministry of Health proposes regulations on how to calculate wholesale drug prices, requiring businesses to provide proof of costs. - Vietnam.vn",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 09:31:27 GMT+5 | 키워드+30 | 순위:75위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXdXX0luV1czQTN6ZHczSVpSbTREdnBpQ2hpWHd4VGxCRlRuS2VRdGhXc0M3eXlNdmx3QUM1d0dxZUxLQjFGQWs4UHRJUUJUNGYyWUlsVVZqRzBsMjRDVXVvUjIxeXBINDJzNHgwOG",
+        "published_time": "Sat, 26 Dec 2026 09:31:27 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 09:31:27 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXdXX0luV1czQTN6ZHczSVpSbTREdnBpQ2hpWHd4VGxCRlRuS2VRdGhXc0M3eXlNdmx3QUM1d0dxZUxLQjFGQWs4UHRJUUJUNGYyWUlsVVZqRzBsMjRDVXVvUjIxeXBINDJzNHgwOGM0R1laalE5TE1ES3pqMTRkQ2NhMm9IWnJxVk4wblFBMFV6cFJEYlZDeEV6YTUwM2NmRkRIQ1huM3JCdTJCZGR1T1l5SUgxMEk?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        4
+      ],
+      [
+        "manufacturing",
+        4
+      ],
+      [
+        "approval",
+        3
+      ],
+      [
+        "generic",
+        2
+      ],
+      [
+        "regulation",
+        2
+      ],
+      [
+        "pricing",
+        2
+      ],
+      [
+        "patent",
+        2
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "GMP",
+        1
+      ],
+      [
+        "clinical trial",
+        1
+      ],
+      [
+        "safety",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 42,
+    "languages": {
+      "French / 프랑스어": 3,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 3,
+      "Italian / 이탈리아어": 0,
+      "Portuguese / 포르투갈어": 2,
+      "Dutch / 네덜란드어": 0,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 0,
+      "Turkish / 터키어": 1,
+      "Russian / 러시아어": 8,
+      "Japanese / 일본어": 0,
+      "Chinese Simplified / 중국어": 2,
+      "Chinese Traditional / 대만": 1,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 0,
+      "Indonesian / 인도네시아어": 4,
+      "Hindi / 힌디어": 2,
+      "Arabic / 아랍어": 5,
+      "Hebrew / 히브리어": 1,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "2026年医保药品目录新增品种“医药保学面对面”（第九站 山东济南-走进山东大学）活动在济南举行 - 搜狐网",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 10:21:00 GMT+5 | 키워드+20 | 순위:3위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNaG41ckNoMHNiZzZFVVZPemtLMWtWMUpkNXRvVGtuYXp2ZGxfZXpBNGNVWWJhb3ViTEo2QS1oSHFQOENjYWVkR2dHczhZTFpMUDNTeUFSaU9GaE9XVHFsdy1DTlZyOXdiTmRLRWtJZm",
+        "published_time": "Sat, 26 Dec 2026 10:21:00 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 10:21:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaG41ckNoMHNiZzZFVVZPemtLMWtWMUpkNXRvVGtuYXp2ZGxfZXpBNGNVWWJhb3ViTEo2QS1oSHFQOENjYWVkR2dHczhZTFpMUDNTeUFSaU9GaE9XVHFsdy1DTlZyOXdiTmRLRWtJZmltSFRyX0dCeEhrTF9QNE9Qd2Y0UlNDUmZSQTRjbA?oc=5"
+      },
+      {
+        "title": "Farmácia Popular vai ofertar medicamentos manipulados pediátricos - Folha de Londrina - Folha de Londrina",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 16:47:37 GMT+5 | 키워드+20 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ201VVNLUVhzQWpINGEzSkdiU1QxajlPVzFRVHF5M1dhUVEzZUh6cEFLWlR5MHlzbjUtYTZ3dy1SS0pDRlZIT3RzSlQ0c29PSHhQdkZmbzBLbjU2WFpEYjFaZmdHeUt3SEFXUk9GNE",
+        "published_time": "Sat, 26 Dec 2026 16:47:37 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 16:47:37 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ201VVNLUVhzQWpINGEzSkdiU1QxajlPVzFRVHF5M1dhUVEzZUh6cEFLWlR5MHlzbjUtYTZ3dy1SS0pDRlZIT3RzSlQ0c29PSHhQdkZmbzBLbjU2WFpEYjFaZmdHeUt3SEFXUk9GNENUUWZnSkFxLXJiNTA2TlVKQUpkQV9OekpWaWNZZEQ0MFdEVlhWRi1CcmI4ZkNaSWkzUXdVSmh2R2RJZVQ0SEhUWG45UEpGUzQ3QkpUM9IBxAFBVV95cUxNTzdHYTUzcm9MUmo3NWJ2VDNkWXpBM2VpMWYwemZRVjBVSlJuNjNEU3ZaOENpZF8zNVlZdGlqSGJONkVrY0VTcjU5T0lKSUdfS09jeV9nam81b2ktbDZYbF81bTJOSm1OcjZPc29GUGdQYWhRdGo2OElLd1REUEVMVUZ3R2FNOHQwT3hicHJxeHdHR2dId1p5Q3Qwc3NVTUpoaGdZYVB5TWVuZUNYbUVOeUVtWXkzWFNHdi1JUWgyZ3pjblMy?oc=5"
+      },
+      {
+        "title": "Diez estudiantes de la Universidad de Medicina y Farmacia de Hai Phong recibieron la beca Da Huong. - Vietnam.vn",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 12:28:00 GMT+5 | 키워드+20 | 순위:6위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQTHZ6Z3I2cU5rdGRkSk51WThXM0N6d3JoOEV4LTE5N3Z4amtubmQwUEZuMHFoejh0Nm5FV09qMFR0WHJWWWEtZkdzbVd3UUFkRnYzRFR5TlNjMlllMENLbkoxSDkzUXpwb2FaVHFjSn",
+        "published_time": "Sat, 26 Dec 2026 12:28:00 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 12:28:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTHZ6Z3I2cU5rdGRkSk51WThXM0N6d3JoOEV4LTE5N3Z4amtubmQwUEZuMHFoejh0Nm5FV09qMFR0WHJWWWEtZkdzbVd3UUFkRnYzRFR5TlNjMlllMENLbkoxSDkzUXpwb2FaVHFjSnBrbHBLaDVEUWllRWU5QkkxUWtCQTl2ZUxVbkIxQ09YV1IxTE5OaHhIRQ?oc=5"
+      },
+      {
+        "title": "Daftar 33 Jamu dan Obat Kuat Ilegal Temuan BPOM Desember 2026 - Kaltim Post",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 13:32:54 GMT+5 | 키워드+20 | 순위:7위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGpYS0NaQlFlRVNGZ1ZqcW9NNDhTR1pXRzJRa0JVZ0VBenFTdVlGbXgxeUNaOWRBcHVqQ2pNYWxmeFhXdVpmTUlvU2ZKUHk5cklST3hVcHdYM3dCMTJfQ2xqQ3FaWGJtT2pkX3pybz",
+        "published_time": "Sat, 26 Dec 2026 13:32:54 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 13:32:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGpYS0NaQlFlRVNGZ1ZqcW9NNDhTR1pXRzJRa0JVZ0VBenFTdVlGbXgxeUNaOWRBcHVqQ2pNYWxmeFhXdVpmTUlvU2ZKUHk5cklST3hVcHdYM3dCMTJfQ2xqQ3FaWGJtT2pkX3pybzFObVB2TUMwOHdXRnJ5R3QyRzV0Q0lLYXRfNmUtcmU2VTFhTHQxLTZ6cXNDSlo3U3RsdDlKZ3BsRDZ6TzFaN0xIcldWNNIBuAFBVV95cUxQYkREaTVEaVhybTczVTV1d2Fla0JPTjgzS0U5UEVVbWRPbWQxT3FJa2psVGQ3cXlMNmVIZ2xqR0VvZVVlOTZRNElzM19aUjJZVEtiSTJDUTYwVWdEZlV5SHN3cUFTMHp5MU9hLXRETVlmTUhDcTM4M052eDdGeGVaZHYyamNQeDZHSE5ycmtwUTAyalhSNDk1VGMtM2E1clBpYUxFb3dJcUsybmZSb09nTnByMmZKR2U1?oc=5"
+      },
+      {
+        "title": "Hue, İmparatorluk Tıp Enstitüsü'nü yeniden canlandırmak ve tıbbi turizmi geliştirmek istiyor. - Vietnam.vn",
+        "source": "",
+        "importance": 45,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 26 Dec 2026 08:13:46 GMT+5 | 키워드+10 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQUEw0VmlPbkdCUUl0aXMxSDZkZmNEckY2dURuYV9tSnU3N3d6bXFqUjJaM2lvOUNza3RENXhLSF9CVXV0dHpVUDRCUFBHSGg1QkJKRlFkMmRwOEt1QWx3ZGhONkZjRXZLQUdDVWVtU2",
+        "published_time": "Sat, 26 Dec 2026 08:13:46 GMT",
+        "modified_time": "",
+        "time": "Sat, 26 Dec 2026 08:13:46 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUEw0VmlPbkdCUUl0aXMxSDZkZmNEckY2dURuYV9tSnU3N3d6bXFqUjJaM2lvOUNza3RENXhLSF9CVXV0dHpVUDRCUFBHSGg1QkJKRlFkMmRwOEt1QWx3ZGhONkZjRXZLQUdDVWVtU29iYXkxR2ZPdXBVX0Y1dWZVWWtrNA?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}

@@ -1,0 +1,548 @@
+{
+  "date": "2026-12-20",
+  "total": 269,
+  "version": 1,
+  "generated_at": "2026-12-20T06:31:08.120913+09:00",
+  "korean": {
+    "total": 109,
+    "categories": {
+      "의약품": 20,
+      "의약산업": 18,
+      "의약정책": 5,
+      "의약단체": 13,
+      "의약관련정부기관": 13,
+      "의료현장": 9,
+      "약국·약사": 4,
+      "의료정책·인력": 11,
+      "전통의학": 2,
+      "감염·보건": 14
+    },
+    "top_articles": [
+      {
+        "title": "FDA 40년 만에 임상시험 규제 대개편…무엇이 달라지나",
+        "source": "약업닷컴",
+        "importance": 66,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:3시간+20 | 키워드+20 | 순위:77위+2",
+        "snippet": "FDA가 18일(현지시간) 약 40년 만에 임상시험 규제 개편안을 발표했다.&#169;약업신문=권혁진 기자, FDA미국 식품의약국(FDA)이 약 40년 만에 임상시험 규제 대개편에 나섰다. 불필요한 서류는 줄이고 임상시험 ...",
+        "published_time": "3시간",
+        "modified_time": "",
+        "time": "3시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=11&amp;cat3=0&amp;nid=336856"
+      },
+      {
+        "title": "사무장병원 수사권 놓고 8년간 줄다리기…‘건강보험 특사경’ 뭐길래",
+        "source": "한겨레",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:한겨레+28 | 최신:6시간+20 | 키워드+10 | 순위:54위+2",
+        "snippet": "사무장병원에서 의사는 이른바 ‘바지사장’이다. 의료법은 의료기관을 개설할 수 있는 주체를 엄격히 제한한다. 하지만 비의료인이 돈을 벌기 위해 의료인 명의를 빌리거나 의료법인을 앞세워 병원을 차리는 경우가 적지 않다. 그 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.hani.co.kr/arti/society/health/1292752.html"
+      },
+      {
+        "title": "FDA 40년 만에 임상시험 규제 대개편…무엇이 달라지나",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:3시간+20 | 키워드+10 | 순위:119위+2",
+        "snippet": "FDA가 18일(현지시간) 약 40년 만에 임상시험 규제 개편안을 발표했다.&#169;약업신문=권혁진 기자, FDA미국 식품의약국(FDA)이 약 40년 만에 임상시험 규제 대개편에 나섰다. 불필요한 서류는 줄이고 임상시험 ...",
+        "published_time": "3시간",
+        "modified_time": "",
+        "time": "3시간",
+        "url": "https://www.yakup.com/news/?mode=view&amp;cat=11&amp;cat3=0&amp;nid=336856"
+      },
+      {
+        "title": "준법경영 외치는 제약사… &quot;실적은 어떡하라고&quot; 영업현장 속앓이",
+        "source": "히트뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:15시간+10 | 키워드+20 | 순위:104위+2",
+        "snippet": "[히트뉴스=이은필 기자] 제약업계의 준법경영 기조가 갈수록 강화되고 있다. 그러나 영업 현장에서는 거래처의 식사&#183;회식 요구와 실적 압박 등으로 준법영업을 실천하기가 쉽지 많은 않다는 목소리가 나온다. 준법영업을 강조하는 ...",
+        "published_time": "15시간",
+        "modified_time": "",
+        "time": "15시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81853"
+      },
+      {
+        "title": "[기자평] 약가제도 개편, 사후평가 미리 준비해야",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:1일+10 | 키워드+20 | 순위:27위+2",
+        "snippet": "“건강보험 재정에 미치는 영향 외에 제약회사의 연구개발 투자에 미치는 영향 등 여러 측면에서 분석하는 연구가 추가로 수행될 필요가 있겠다.” 지난 2016년 건강보험심사평가원이 발간한 ‘약가일괄인하 정책 관련 의약품 처방행태 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.dailypharm.com/user/news/345879"
+      },
+      {
+        "title": "美 FDA, 40년 만에 임상시험 규제 대수술…신약개발 환경 대변화 예고",
+        "source": "헬스코리아뉴스",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:헬스코리아뉴스+18 | 최신:12시간+15 | 키워드+20 | 순위:76위+2",
+        "snippet": "[헬스코리아뉴스] 미국 식품의약국(FDA)이 40년 만에 의약품과 바이오의약품의 임상시험 규제를 대대적으로 개편한다. 의료기관 방문과 종이 문서를 중심으로 설계한 기존 규제 체계를 분산형 임상시험과 디지털 기술 활용이 가능한 ...",
+        "published_time": "12시간",
+        "modified_time": "",
+        "time": "12시간",
+        "url": "https://www.hkn24.com/news/articleView.html?idxno=351974"
+      },
+      {
+        "title": "&quot;의료기기 변경허가 수개월&quot;…불필요 심사 줄인다",
+        "source": "뉴시스",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:뉴시스+28 | 최신:12시간+15 | 키워드+10 | 순위:78위+2",
+        "snippet": "[서울=뉴시스]송종호 기자 = 시판 중인 의료기기를 손볼 때 제조사가 식품의약품안전처의 심사를 기다리지 않고 직접 관리하는 항목이 늘어날 전망이다. 의료진이 제안한 개선 사항을 반영하거나 신기술을 도입할 때 드는 시간을 ...",
+        "published_time": "12시간",
+        "modified_time": "",
+        "time": "12시간",
+        "url": "https://www.newsis.com/view/NISX20261218_0003914626"
+      },
+      {
+        "title": "[제약공시 책갈피] 12월 3주차 - HK이노엔&#183;셀트리온 外",
+        "source": "메디파나 뉴스",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:5시간+20 | 키워드+5 | 순위:102위+2",
+        "snippet": "[메디파나뉴스 = 이정수 기자] 2026년 12월 3주차(12.14~12.18)에는 HK이노엔이 일본&#183;이탈리아 현지 업체들과 위식도역류질환 신약 '케이캡' 기술수출 계약을 연달아 체결했다. 이번 연쇄 계약으로 HK이노엔은 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424602"
+      },
+      {
+        "title": "[해설] 희귀의약품 지정이 끝은 아니다…달라지는 사후관리 체계",
+        "source": "메디파나 뉴스",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:26분+20 | 키워드+5 | 순위:78위+2",
+        "snippet": "과거 치료제가 없었던 희귀질환에 새로운 의약품이 등장하고, 하나의 질환을 대상으로 서로 다른 기술을 적용한 신약개발 경쟁이 벌어지는 등 희귀의약품을 둘러싼 환경이 달라지고 있다. 치료 대안이 제한적이었던 시기에는 새로운 ...",
+        "published_time": "26분",
+        "modified_time": "",
+        "time": "26분",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424598"
+      },
+      {
+        "title": "&quot;웰에이징 확장&quot;…제테마, 노안 치료제 국내허가",
+        "source": "뉴시스",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:뉴시스+28 | 최신:1일+10 | 키워드+10 | 순위:114위+2",
+        "snippet": "[서울=뉴시스]이소헌 기자 = 제테마의 노안 치료제가 식품의약품안전처로부터 품목허가를 받았다.제테마는 지난 15일 식약처로부터 노안 치료제 '노아넨점안액1.2%'(성분명 필로카르핀염산염)의 국내 품목허가를 획득했다고 18일 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.newsis.com/view/NISX20261218_0003914300"
+      }
+    ],
+    "top_keywords": [
+      [
+        "임상",
+        24
+      ],
+      [
+        "신약",
+        16
+      ],
+      [
+        "FDA",
+        8
+      ],
+      [
+        "식약처",
+        8
+      ],
+      [
+        "수출",
+        6
+      ],
+      [
+        "허가",
+        4
+      ],
+      [
+        "심사",
+        3
+      ],
+      [
+        "약가",
+        3
+      ],
+      [
+        "백신",
+        3
+      ],
+      [
+        "GMP",
+        2
+      ],
+      [
+        "제네릭",
+        2
+      ],
+      [
+        "급여",
+        2
+      ],
+      [
+        "항암",
+        2
+      ],
+      [
+        "특허",
+        2
+      ],
+      [
+        "실사",
+        1
+      ],
+      [
+        "한약",
+        1
+      ],
+      [
+        "CDMO",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "medicaldaily.co.kr",
+        4
+      ],
+      [
+        "코메디닷컴",
+        3
+      ],
+      [
+        "메디파나 뉴스",
+        3
+      ],
+      [
+        "약사공론",
+        3
+      ],
+      [
+        "약업닷컴",
+        2
+      ],
+      [
+        "뉴시스",
+        2
+      ],
+      [
+        "헬스조선 on MSN",
+        2
+      ],
+      [
+        "헬스코리아뉴스",
+        2
+      ],
+      [
+        "히트뉴스",
+        2
+      ],
+      [
+        "메디컬투데이 on MSN",
+        2
+      ],
+      [
+        "더구루 on MSN",
+        2
+      ],
+      [
+        "메디칼업저버",
+        2
+      ],
+      [
+        "데일리팜",
+        2
+      ],
+      [
+        "paxmedicalnews",
+        2
+      ],
+      [
+        "아이뉴스24",
+        2
+      ]
+    ]
+  },
+  "english": {
+    "total": 113,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 12,
+      "Traditional & Complementary Medicine": 1
+    },
+    "top_articles": [
+      {
+        "title": "How CPAs Simplify Biosimilar Swaps | ASHP Midyear 2026 - Drug Topics",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 16:51:45 GMT+5 | 키워드+30 | 순위:95위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNSXJ2c01UV1RkQ2NQX1NpM1d6elFDTVZvMExScGZzTmdlZ3BsUWpYMDRhR0lMVEVkdEdXa0ZWdDYtUElWdnVlZUJyeWR6VnZlQnJTQVJmTDZEZUctOHp0VUNuRWxfN3Fqc1lWOFpsMD",
+        "published_time": "Sat, 19 Dec 2026 16:51:45 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 16:51:45 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSXJ2c01UV1RkQ2NQX1NpM1d6elFDTVZvMExScGZzTmdlZ3BsUWpYMDRhR0lMVEVkdEdXa0ZWdDYtUElWdnVlZUJyeWR6VnZlQnJTQVJmTDZEZUctOHp0VUNuRWxfN3Fqc1lWOFpsMDFlWTFKTU42ei1YQ3V3S05DcW9Vc2Rqam5yTl9VSw?oc=5"
+      },
+      {
+        "title": "FDA Approves New Class of Obesity Drug - NewsBreak: Local News & Alerts",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 15:36:35 GMT+5 | 키워드+30 | 순위:111위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPanVkNWYtN1A0Ym51eURUVTZOdWVtOFBLMk1zZmpfdmZqbnkxUll0Uk1MXzE5bXNsb21jSzVrc3RMc0FzRnV6TVdlRXpOVUFnVU9zVDBsNEN4QlVTTlN3WjQ5T0tRT1U2aEhsZXFIa0",
+        "published_time": "Sat, 19 Dec 2026 15:36:35 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 15:36:35 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPanVkNWYtN1A0Ym51eURUVTZOdWVtOFBLMk1zZmpfdmZqbnkxUll0Uk1MXzE5bXNsb21jSzVrc3RMc0FzRnV6TVdlRXpOVUFnVU9zVDBsNEN4QlVTTlN3WjQ5T0tRT1U2aEhsZXFIa0VJYnRieVJPU2d4cUxIVWVqM1p0X0NkNWc1ZV9TMmpoSmxYamJqYlY3NVpEUm9MUjdCemFkaQ?oc=5"
+      },
+      {
+        "title": "Rezolute Drug Meets Phase 3 Goal, Ending IV Glucose Use in 14 of 16 Patients - Nasdaq",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 13:12:00 GMT+5 | 키워드+30 | 순위:115위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFRjRkpvWUY5aXQ0VDRSVXpOeWJLQ0RuNUYtdmtaYjIxRDJUMEVydDVkMXNyNnpOUDFzS0dzckYxcm00cjk0NjZkMTdxUmhaNW83XzNBb0tCd2JIenNhOE5nU0ptLTkzSFA5RnZZdV",
+        "published_time": "Sat, 19 Dec 2026 13:12:00 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 13:12:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFRjRkpvWUY5aXQ0VDRSVXpOeWJLQ0RuNUYtdmtaYjIxRDJUMEVydDVkMXNyNnpOUDFzS0dzckYxcm00cjk0NjZkMTdxUmhaNW83XzNBb0tCd2JIenNhOE5nU0ptLTkzSFA5RnZZdVZxMnRBTHpLcHlTWXNhZmFYNm1PUGczOFFKdVhjRXFCaTF2YUFkREl3YkFjakF1TUVPOE1z?oc=5"
+      },
+      {
+        "title": "The Biotech Company Bringing Magic Mushrooms to Big Pharma - WSJ",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 11:02:33 GMT+5 | 키워드+30 | 순위:106위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNeDFWbDVqR1lBX21fNno2RUxTb3VraXdTaWFRT0g3R0JST2wyWEVfRkluSG1Odi13OTYwVzh3alZwc2U4aXdwaGg4UTJnMHV3WnFiMVVDSEp0WUlfVU5KbFFMd19xcXhRaHZhU2NLTk",
+        "published_time": "Sat, 19 Dec 2026 11:02:33 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 11:02:33 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeDFWbDVqR1lBX21fNno2RUxTb3VraXdTaWFRT0g3R0JST2wyWEVfRkluSG1Odi13OTYwVzh3alZwc2U4aXdwaGg4UTJnMHV3WnFiMVVDSEp0WUlfVU5KbFFMd19xcXhRaHZhU2NLTkN1bjBJTEI2Tk45S2RUN1hna09ScjAxZjdLMjdfSngtWWdXOWp1WjhhY2RzLVQtVUo2M2JPTnN6bUxJOS14UXl5SmpDdjhycWc0U1lLNXp3?oc=5"
+      },
+      {
+        "title": "AI and Digitalisation: Transforming the Biotech Industry Across the End-to-End Value Chain - ETPharma",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 18:02:17 GMT+5 | 키워드+30 | 순위:107위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTFh3NnVHSTB2ZFVyUDQ3QWlnZkJBRzFId0VObzJxWVkza2NoS0hEVk5Ha3kyTFRUeEZyY1RqZ3pBWG00TFp1bl82dnhDaXdOMTB4WVY3VzZhaFRudlFUcHpRRi12X2VYSmpnQVY3aj",
+        "published_time": "Sat, 19 Dec 2026 18:02:17 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 18:02:17 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTFh3NnVHSTB2ZFVyUDQ3QWlnZkJBRzFId0VObzJxWVkza2NoS0hEVk5Ha3kyTFRUeEZyY1RqZ3pBWG00TFp1bl82dnhDaXdOMTB4WVY3VzZhaFRudlFUcHpRRi12X2VYSmpnQVY3ajkxNTctZXFibUUwNjZDWWNYTDlhUUkwNHRCeGNQS1BPcm1hRHdHakRjaEdXdXVBNWNKYjg0elhXaWt1eFdtTHpHRW42X3RiczRTdW1FdW94aDN3WHBSS3d4Yk9OVVlkWEVzV3lONDEzWWY2cTRIVVNJLTJua2V3ZmFzOUHSAeoBQVVfeXFMUExYdzZ1R0kwdmRVclA0N0FpZ2ZCQUcxSHdFTm8ycVlZM2tjaEtIRFZOR2t5MkxUVHhGcmNUamd6QVhtNExadW5fNnZ4Q2l3TjEweFlWN1c2YWhUbnZRVHB6UUYtdl9lWEpqZ0FWN2o5MTU3LWVxYm1FMDY2Q1ljWEw5YVFJMDR0QnhjUEtQT3JtYUR3R2pEY2hHV3V1QTVjSmI4NHpYV2lrdXhXbUx6R0VuNl90YnM0U3VtRXVveGgzd1hwUkt3eGJPTlVZZFhFc1d5TjQxM1lmNnE0SFVTSS0ybmtld2ZhczlB?oc=5"
+      },
+      {
+        "title": "Ukrainian pharmaceuticals on the path to the EU: new market rules, investment and manufacturing development prospects - Interfax-Ukraine",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 16:47:51 GMT+5 | 키워드+30 | 순위:125위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tMHB2NGJWdlRKZlNFSm5ad3JNQ0hJWWNfdS1pWXdJV2VpdFBROGNuTzYtN2ZpT05hYzBxN0NOR3RHTm1IMzM5b0lpamxYSXhELXZ1cU9LektDLVVZbFFmd1F1b9IBaEFVX3lxTE10Vm",
+        "published_time": "Sat, 19 Dec 2026 16:47:51 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 16:47:51 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tMHB2NGJWdlRKZlNFSm5ad3JNQ0hJWWNfdS1pWXdJV2VpdFBROGNuTzYtN2ZpT05hYzBxN0NOR3RHTm1IMzM5b0lpamxYSXhELXZ1cU9LektDLVVZbFFmd1F1b9IBaEFVX3lxTE10VmM4QmN0U1gxaC1pR09WUEk0MFFxd3FHN3pyRDEtQWJwMTFoTGpmY1IwZmRiczVQczIzTjBKUFdIeUd5akprYzBGaWtBNXo5eE9BRGJoanhUdC1zc0d2ODVkX0VpZVNB?oc=5"
+      },
+      {
+        "title": "Fluid Bed Coaters Market Forecast Points Higher Toward 2035 on Pharmaceutical Investment - News and Statistics - IndexBox",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 13:36:14 GMT+5 | 키워드+30 | 순위:128위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNZlF6UkUxREFYT2NNRlctdllKM0ZRN1cwMnE2Q2xIc2NhSl92UkZqUDZmWEdETDBHU3NiVlFNWXVPRWhVZWY0cmViU2hnQnZHdDgya0lkVG5ydENuOFVtR0kzNnRGd2k3c292WERLTU",
+        "published_time": "Sat, 19 Dec 2026 13:36:14 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 13:36:14 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZlF6UkUxREFYT2NNRlctdllKM0ZRN1cwMnE2Q2xIc2NhSl92UkZqUDZmWEdETDBHU3NiVlFNWXVPRWhVZWY0cmViU2hnQnZHdDgya0lkVG5ydENuOFVtR0kzNnRGd2k3c292WERLTUh1ZmttVWplMGJNSjZGLUJQSlJ1a1I1bmR2eHQ3NGRUNUIzcklCZUluYkZLNVNQTUxjVEJFQWlKTVN2UnRZbU1mUWI0aVRsQ0lVTmNNZUNRRF8zNHRCbXFyUzZrVFFZbTQ?oc=5"
+      },
+      {
+        "title": "Gujarat: Four former pharma employees turn entrepreneurs, build Rs 150-crore company in Sanand - India Tribune - Chicago",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 20:42:26 GMT+5 | 키워드+30 | 순위:134위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxObVdBd0dBNGVYYWRYcm9sTzlTTV9wb3VSTUY4UWtxdkNyWWlLUVFQdjdVVWEyb21wZC02anRmVHRHV2Z2Y2ZvMjdocld5bVl4ZFUtelF4aVV2NGFreEpsOW5scGlnTmRTUzlDVUtaTF",
+        "published_time": "Sat, 19 Dec 2026 20:42:26 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 20:42:26 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObVdBd0dBNGVYYWRYcm9sTzlTTV9wb3VSTUY4UWtxdkNyWWlLUVFQdjdVVWEyb21wZC02anRmVHRHV2Z2Y2ZvMjdocld5bVl4ZFUtelF4aVV2NGFreEpsOW5scGlnTmRTUzlDVUtaTFF2X2lXbWFBYVNYZm9FUnh3eW5UdGtHMzZhY3ZSbERseVdlNFZiYUh2UEVhUWNfcWQxTVB2U2Nvc3U3dnc0eG03WWtiMXdDUUIyY2ppa09fdFJhSkZyM3hBQXNzTjBtRUt6UV94NQ?oc=5"
+      },
+      {
+        "title": "Malaria Drugs Drop from ₦3,000 To ₦581 As Government Expands Healthcare Access - - TVC News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 14:08:00 GMT+5 | 키워드+30 | 순위:107위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzAtQ3lqWkwzRHd1bUYtc0hMQTFzcHVpUmg5Q0RTYmZnQWtkYTN1SDZyYy1jRWZsQ1JLN0RsU3VGZU5kOGE3d2piZjM3TUdmTzBVVmdYMVUyX1d3dGVlaEgxLUlUTk03QkJUN3ZnYm",
+        "published_time": "Sat, 19 Dec 2026 14:08:00 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 14:08:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzAtQ3lqWkwzRHd1bUYtc0hMQTFzcHVpUmg5Q0RTYmZnQWtkYTN1SDZyYy1jRWZsQ1JLN0RsU3VGZU5kOGE3d2piZjM3TUdmTzBVVmdYMVUyX1d3dGVlaEgxLUlUTk03QkJUN3ZnYmhVV2l0ZEVZM2FxVGpCQ0IzV0JvcFAzcTZBWlpZTEI1eEU2VU1sNzRBZ0FWMlVzUkQ1N1pEdGtJQmoyQjNYSWlqdkNOU0lzQUtv?oc=5"
+      },
+      {
+        "title": "Rick Scott places hold on health package, urges inclusion of his prescription drug bill - The Hill",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 18:43:00 GMT+5 | 키워드+30 | 순위:109위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPS0ZwLWx2TXRDU0FjbG5wX3VoTGhIZGpNT3pzZHVpaDlDd0tMMnZNS0o1QVhJRVFZa21JTzUtSWVlMElYclUzQ3pXYi1FSXlWM05sZjVnZlBRREg2cUFmMFRDUU1MWFhZZE0xbXY2WF",
+        "published_time": "Sat, 19 Dec 2026 18:43:00 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 18:43:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS0ZwLWx2TXRDU0FjbG5wX3VoTGhIZGpNT3pzZHVpaDlDd0tMMnZNS0o1QVhJRVFZa21JTzUtSWVlMElYclUzQ3pXYi1FSXlWM05sZjVnZlBRREg2cUFmMFRDUU1MWFhZZE0xbXY2WFk5SDJNZFlEczBwYVBpWU54YXhPMNIBiAFBVV95cUxOYjZSSVpLMXNXdDZVU256aGpJekJyYzRlbFhoQTgtM096VVR2RlQyelVndFhKbEktMWJvQk12eWZWU25RdHhLSkRGNmdqb0xDdWI5Ny1GdFNxNVZ3djVHaWFvblV2cS1URkd5TXZnNHVwNW1jdS1DYjRHamlVWU1EbnZrT2tzU0RT?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        15
+      ],
+      [
+        "approval",
+        10
+      ],
+      [
+        "manufacturing",
+        6
+      ],
+      [
+        "patent",
+        5
+      ],
+      [
+        "generic",
+        3
+      ],
+      [
+        "quality",
+        3
+      ],
+      [
+        "obesity",
+        1
+      ],
+      [
+        "biosimilar",
+        1
+      ],
+      [
+        "clinical trial",
+        1
+      ],
+      [
+        "vaccine",
+        1
+      ],
+      [
+        "inspection",
+        1
+      ],
+      [
+        "recall",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 47,
+    "languages": {
+      "French / 프랑스어": 4,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 5,
+      "Italian / 이탈리아어": 1,
+      "Portuguese / 포르투갈어": 3,
+      "Dutch / 네덜란드어": 0,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 0,
+      "Turkish / 터키어": 0,
+      "Russian / 러시아어": 7,
+      "Japanese / 일본어": 0,
+      "Chinese Simplified / 중국어": 0,
+      "Chinese Traditional / 대만": 1,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 1,
+      "Indonesian / 인도네시아어": 5,
+      "Hindi / 힌디어": 4,
+      "Arabic / 아랍어": 5,
+      "Hebrew / 히브리어": 1,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "Sido Muncul Dorong Pendidikan Farmasi Plus Herbal Berbasis Bukti - gadget.qoo10.co.id",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 19:26:55 GMT+5 | 키워드+25 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDZkdmhSc0Vha3MySmxOOW9mblU5cVc3bWN5SWpZLVlDTm1heFVheFdMS05LRGlLYkg2SnRpVTZHeUJnYW9LSU9YZXRNeW5rWlZQYjE3elRtWk1jcXBiYVd1OUZ2UjVuanJkWUluV2",
+        "published_time": "Sat, 19 Dec 2026 19:26:55 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 19:26:55 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDZkdmhSc0Vha3MySmxOOW9mblU5cVc3bWN5SWpZLVlDTm1heFVheFdMS05LRGlLYkg2SnRpVTZHeUJnYW9LSU9YZXRNeW5rWlZQYjE3elRtWk1jcXBiYVd1OUZ2UjVuanJkWUluV290MkU0dWkzTlBWVTlkVkI4eERXbFFoNHdLeV9odVhEMU0?oc=5"
+      },
+      {
+        "title": "केमिस्ट एसोसिएशन ने भारत-अमेरिका दवा समझौते का स्वागत किया: कासमपुरगढ़ी की बैठक में कहा- सहयोग से भारतीय फा... - Dainik Bhaskar",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 15:18:09 GMT+5 | 키워드+20 | 순위:5위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeVY5OGNKcWhkX01qRmdIMkVhUS1SbjNlNVh3amp3Q0pjcmt5MVV6NDlLWHNvYVlucS1oTHlDZDFtaDdVbEZNT3M1cGdqY25mb0lGcEtHZS01Rk85UWZkdWVnYXp1Mm40SXRNbmpreV",
+        "published_time": "Sat, 19 Dec 2026 15:18:09 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 15:18:09 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeVY5OGNKcWhkX01qRmdIMkVhUS1SbjNlNVh3amp3Q0pjcmt5MVV6NDlLWHNvYVlucS1oTHlDZDFtaDdVbEZNT3M1cGdqY25mb0lGcEtHZS01Rk85UWZkdWVnYXp1Mm40SXRNbmpreVZlUVhGdEZlMGN4Xy03VTNtRkxyWlhYSlU5aWxheTVteS13MlhBRkZINjd5VEllMWxfQnhTT19rU1VlMi10cWo2aTREb1ZGUzJUdzY1UExobDFKX3NPQ2RoR2xKVHpoOVB2aFZCeHNiZXM5a3J1R3JuUGNvY9IB6AFBVV95cUxQYWpVdlJoMEtmVzlUTzdOams5dklGVWtpbFF4WDlacEUtTlhiUVZLRUhQdTBvNGpGTmZqTWtaMHVKRm1MemhBQ1hQN1Q4TDN5Ml90Wmtya2FNcHJBSmRWR3k3TXRFcG82VEc3QW5iMnY4aGd1T3huUHRnRm94MTV4aGNYd2dzQWV2a2Qyd3o5Q1FGVUd6eURSWTBoRlU5RWxxN3F5bHhyWEotLW5HY2VoZnBvWk9ydTRKd3NfWjF4em43aWc0cnVEYlRLM2hvRDZ0T2JKTnAzMDRWWGdObl9mOFVKQmVneUYt?oc=5"
+      },
+      {
+        "title": "El ISCIII y Farmaindustria avanzan en su colaboración para impulsar la medicina de precisión en España - Revista Pharma Market",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 09:00:00 GMT+5 | 키워드+20 | 순위:6위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3QzNGY1ajNWRERzRVF1UnZpUTcyc2ItZzdYeDE2Y1VnekdyX0FPeEFYdXpySkwzRDZIekJudjlmTE1WWlhRajdPdFJCVGdzeTEtbzFGVHA3Y2RCbXo1czFOVXU5bXhiNnZfOTBRcl",
+        "published_time": "Sat, 19 Dec 2026 09:00:00 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 09:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3QzNGY1ajNWRERzRVF1UnZpUTcyc2ItZzdYeDE2Y1VnekdyX0FPeEFYdXpySkwzRDZIekJudjlmTE1WWlhRajdPdFJCVGdzeTEtbzFGVHA3Y2RCbXo1czFOVXU5bXhiNnZfOTBRclktRnFsNkJqdjdsU21wZ2JRbHdvWWNTQnZWdmlVMmxvUU40UlYwNXFEVWUxeTFrQ1BRTFhUZ3l1TW5oVW1COEJyRHVueFRhT3dmNGdsOXZOZlc3bEtX?oc=5"
+      },
+      {
+        "title": "La cadena Farmacias Similares podría construir una fábrica para elevar su producción de medicamentos - Novedades de Campeche",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 19:47:51 GMT+5 | 키워드+20 | 순위:10위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOdWpqTU9VRDN1bnJuelJ3cGI2V29tYVpwRldqZjNVYXFjOTNCLU9lY0JkR1Npc1gtbHRQblltN1ZoaE5XN0xzQU1vWlNqaTBpRWRvRDN5Y1M5MjAtdkRnU0NJYURLOHFITW5DZ3JQYU",
+        "published_time": "Sat, 19 Dec 2026 19:47:51 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 19:47:51 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdWpqTU9VRDN1bnJuelJ3cGI2V29tYVpwRldqZjNVYXFjOTNCLU9lY0JkR1Npc1gtbHRQblltN1ZoaE5XN0xzQU1vWlNqaTBpRWRvRDN5Y1M5MjAtdkRnU0NJYURLOHFITW5DZ3JQYUlHbGUzSmx1b2RabWNhSXRoTlZUa1doMm9ZakVEb2JBSDJreWM?oc=5"
+      },
+      {
+        "title": "อัพเกรดน้ำพุร้อนธรรมชาติสู่ท่องเที่ยวเชิงสุขภาพต่อยอดเศรษฐกิจชุมชนผสานแพทย์แผนไทยและสมุนไพร - PRAKANNEWS",
+        "source": "",
+        "importance": 45,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Sat, 19 Dec 2026 16:24:12 GMT+5 | 키워드+10 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2gJBVV95cUxOa2ZSMGpaYUpvMHdhRXdZWkdWVmVXSnhicTlCaGRGZm5rZjFia05FY0dYNnRzRGFYQ1JreUNXM2NPNHNDYWFBUGFlTGIwLXgyMVBySVRuVGhHNUtvbmdjM1hJNnI3RWhabW9kYlhpY0",
+        "published_time": "Sat, 19 Dec 2026 16:24:12 GMT",
+        "modified_time": "",
+        "time": "Sat, 19 Dec 2026 16:24:12 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOa2ZSMGpaYUpvMHdhRXdZWkdWVmVXSnhicTlCaGRGZm5rZjFia05FY0dYNnRzRGFYQ1JreUNXM2NPNHNDYWFBUGFlTGIwLXgyMVBySVRuVGhHNUtvbmdjM1hJNnI3RWhabW9kYlhpY0JnRW9ycjlNNWk2MEJRbC1UbXg2UDIwRnhnVDJYRERMV2YwVU1uY2ljOXlYT2lFSFlVWXpvc3JNanhobUhEYVNscEt0OEk2S1gzNk00VHUyZnBvVW5DSEcxUEhDWFFVSzg0N21VcThVNkFENEg0SmdiU0lXTm5mOERReDdiaUZmZzBtdzVWdVBTWlNlY2dPTVdibG55UkpOYVVPRnJhcUR2SDFqeFJwN3hEMmlJOFhrQ01lMUdUdHljYlRiU0ptVU4xczdsbzd1NDFGUTVib0o4MWhURHBjNFViV1JmYlBTX2hDaFdIQkZOT0J3?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}

@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-16",
+  "total": 429,
+  "version": 1,
+  "generated_at": "2026-12-16T06:30:47.865039+09:00",
+  "korean": {
+    "total": 209,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 20,
+      "의약단체": 25,
+      "의약관련정부기관": 25,
+      "의료현장": 25,
+      "약국·약사": 8,
+      "의료정책·인력": 25,
+      "전통의학": 6,
+      "감염·보건": 25
+    },
+    "top_articles": [
+      {
+        "title": "가천대 길병원, 체계적이고 효율적인 전공의 수련환경 조성 위한 수련교육 플랫폼 개발",
+        "source": "경기신문",
+        "importance": 57,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:경기신문+10 | 최신:6시간+20 | 키워드+25 | 순위:147위+2",
+        "snippet": "가천대 길병원이 체계적이고 효율적인 수련환경을 조성하기 위한 수련교육 플랫폼을 개발했다. 길병원은 14일 안정열 심사평가교육부원장, 김명진 교육수련부장, 가천헬스케어텍 등 관계자들이 참석한 가운데 수련교육 플랫폼 개발 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.kgnews.co.kr/news/article.html?no=923915"
+      },
+      {
+        "title": "퇴장방지의약품, 피해구제 부담금 면제 2년 연장",
+        "source": "뉴시스",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:뉴시스+28 | 최신:6시간+20 | 키워드+5 | 순위:149위+2",
+        "snippet": "[서울=뉴시스]이소헌 기자 = 퇴장방지의약품의 의약품 부작용 피해구제 부담금을 한시적으로 면제하는 기간이 기존 2년에서 4년으로 늘었다.식품의약품안전처는 '의약품 부작용 피해구제에 관한 규정'을 개정 및 공포했다고 15일 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.newsis.com/view/NISX20261215_0003909604"
+      },
+      {
+        "title": "약가인하 본격화로 제약사 양극화 심화 전망",
+        "source": "의학신문",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:의학신문+10 | 최신:5시간+20 | 키워드+20 | 순위:149위+2",
+        "snippet": "사진[의학신문&#183;일간보사=김정일 기자] 약가인하가 본격화되면서 제네릭 의존도와 R&amp;D 역량, 재무여력에 따라 제약사별 실적 처별화가 심화될 것이란 전망이 나왔다. 한국신용평가는 최근 ‘2027년 국내 제약산업 전망’ 보고서에서 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018961"
+      },
+      {
+        "title": "리베이트 처벌 이력자 CSO 진입 제한 추진...제약사 관리책임도 강화",
+        "source": "의학신문",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:의학신문+10 | 최신:6시간+20 | 키워드+20 | 순위:150위+2",
+        "snippet": "[의학신문&#183;일간보사=이재원 기자] 정부가 불법 리베이트로 처벌받은 이력이 있는 개인과 해당 인물이 임원으로 재직 중인 법인의 의약품 판촉영업자 (CSO) 신고를 제한하는 방안을 추진한다.",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018872"
+      },
+      {
+        "title": "약가인하 본격화로 제약사 양극화 심화 전망",
+        "source": "의학신문",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:의학신문+10 | 최신:5시간+20 | 키워드+20 | 순위:110위+2",
+        "snippet": "사진[의학신문&#183;일간보사=김정일 기자] 약가인하가 본격화되면서 제네릭 의존도와 R&amp;D 역량, 재무여력에 따라 제약사별 실적 처별화가 심화될 것이란 전망이 나왔다. 한국신용평가는 최근 ‘2027년 국내 제약산업 전망’ 보고서에서 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018961"
+      },
+      {
+        "title": "[기획] 식약처, 한발 늦은 AI심사시스템 가동… 데이터 관리 허점에 규제 역량 도마",
+        "source": "매일일보",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:매일일보+10 | 최신:9시간+15 | 키워드+25 | 순위:142위+2",
+        "snippet": "앞서 식약처는 의약품 AI 심사 보조시스템 '심비'를 정식 가동했다. 2028년까지 3년간 총 223억원을 투입하는 사업으로, 의약품 허가&#183;심사에 필요한 자료 검색과 요약, 번역, 검토서 초안 작성 등을 지원한다.",
+        "published_time": "9시간",
+        "modified_time": "",
+        "time": "9시간",
+        "url": "https://www.m-i.kr/news/articleView.html?idxno=2031091"
+      },
+      {
+        "title": "&quot;위험분담약제 유연계약 확대…GLP-1 RSA 적용은 신중&quot;",
+        "source": "데일리팜",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:5시간+20 | 키워드+5 | 순위:115위+2",
+        "snippet": "국민건강보험공단이 위험분담제(RSA) 적용 약제에 약가유연계약을 확대하는 방안을 긍정적으로 검토하고 있다. 환급에 따른 행정 부담을 줄이는 방향으로 복지부와 협의 중이지만, 구체적인 계획은 아직 정해지지 않았다. 반면, ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://m.dailypharm.com/user/news/345769"
+      },
+      {
+        "title": "영업이익률 1%대…日 의약품 유통의 생존전략은?",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:5시간+20 | 키워드+10 | 순위:151위+2",
+        "snippet": "일본 의약품 유통업계가 매년 반복되는 약가인하로 1%대 영업이익률에 머물면서 수익성 확보에 고심하고 있다. 의약품 유통마진은 줄어드는 반면 인건비와 물류비 부담은 커지면서 대형 유통업체들도 비용 절감과 신규 수익원 확보에 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551464"
+      },
+      {
+        "title": "바이오 CDMO 시설기준 구체화…기존 의약품 제조시설도 인정",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:15시간+10 | 키워드+20 | 순위:155위+2",
+        "snippet": "정부는 15일 '바이오의약품 위탁개발생산 기업 등의 규제지원에 관한 특별법 시행령'을 대통령령으로 공포했다. 시행령은 바이오의약품 위탁개발생산 기업 등을 지원하기 위해 제정된 특별법에서 위임한 세부 사항을 정한 것으로 오는 ...",
+        "published_time": "15시간",
+        "modified_time": "",
+        "time": "15시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551386"
+      },
+      {
+        "title": "&quot;복수 등재 RSA 약제, 약가유연 전환 긍정 검토…의견수렴 중&quot;",
+        "source": "약사공론",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약사공론+18 | 최신:5시간+20 | 키워드+10 | 순위:116위+2",
+        "snippet": "건강보험공단이 킴리아와 림카토 등 동일 질환에 복수로 등재된 위험분담계약 (RSA) 약제의 약가유연계약 (이중계약) 전환을 긍정적으로 검토하고 있다. 제약업계의 지속적인 요청에 따라 해당 업체들의 전환 의사를 확인하고 있으며 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551470"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        23
+      ],
+      [
+        "약가",
+        18
+      ],
+      [
+        "허가",
+        11
+      ],
+      [
+        "식약처",
+        11
+      ],
+      [
+        "임상",
+        7
+      ],
+      [
+        "심사",
+        5
+      ],
+      [
+        "한약",
+        5
+      ],
+      [
+        "백신",
+        5
+      ],
+      [
+        "수출",
+        4
+      ],
+      [
+        "제네릭",
+        3
+      ],
+      [
+        "급여",
+        3
+      ],
+      [
+        "CRO",
+        2
+      ],
+      [
+        "CDMO",
+        2
+      ],
+      [
+        "비만",
+        1
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "오남용",
+        1
+      ],
+      [
+        "바이오시밀러",
+        1
+      ],
+      [
+        "항암",
+        1
+      ],
+      [
+        "FDA",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "약사공론",
+        6
+      ],
+      [
+        "의학신문",
+        5
+      ],
+      [
+        "머니투데이",
+        2
+      ],
+      [
+        "데일리팜",
+        2
+      ],
+      [
+        "한국스포츠통신",
+        2
+      ],
+      [
+        "약업닷컴",
+        2
+      ],
+      [
+        "medicaldaily.co.kr",
+        2
+      ],
+      [
+        "메드월드뉴스",
+        2
+      ],
+      [
+        "식약일보",
+        2
+      ],
+      [
+        "경기신문",
+        2
+      ],
+      [
+        "폴리뉴스",
+        1
+      ],
+      [
+        "메디칼업저버",
+        1
+      ],
+      [
+        "팜뉴스 on MSN",
+        1
+      ],
+      [
+        "뉴스더보이스헬스케어",
+        1
+      ],
+      [
+        "뉴시스",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 129,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 25,
+      "Traditional & Complementary Medicine": 4
+    },
+    "top_articles": [
+      {
+        "title": "A rural Mexican hospital combines Western and Indigenous medicine - The World from PRX",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 20:51:25 GMT+5 | 키워드+30 | 순위:13위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUnVKQ01OYUgzUm5OWU85NDZmLXZPV3dzUHdpU2F3NGV3SUx4Zl9DNW0tNzN0cWU1a1pncklvTDVpbDlwckR1QmhVT3Rwd3dZeXVMSC1zN19QWUJWUXRwWXY2TktXQzFNUFFTMTAySG",
+        "published_time": "Tue, 15 Dec 2026 20:51:25 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 20:51:25 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUnVKQ01OYUgzUm5OWU85NDZmLXZPV3dzUHdpU2F3NGV3SUx4Zl9DNW0tNzN0cWU1a1pncklvTDVpbDlwckR1QmhVT3Rwd3dZeXVMSC1zN19QWUJWUXRwWXY2TktXQzFNUFFTMTAySG1xLXNwQ0pyWEZLUTRWZzNaTXdkLXNhakxaOExfVnoyajBULXk0Y2w5X1Jxdm5XeEljaUFVODR0TDc?oc=5"
+      },
+      {
+        "title": "For Vietnamese traditional medicine to become truly scientific, modern, and accessible to the masses. - Vietnam.vn",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 11:34:18 GMT+5 | 키워드+30 | 순위:14위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzNJaDd1dGNZMUpJTGhqY1RISHg0dzlDckt2LXRLZU54akdQS041YTE5RllkOU9wdkppckcxYmpVVC1zS0lyWVlURkNETjNrOUdOU0NwMFZZbW1Cbkk4eWgwdmo5bjRxMmczSHVSOV",
+        "published_time": "Tue, 15 Dec 2026 11:34:18 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 11:34:18 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzNJaDd1dGNZMUpJTGhqY1RISHg0dzlDckt2LXRLZU54akdQS041YTE5RllkOU9wdkppckcxYmpVVC1zS0lyWVlURkNETjNrOUdOU0NwMFZZbW1Cbkk4eWgwdmo5bjRxMmczSHVSOV8waG1xSEJkOFlOTUtIN3I0akw2NUhsSmN0YnZJc0plbDBGLUt5c1Z3TzFFRnc?oc=5"
+      },
+      {
+        "title": "Zydus Lifesciences Eyes a $1.5 Billion Drug Market: Why Is It Buying a Drug That Isn't Even Ready Yet? - Trade Brains",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 11:30:38 GMT+5 | 키워드+30 | 순위:140위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdE4tREpESkhKV0l6U2s1cnlrRmdCMHJSZXpvcjNwMGFCRl9PM3A3c2pObWRjRmh3clFkbzlqblFCQW43TXZsSl9DekdSMnRvOEw0N2F1aS1oTVNFa21xVTNacHFlbjRSVkF0VTdpMU",
+        "published_time": "Tue, 15 Dec 2026 11:30:38 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 11:30:38 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdE4tREpESkhKV0l6U2s1cnlrRmdCMHJSZXpvcjNwMGFCRl9PM3A3c2pObWRjRmh3clFkbzlqblFCQW43TXZsSl9DekdSMnRvOEw0N2F1aS1oTVNFa21xVTNacHFlbjRSVkF0VTdpMURyb1l5Und4a3VRUE1IWl9jSzV4SXpuNl9rcUdpS2J6ZW5nd0VoVWZFZHRreTFLWHdVb0htOGd2YWFvd09oek9FV0RMSFNLZmpDT3c3bURicVNkdTc3Y3RVTXJfaU1hcmQ0eGZZ?oc=5"
+      },
+      {
+        "title": "Major deals involving US drugmakers and biotechs over the past decade - Reuters",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 20:10:03 GMT+5 | 키워드+30 | 순위:141위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPemNiOGU5cEtBVWJWQUI3QUhSN1JGanlkSElLVTdaalQxb1hnd3pDNndWOU9rX2ZPdHZudm04WEN4R2h3TEJsTzh3enZBTTVrQW93d25veVc3MWdadmEzMW9UU2VMZmJvWVBPUXRvNz",
+        "published_time": "Tue, 15 Dec 2026 20:10:03 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 20:10:03 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPemNiOGU5cEtBVWJWQUI3QUhSN1JGanlkSElLVTdaalQxb1hnd3pDNndWOU9rX2ZPdHZudm04WEN4R2h3TEJsTzh3enZBTTVrQW93d25veVc3MWdadmEzMW9UU2VMZmJvWVBPUXRvNzZBS1RaWDZYOHlBYWk3STVTcFhvX2E5S2xFUVpRNGJrSURxUG0wMEc0dUl5YmN3RXNXbTlTZ3ZRS0tPek03aU1CWEZvdDd2dmtSQnlocFcyb24ySGFreGROcmRSSjNJUQ?oc=5"
+      },
+      {
+        "title": "Novartis drug cleared for severe autoimmune disease - STAT",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 15:31:31 GMT+5 | 키워드+30 | 순위:143위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjVTZmtzRVNwLUVua2lFVjJ6Z1pYaVRWbURkVE1nWXl6THdSNnRQWWJ0NkVFYXAxUzE5TUxoLTBfVVR4cDduWGxaampMdlp3bWZlUWhhSEFpUEV2NVU5TDc5UzhGQTdCV3NVSWQ2Yk",
+        "published_time": "Tue, 15 Dec 2026 15:31:31 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 15:31:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjVTZmtzRVNwLUVua2lFVjJ6Z1pYaVRWbURkVE1nWXl6THdSNnRQWWJ0NkVFYXAxUzE5TUxoLTBfVVR4cDduWGxaampMdlp3bWZlUWhhSEFpUEV2NVU5TDc5UzhGQTdCV3NVSWQ2YkNVNUJXUEFCQ3hleURqcXhKTS0yZXFRX1ZPVkVNUENDYmVSUmtaN29jWXFKNVF4Z3BYTTQw?oc=5"
+      },
+      {
+        "title": "Factbox-Major deals involving US drugmakers and biotechs over the past decade By Reuters - Investing.com",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 15:45:36 GMT+5 | 키워드+30 | 순위:145위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQX3ZQbmpGU2R4c1NJTTZyUmlNbGJ6ODhNZnNPYmJlUkdlTjN1a2VPSENWeXMwYlZqN3RjdTEyb1AtQ2ZPbFcwYUhyOXMxbmIyWlU5anAxbjNMS0dKSFBTdllHZzN4VFZqaE1iOWxFNk",
+        "published_time": "Tue, 15 Dec 2026 15:45:36 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 15:45:36 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX3ZQbmpGU2R4c1NJTTZyUmlNbGJ6ODhNZnNPYmJlUkdlTjN1a2VPSENWeXMwYlZqN3RjdTEyb1AtQ2ZPbFcwYUhyOXMxbmIyWlU5anAxbjNMS0dKSFBTdllHZzN4VFZqaE1iOWxFNktMSkV1bWRZSDlVNzhhMHAxclc0ZGpKR3UwdmhJdnp3d1NJcjM0aElORmJHZ09KTTduTDFFRnFHNm5YMTUxOXJWdXR5WEtabzhjT0Z3cG9SMnJ5Tk1XdXFGTFhrQWxwUQ?oc=5"
+      },
+      {
+        "title": "AstraZeneca Bets Up to $11.3 Billion on Rhythm’s Rare Disease Drugs - TradingView",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 17:12:27 GMT+5 | 키워드+30 | 순위:146위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQXzkxZk1vUXlUV05iMWlWc2hJdU5YOWN4bEJoZUtDNU5mLW85WWl1Rnd5ZkRjQXFFNDVlWFZpTEx2Qk05cGRqQlhlNDVXeFcxNmR4aEw5OElvTTV3NGVaM05tOUR1REhHdEhZX0tPWj",
+        "published_time": "Tue, 15 Dec 2026 17:12:27 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 17:12:27 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQXzkxZk1vUXlUV05iMWlWc2hJdU5YOWN4bEJoZUtDNU5mLW85WWl1Rnd5ZkRjQXFFNDVlWFZpTEx2Qk05cGRqQlhlNDVXeFcxNmR4aEw5OElvTTV3NGVaM05tOUR1REhHdEhZX0tPWjRaMm90WFRiNFNqa0YtV0xrN0xkdFBtMWg4TVh2QnNlMkN1SG45SmdDb3VPNjRDaHhYQW1iaUlsY2w1ckgyc2M2TnlaOUtvd3B4TV9JUjRUTVJtX0pwMXc?oc=5"
+      },
+      {
+        "title": "Leiomyosarcoma Drug Market Expected to Reach $1.76 Billion by 2030 Driven by Robust Industry Expansion - EIN News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 14:30:00 GMT+5 | 키워드+30 | 순위:151위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUExMSGVldVpCWWFoS1FDY2FLYmRIcTV6blY1S1A3cl9MbGY2bWdsVGRFWjJrdVR6U2RqcmdOZXREdnFYbEhHWkkzQVNGcWVfUEIzN1pEc3FYZHV4UnZ2cFJuemVObVNjYWdla0ZrOE",
+        "published_time": "Tue, 15 Dec 2026 14:30:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 14:30:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUExMSGVldVpCWWFoS1FDY2FLYmRIcTV6blY1S1A3cl9MbGY2bWdsVGRFWjJrdVR6U2RqcmdOZXREdnFYbEhHWkkzQVNGcWVfUEIzN1pEc3FYZHV4UnZ2cFJuemVObVNjYWdla0ZrOE5lYmx4R3VTdEptUFpNMkNIRTUwR29IcXpkSGJCQ1VHdFJ0STZISGVsVW1qSkQ1OU04U3BsQWZOVUtUNnMySGd0NWU1SmhZSEotSU9QaUpySldRSWZjVzl6UEg0bmlzbWplTG5nRjd1UlBOeGc?oc=5"
+      },
+      {
+        "title": "Matched-Donor Transplants Outperform Drug Therapy for Aplastic Anemia - Mirage News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 15:04:00 GMT+5 | 키워드+30 | 순위:154위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3hWa2NNUjhzMF9rTzBJVjQtN2tjd3pPbTFGVV9aWlkzQ0JTcGw5WFFPMTBQcGY5V3JYZ0xnYnJGeFVwZkVaNWZibkJKZDVSeXRHRlJWNTJOcjgwa0NoUVlZMVVuWVpSWkhKU2JhU2",
+        "published_time": "Tue, 15 Dec 2026 15:04:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 15:04:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3hWa2NNUjhzMF9rTzBJVjQtN2tjd3pPbTFGVV9aWlkzQ0JTcGw5WFFPMTBQcGY5V3JYZ0xnYnJGeFVwZkVaNWZibkJKZDVSeXRHRlJWNTJOcjgwa0NoUVlZMVVuWVpSWkhKU2JhU2ZCbGlLUU5pVmFneGVpcjJtQ0ZRVQ?oc=5"
+      },
+      {
+        "title": "The Global Medulloblastoma Drug Market Is Projected to Grow at an 8.2% CAGR Throughout the Forecast Period - EIN News",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 15:45:00 GMT+5 | 키워드+30 | 순위:156위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVF9OQ0NaU2lETjBieC12dGl1dWJqT01XVG5KejB4SVhEUHFROWxqbmdyZ2ZrdXVubm1IVU96OUEwSXc0SjNwOHR0QlZPeHR3MWJVQ0M3cDE5YWdJQllQRUZJemRyZl8xUWZKRWVVdl",
+        "published_time": "Tue, 15 Dec 2026 15:45:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 15:45:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVF9OQ0NaU2lETjBieC12dGl1dWJqT01XVG5KejB4SVhEUHFROWxqbmdyZ2ZrdXVubm1IVU96OUEwSXc0SjNwOHR0QlZPeHR3MWJVQ0M3cDE5YWdJQllQRUZJemRyZl8xUWZKRWVVdlNZTC15cHBuX0V0U1BOYlF5bnhiS2s1M3lsZEZOcUE5cWhVWUVoVUVtVXYwUFh0RUZNQXRoR2paaG9DRzhqamNLbzdPUGkwb05ObGtsc2dtU3V3SG5MQjlWd1JyY0M4VVpUTHFiTHJLVmFGZ2dwU05GWQ?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        19
+      ],
+      [
+        "obesity",
+        11
+      ],
+      [
+        "approval",
+        8
+      ],
+      [
+        "pricing",
+        4
+      ],
+      [
+        "manufacturing",
+        4
+      ],
+      [
+        "GLP-1",
+        3
+      ],
+      [
+        "biosimilar",
+        3
+      ],
+      [
+        "clinical trial",
+        3
+      ],
+      [
+        "generic",
+        3
+      ],
+      [
+        "recall",
+        3
+      ],
+      [
+        "inspection",
+        2
+      ],
+      [
+        "safety",
+        2
+      ],
+      [
+        "vaccine",
+        1
+      ],
+      [
+        "quality",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 91,
+    "languages": {
+      "French / 프랑스어": 8,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 10,
+      "Portuguese / 포르투갈어": 10,
+      "Dutch / 네덜란드어": 2,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 0,
+      "Turkish / 터키어": 1,
+      "Russian / 러시아어": 10,
+      "Japanese / 일본어": 1,
+      "Chinese Simplified / 중국어": 1,
+      "Chinese Traditional / 대만": 3,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 3,
+      "Indonesian / 인도네시아어": 4,
+      "Hindi / 힌디어": 10,
+      "Arabic / 아랍어": 7,
+      "Hebrew / 히브리어": 1,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "Indonesia dan India Perkuat Kemitraan Industri, Bidik Farmasi hingga Semikonduktor - pontianakinfo.disway.id - Disway",
+        "source": "",
+        "importance": 58,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 19:38:00 GMT+5 | 키워드+25 | 순위:5위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRS1BZ0stMjgwWXRnOW9RSDR4SnROOUJnc3NjODl6Ty1ZbllCWVdseE5jdmpFWExuaHlSdnYzVDhmd1U3VnJkZmYxUEtKZV9vQW84cUFCekFoNDQ2NThUQ0JmU2luMFo0ZG91YlA0OE",
+        "published_time": "Tue, 15 Dec 2026 19:38:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 19:38:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRS1BZ0stMjgwWXRnOW9RSDR4SnROOUJnc3NjODl6Ty1ZbllCWVdseE5jdmpFWExuaHlSdnYzVDhmd1U3VnJkZmYxUEtKZV9vQW84cUFCekFoNDQ2NThUQ0JmU2luMFo0ZG91YlA0OEx0ZzMzeVhvc1h6VE9WN2EzTWxWRXVxeklmZWNlc0dWUl9UQ1Y0V1FVQWJlZE53WF9DazNSN0h2VUdzaDVKTU1zQ2VaWms3QUNsNzNlaThpWnlYXzA3R1RoUdIBwAFBVV95cUxOa2pWTzl6Y0NkRmRiM19LSTNpWGEtWmtMUzRtTHhkWXdXZDdzMFlFVHhJR1ZMZ2hnajZxR1BaQ1ZLVE1wX1MzQV82SThTUW5nd3hra3NOTHhNa1BYQTFzM3JWMzNRTC1BU0Y5QzNNZWR3QVRKeFRnMzZtSng3SEdseHNTTUxBUUdrVElhTXZzTk1ZOE1mcGxUNU5FWlVxOWZEaUQ4ZjM0ZWoyd19CZnNtWDJlX0RlWjRlTDhnQmYtbEs?oc=5"
+      },
+      {
+        "title": "富士製薬 ラクオリア創製のテゴプラザン、日本で開発・商業化へ／中外、リンパ腫薬グローフィタマブを申請 など｜製薬業界きょうのニュースまとめ読み（2026年12月15日） - Answers（アンサーズ）",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 09:04:00 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wSUFqeFhjOURabW5PeHZRa2xLYVJhTVVMSlVNeVJ5elRrcHJXbDUwYWZzWnJmWFJWSVF6SnYtRlM1cGF5dFJUT0RwdlpFX09aVzdoQVVwYw?oc=5\" target=\"_blank\">富士製薬 ラクオリ",
+        "published_time": "Tue, 15 Dec 2026 09:04:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 09:04:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wSUFqeFhjOURabW5PeHZRa2xLYVJhTVVMSlVNeVJ5elRrcHJXbDUwYWZzWnJmWFJWSVF6SnYtRlM1cGF5dFJUT0RwdlpFX09aVzdoQVVwYw?oc=5"
+      },
+      {
+        "title": "Jamu Umu Ayub Hadirkan Racikan Herbal Tradisional dengan Sentuhan Kekinian - RRI.co.id",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 09:37:00 GMT+5 | 키워드+25 | 순위:8위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQzdjUzF4OGM0OHNMN3lCWUpraTVObTJBRGhFcTAxX0twWUh5cXNhRjM2eDA1Si1OUzJPcUgwYmRtTDQ0d2VnRkhQa09jd1VDWnJndWg1UTdWbUVBYnRzOFh6cU1LSVd3R1VJNU9JZj",
+        "published_time": "Tue, 15 Dec 2026 09:37:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 09:37:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQzdjUzF4OGM0OHNMN3lCWUpraTVObTJBRGhFcTAxX0twWUh5cXNhRjM2eDA1Si1OUzJPcUgwYmRtTDQ0d2VnRkhQa09jd1VDWnJndWg1UTdWbUVBYnRzOFh6cU1LSVd3R1VJNU9JZjFObFNZX3RLWjBsdU5aSGwtdGtuRmM3bjk1YlpZYW5HMGlZaTYwcU9IMHRDQnA1MklmZ09lMGt1TVlxbzM5WEdNRzV1dGJHWDFfdDVJWFhfZU8?oc=5"
+      },
+      {
+        "title": "中國製藥業複製超大規模戰略重塑全球醫藥市場格局 - GeneOnline",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 18:31:37 GMT+5 | 키워드+20 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixgJBVV95cUxQSFl3VVNSTzRzM25odEFUY0p0VzdNdmNjZmRIekJMWldPeXRoOUQtNzd5ejl6MUwtRkpvazVxT2RZTzVjeEZzbWlRb1l1WWV3bWYwT2NuX2dJS2NjYUpNMW5LQ2ktRk4tYnBaRXhCeC",
+        "published_time": "Tue, 15 Dec 2026 18:31:37 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 18:31:37 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQSFl3VVNSTzRzM25odEFUY0p0VzdNdmNjZmRIekJMWldPeXRoOUQtNzd5ejl6MUwtRkpvazVxT2RZTzVjeEZzbWlRb1l1WWV3bWYwT2NuX2dJS2NjYUpNMW5LQ2ktRk4tYnBaRXhCeC0xS0RSaThuckJrSEdkWTFtMU1qQWtxaE1VZ1dib0tXZDhicFd4SFZIY1lVa3ZuTF9ybWZpekt0bUx3ZlRNMnEwcEw3Vk5ndi1Ka3g3U1c4S1F2UzZnYjlfNDJ5dkExdUFZeS1sVVE1LVhUT1dFdUptWmRScEV2bTNIVGVXM2dpR21uclpCRzdkYnhLenRKeGJuQk9ZcnFnWTN2b01PbzJQSkxaSUpCTWRZN3dsMEhrUWhGZlFGY2RKMlV2T0ZTQTJmVkozdDE5ZktzZzQtaGNNMlZzOXF3UQ?oc=5"
+      },
+      {
+        "title": "Vi phạm nhập khẩu thuốc, Dược phẩm Hoàng Đức bị truy thu thuế gần 16 tỷ đồng - Tạp chí Tài chính Doanh nghiệp",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Tue, 15 Dec 2026 08:10:00 GMT+5 | 키워드+30 | 순위:33위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPQTFLci1na0tiUktIRDFrZDJhM0tVOE5BVjlQRjZleTFSNFBiN3ZQWlE1ZjJqMERFWi1zSUxVd2dXazhQSnppVVNqTzIxN0tONkJnQ3dtNWlCMVk4U0NJYXZBdnJrbll4QlF1Rkg3OV",
+        "published_time": "Tue, 15 Dec 2026 08:10:00 GMT",
+        "modified_time": "",
+        "time": "Tue, 15 Dec 2026 08:10:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQTFLci1na0tiUktIRDFrZDJhM0tVOE5BVjlQRjZleTFSNFBiN3ZQWlE1ZjJqMERFWi1zSUxVd2dXazhQSnppVVNqTzIxN0tONkJnQ3dtNWlCMVk4U0NJYXZBdnJrbll4QlF1Rkg3OV8zUEFvYzBTSXNCWC1nSUVzMUhhNWxPRzRrT0d5d3JDcEQ4SVJha2NnZXFUMktwODJoRldYcTY4T29lOFhOQmM4TDVqX05rTk56cFJBb3RiZw?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}

@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-22",
+  "total": 386,
+  "version": 1,
+  "generated_at": "2026-12-22T06:30:38.049133+09:00",
+  "korean": {
+    "total": 190,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 20,
+      "의약단체": 25,
+      "의약관련정부기관": 25,
+      "의료현장": 25,
+      "약국·약사": 2,
+      "의료정책·인력": 16,
+      "전통의학": 2,
+      "감염·보건": 25
+    },
+    "top_articles": [
+      {
+        "title": "[결산] 439일 릴레이 집회 종료…약사&#183;한약사 교차고용 제한 첫발",
+        "source": "메디파나 뉴스",
+        "importance": 74,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:5시간+20 | 키워드+20 | 순위:11위+10",
+        "snippet": "30여년간 이어져 온 약사&#183;한약사 간 업무 범위 갈등이 올해 입법적 해결의 실마리를 찾았다. 약국 개설자의 면허 범위를 기준으로 교차고용에 따른 업무를 제한하는 법안이 국회 상임위를 통과하면서다. 지난 11월 24일 국회 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424683"
+      },
+      {
+        "title": "“전공의 수련 혁신”…고대의료원, 교육 성과 발표",
+        "source": "뉴시스",
+        "importance": 70,
+        "stars": "⭐⭐⭐⭐",
+        "evidence": "출처:뉴시스+28 | 최신:5시간+20 | 키워드+20 | 순위:145위+2",
+        "snippet": "[서울=뉴시스]전종보 기자 = 인구 고령화와 의료기술 발전으로 의료 수요가 복잡하고 다양해지는 시대에 의료인 수련 환경 개선과 수련의 질 제고는 더욱 중요해지고 있다. 의료인에게 요구되는 역량도 질환에 대한 전문지식과 임상술기뿐 아니라 환자와의 의사소통, 의료진 간 협업 등으로 확대될 것이라는 전망이 나온다. 이에 맞춰 의료기관에서는 진료 경험을 쌓는 데 ",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.newsis.com/view/NISX20261221_0003917980"
+      },
+      {
+        "title": "[2026년 결산] 혁신형 제약기업 기준 상향…약가 연동 '핵심 잣대' 부상",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:5시간+20 | 키워드+10 | 순위:115위+2",
+        "snippet": "&#169;약업신문=김홍식 기자약가제도 개편과 맞물려 올해 제약업계의 경영 전략을 좌우한 또 하나의 정책 축은 '혁신형 제약기업 인증제'의 전면 개편이다. 보건복지부는 올해 7월 30일 제도 도입 14년 만에 혁신형 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=all&amp;nid=336603"
+      },
+      {
+        "title": "고려대의료원, 'ACGME 미팅'서 수련교육 혁신 성과 발표",
+        "source": "메디파나 뉴스",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:메디파나 뉴스+24 | 최신:4시간+20 | 키워드+10 | 순위:151위+2",
+        "snippet": "고려대의료원은 지난 5일부터 7일까지 미국 시카고에서 열린 '2026 ACGME 국제 허브리더 미팅'에 참가해 전공의 수련교육 혁신 성과를 발표했다고 21일 밝혔다. 국제 허브리더 미팅은 미국 전공의&#183;전임의 수련교육 인증기관인 ACGME(Accreditation Council for Graduate Medical Education)가 매년 개최하는",
+        "published_time": "4시간",
+        "modified_time": "",
+        "time": "4시간",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424726"
+      },
+      {
+        "title": "[2026년 결산]약가제도 대수술…국내 제약산업 생존전략 시험대",
+        "source": "의학신문",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:의학신문+10 | 최신:4시간+20 | 키워드+20 | 순위:116위+2",
+        "snippet": "이번 약가제도 개편에 따라 신규 등재 제네릭의 상한금액 산정률이 기존 오리지널 대비 53.55%에서 45%로 낮아졌으며, 2027년 4월부터는 기등재 의약품 1만 2천여 품목에 대한 단계적 약가 인하가 본격화된다. 1년차에는 ...",
+        "published_time": "4시간",
+        "modified_time": "",
+        "time": "4시간",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019073"
+      },
+      {
+        "title": "[보도참고] 식약처, 바이오의약품 공동심사 'OPEN' 활성화 나선다",
+        "source": "한국사회복지저널",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:한국사회복지저널+10 | 최신:5시간+20 | 키워드+20 | 순위:160위+2",
+        "snippet": "식약처, 바이오의약품 해외 규제기관 공동심사 ‘OPEN’ 활성화 나선다｢바이오의약품 규제기관 간 공동심사 절차｣ 공무원 지침서 개정- 공동심사 참여 경험 반영&#183;&#183;&#183; 사전 협의부터 (변경)허가까지 단계별 절차 안내 추가식품의약품안전처(처장 오유경) 소속 식품의약품안전평가원(원장 강석연) ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.ksw-news.com/news/articleView.html?idxno=3078967"
+      },
+      {
+        "title": "미 FDA 승인 거부 74%가 제조 문제…임상보다 높은 생산 시설 문턱",
+        "source": "글로벌이코노믹",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:글로벌이코노믹+10 | 최신:6시간+20 | 키워드+20 | 순위:166위+2",
+        "snippet": "신약 임상시험을 마치고도 생산 설비와 공정 관리 문제를 해결하지 못해 미국 허가가 미뤄지는 사례가 계속되고 있다. 미국 식품의약국(FDA)이 지난달 30일 기준으로 공개한 최종보완요구서(CRL) 467건 가운데 74%에서 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.g-enews.com/article/Economy/2026/12/202612212253248717fda4f5ab74_1"
+      },
+      {
+        "title": "FDA, 40년 만에 임상 규제 대대적 개편 추진…K바이오 美 임상 진입 빨라지나",
+        "source": "더바이오",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:더바이오+10 | 최신:4시간+20 | 키워드+20 | 순위:167위+2",
+        "snippet": "[더바이오 성재준 기자] 미국 식품의약국(FDA)이 약 40년 만에 임상시험 규제 체계의 대대적인 개편을 추진한다. 이번 개편으로 글로벌 신약 개발에 속도가 붙는 것은 물론, 국내 제약바이오 기업들의 미국 임상 진입에 필요한 ...",
+        "published_time": "4시간",
+        "modified_time": "",
+        "time": "4시간",
+        "url": "https://www.thebionews.net/news/articleView.html?idxno=31627"
+      },
+      {
+        "title": "고대의료원, 역량 중심 전공의 수련교육 혁신 확산 나선다",
+        "source": "의학신문",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:의학신문+10 | 최신:1시간+20 | 키워드+20 | 순위:143위+2",
+        "snippet": "고대의료원 (의무부총장 겸 의료원장 윤을식)은 최근 미국 시카고에서 열린 ‘2026 ACGME 국제 허브리더 미팅’에 참가해 전공의 수련교육 개선 성과와 향후 발전 방향을 공유했다고 21일 밝혔다.",
+        "published_time": "1시간",
+        "modified_time": "",
+        "time": "1시간",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019406"
+      },
+      {
+        "title": "고려대의료원, 전공의 수련교육 혁신 확대…국내 수련기관과 성과 공유",
+        "source": "로이슈",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:로이슈+10 | 최신:6시간+20 | 키워드+20 | 순위:144위+2",
+        "snippet": "고려대학교의료원이 글로벌 기준을 반영한 전공의 수련교육 체계를 구축하고 국내 수련기관과 혁신 사례를 공유하고 있다. 전공의 개인별 역량과 성장 단계에 맞춘 교육을 확대해 수련의 질을 높인다는 목표다.고려대의료원의 2027년도 상반기 레지던트 1년 차 모집 인원은 119명으로 국내 수련기 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.lawissue.co.kr/view.php?ud=202612211507376447204ead0791_12"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        23
+      ],
+      [
+        "식약처",
+        14
+      ],
+      [
+        "약가",
+        9
+      ],
+      [
+        "백신",
+        9
+      ],
+      [
+        "수출",
+        7
+      ],
+      [
+        "심사",
+        6
+      ],
+      [
+        "임상",
+        6
+      ],
+      [
+        "비만",
+        5
+      ],
+      [
+        "급여",
+        4
+      ],
+      [
+        "한약",
+        3
+      ],
+      [
+        "FDA",
+        3
+      ],
+      [
+        "특허",
+        3
+      ],
+      [
+        "허가",
+        2
+      ],
+      [
+        "바이오시밀러",
+        2
+      ],
+      [
+        "제네릭",
+        1
+      ],
+      [
+        "항암",
+        1
+      ],
+      [
+        "공급망",
+        1
+      ],
+      [
+        "CDMO",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "의학신문",
+        5
+      ],
+      [
+        "한국사회복지저널",
+        2
+      ],
+      [
+        "메디파나 뉴스",
+        2
+      ],
+      [
+        "보건신문",
+        2
+      ],
+      [
+        "재경일보",
+        2
+      ],
+      [
+        "약업닷컴",
+        1
+      ],
+      [
+        "데일리팜",
+        1
+      ],
+      [
+        "미디어펜 on MSN",
+        1
+      ],
+      [
+        "메디포뉴스",
+        1
+      ],
+      [
+        "메디컬투데이 on MSN",
+        1
+      ],
+      [
+        "글로벌이코노믹",
+        1
+      ],
+      [
+        "더바이오",
+        1
+      ],
+      [
+        "전자신문 on MSN",
+        1
+      ],
+      [
+        "IT 조선 on MSN",
+        1
+      ],
+      [
+        "medicaldaily.co.kr",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 111,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 25,
+      "Pharma Policy": 25,
+      "Pharma Associations": 25,
+      "Regulatory Agencies": 6,
+      "Traditional & Complementary Medicine": 5
+    },
+    "top_articles": [
+      {
+        "title": "Lancang-Mekong experts gather in Cambodia to advance regional traditional medicine cooperation - Xinhua",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 09:05:45 GMT+5 | 키워드+30 | 순위:16위+5",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1sdnZRUlZJRWRBTGp1WFJyN1E0N1lzT2tJemppdG1LUjkwaEdIMlV5dU1xRW8yazRWYlpsT0VHdTRjNExTRkpaVzNjVDB3VGprb3hqWVk1UzdVUnd4OUtsWjlxZ3p6ZXhSS3FsV1l2MC",
+        "published_time": "Mon, 21 Dec 2026 09:05:45 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 09:05:45 GMT",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sdnZRUlZJRWRBTGp1WFJyN1E0N1lzT2tJemppdG1LUjkwaEdIMlV5dU1xRW8yazRWYlpsT0VHdTRjNExTRkpaVzNjVDB3VGprb3hqWVk1UzdVUnd4OUtsWjlxZ3p6ZXhSS3FsV1l2MC1rbDBKQXNNRnRQZ1Y?oc=5"
+      },
+      {
+        "title": "Patient safety at centre of traditional medicine regulatory reforms - ZBC NEWS",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 12:33:52 GMT+5 | 키워드+30 | 순위:18위+5",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxONGE0dkRNU2hfdUJNVnBwRnVEclRjcmduc2NiUzFmcmloeC1vZGZmc19Ia3AxR04wa2xDRnhhdGJMc0FzemFvSjBkVm1Ld0M0WmhDNXVaWi1YUll6R3JKdnhlSkczZURJdUZWN1JnMD",
+        "published_time": "Mon, 21 Dec 2026 12:33:52 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 12:33:52 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONGE0dkRNU2hfdUJNVnBwRnVEclRjcmduc2NiUzFmcmloeC1vZGZmc19Ia3AxR04wa2xDRnhhdGJMc0FzemFvSjBkVm1Ld0M0WmhDNXVaWi1YUll6R3JKdnhlSkczZURJdUZWN1JnMDF3YmQ5c2pYd2RrVk1GUTNjb0xZS1BYdE9FTWVMdUplU3dDRG0yQmw2YlJB?oc=5"
+      },
+      {
+        "title": "Sustained remission documented in a patient receiving Chinese medicine for membranous nephropathy - EurekAlert!",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 19:50:37 GMT+5 | 키워드+30 | 순위:19위+5",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE44VEwwSWlqYktVdnN3Ny1ZaUVNR0RiSE1KTXZsckpSazhQRUhCRy1jNlJZbEZGLUhRWmItSjF1OGx2ckxWSGRjbHlwNXNZeDZpYlZDUEFHVy1wRXQ0?oc=5\" target=\"_blank\">Sus",
+        "published_time": "Mon, 21 Dec 2026 19:50:37 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 19:50:37 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44VEwwSWlqYktVdnN3Ny1ZaUVNR0RiSE1KTXZsckpSazhQRUhCRy1jNlJZbEZGLUhRWmItSjF1OGx2ckxWSGRjbHlwNXNZeDZpYlZDUEFHVy1wRXQ0?oc=5"
+      },
+      {
+        "title": "FDA Approves First Generic Esketamine Nasal Spray for Depression - Drug Topics",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 20:41:29 GMT+5 | 키워드+30 | 순위:296위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWM3WG1pVWVha1NvNHNzcnFRaV9aWDFYLU1rVHRLM0NKdE9mcm01WDNRUExhdUlxVHRnV2lKcmZFVEZIZ285UngyYV9ZSW54NUFZSkJxeHF0MEplaHB1U3JDU0tpUlB6NWprZ0lsTC",
+        "published_time": "Mon, 21 Dec 2026 20:41:29 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 20:41:29 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWM3WG1pVWVha1NvNHNzcnFRaV9aWDFYLU1rVHRLM0NKdE9mcm01WDNRUExhdUlxVHRnV2lKcmZFVEZIZ285UngyYV9ZSW54NUFZSkJxeHF0MEplaHB1U3JDU0tpUlB6NWprZ0lsTC1sMmpWZGNRZjlfOW1fckcxelZKUmRaNEwwTGhWeUlRTkVVakZxMWxPZThWMW0?oc=5"
+      },
+      {
+        "title": "Novartis immune drug inherited in buyout deal stumbles in latest key test - BioPharma Dive",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 17:29:14 GMT+5 | 키워드+30 | 순위:297위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNTXFONll2RUE5a2ZHSjJKOWZDRE9YOUgwODM3QndZS19pRVBNRnV5UGloMzdNaUZaNXdWMTRFaG44Y3lnYmZzNW1YTU9VcndEUTdzMXhobUo0eWEwbFotTDdCa0cyX2VkM3BWVU5jTD",
+        "published_time": "Mon, 21 Dec 2026 17:29:14 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 17:29:14 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTXFONll2RUE5a2ZHSjJKOWZDRE9YOUgwODM3QndZS19pRVBNRnV5UGloMzdNaUZaNXdWMTRFaG44Y3lnYmZzNW1YTU9VcndEUTdzMXhobUo0eWEwbFotTDdCa0cyX2VkM3BWVU5jTDBINEZBNmNNZXY0VkJDRVByQ0NOTDVEQU1zNlZaTHpCN295ZWZaN0o5TXFodGlZaTFiQVlXd0F0TzE1UmVhcEpGR1BhM3Q?oc=5"
+      },
+      {
+        "title": "Atea Pharmaceuticals relocates headquarters as it prepares for first drug submission - The Business Journals",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 10:30:00 GMT+5 | 키워드+30 | 순위:302위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5IakdLMnp6VEhWR1FzZThBWFNJd3FGRWpJRHBnVlE1YU51WXR0UDdNNTFEYVdGdUR0SnV0Y0xrNktuY0p3Z2MtSVRGT19MVjZYSjRTZGhlLXlYdzVPYUdQdDZYU2dpenM4SzdSdVNBVG",
+        "published_time": "Mon, 21 Dec 2026 10:30:00 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 10:30:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IakdLMnp6VEhWR1FzZThBWFNJd3FGRWpJRHBnVlE1YU51WXR0UDdNNTFEYVdGdUR0SnV0Y0xrNktuY0p3Z2MtSVRGT19MVjZYSjRTZGhlLXlYdzVPYUdQdDZYU2dpenM4SzdSdVNBVGpJbUw4dDR2RXowUQ?oc=5"
+      },
+      {
+        "title": "Zealand Pharma announces US FDA acceptance of New Drug - GlobeNewswire",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 16:00:00 GMT+5 | 키워드+30 | 순위:303위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipAJBVV95cUxNQnN5S2xRNTdYUGktYjhDOF9PME1vNXNBc3NaSDNlU0NhZENvcVV6WjBEbDlZQ241b2N2Y3oyc1pCdGd4Yy0yUDZBOFlTWG9RWVdfcEdLRVN1QmZpSXRhNjZnMVAydUJsYU9NdkVZTj",
+        "published_time": "Mon, 21 Dec 2026 16:00:00 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 16:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNQnN5S2xRNTdYUGktYjhDOF9PME1vNXNBc3NaSDNlU0NhZENvcVV6WjBEbDlZQ241b2N2Y3oyc1pCdGd4Yy0yUDZBOFlTWG9RWVdfcEdLRVN1QmZpSXRhNjZnMVAydUJsYU9NdkVZTjgtNEJMbFlNYlJPM1NhbW54SnZrbE9Nc3VRNkxodTh2UFNuX1RjaXRzdVpuX3JkZkpheFdWV0VIQXp3d3NQUms3R25RaGhMMGh2YzFJbkZnUVNQYkwwUnJtTjBaSnI4dlNWUm5DTUt1djdBT1RYQUplRVJ5T3hJaEh1TGdVSDlmeVlTcUZ1VG9aOGoxcjRUSllmYWt6M1laMHV3WWhRQ25pV3pxQWxtd0NaNmRaV2M2RTBHOXNn?oc=5"
+      },
+      {
+        "title": "Alembic Pharma Gets USFDA Final Approval for Generic Depression Drug Trintellix (Vortioxetine) Tablets - Medical Dialogues",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 17:43:15 GMT+5 | 키워드+30 | 순위:305위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRnNsaFVvY0tnbjNxdDJhYXdhQ0pCaXZoUEtCVkkwUEpkUVRHSzFfLUpfTEVNaXBPSUUwbmlmbE85bEZnRUw1cWZLdTY1NmtfbUlFTmdnMHdUNnlaSGh3UlVRaTQxamhld1pxOFd3RW",
+        "published_time": "Mon, 21 Dec 2026 17:43:15 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 17:43:15 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRnNsaFVvY0tnbjNxdDJhYXdhQ0pCaXZoUEtCVkkwUEpkUVRHSzFfLUpfTEVNaXBPSUUwbmlmbE85bEZnRUw1cWZLdTY1NmtfbUlFTmdnMHdUNnlaSGh3UlVRaTQxamhld1pxOFd3RWpkMm5BQlpwYlRyNzljUkl1Y2xCNEE4WTNxQndHYVZaUUlDTUp4bHRQNGFDT3RQeWtSbkFuZ3RLTGZNVTdZeWZrMk5ydTJzVndtWm5kRjFCQTdfUl9CVVhBaG41LU1iMkRuSHR4NWtLVk5PSkZDM2I0TzVaUlZJWkg4MzYxNdIB8gFBVV95cUxNcUxCeGxJOUx5VElHMDVtZkZnRWZQRnNYeGVOaVd0ZHVnT1VuS2xIakdTZVFNemU4RkpmTGdRQlRfMWlOaEV1M2kzNDlheXRFeno2STBoYmlDbEVuVzZDYk50VHU0Q2RQWFVaQXYzS1c0UmtaS2lKQUV2UE9sZXp5aUJkSVFaMGk4NDVWSXh1QVotSEJkczdJVFZMU2N3NE53S2s0LXA3R0RCM0FpWHBQSUExRmhvVlNpX0hHVlhRLTNhcFJVRG5ibTF5VFVNcVkzbnhPMUtQOVVqVTNHbkY3eDNKenBsanYwZGZoNUdJSy1vdw?oc=5"
+      },
+      {
+        "title": "AriBio signs $4.7 billion Alzheimer's drug rights deal with Fosun Pharma - Chosunbiz",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 08:52:00 GMT+5 | 키워드+30 | 순위:306위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjlBQjI3YUNEVTI0ZDNNd2NJUVZrekROUHpIUi1EY2RDVUxVeTBuMHU5ekRYM01LT3FyY21UNlJuT0JSX29JYkFRSWhaQjNNWXMyaVNkWWpjQkJTZ0pxdzgzdUd4QkxERkMzd3FlNV",
+        "published_time": "Mon, 21 Dec 2026 08:52:00 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 08:52:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjlBQjI3YUNEVTI0ZDNNd2NJUVZrekROUHpIUi1EY2RDVUxVeTBuMHU5ekRYM01LT3FyY21UNlJuT0JSX29JYkFRSWhaQjNNWXMyaVNkWWpjQkJTZ0pxdzgzdUd4QkxERkMzd3FlNVZlcTlHS0VKSVl6QS1LMVhVcNIBlAFBVV95cUxNZ0YtUW1EZEZKYk9mRjFHX1Z3aGEzMENCLWhLdFMycm9FSU12eTNjcmNmWlU3YXRSM3phV2V2VkpBdW1VR3N0U3lxZEpucmVYMUp2NUhHa0tyQ3VqSm83aU9CM1d4RlU4UkR1SFMwUUx3YmwxTjNUMzM5UUR1Tnpsd0VCTmRFSDFZRVkxN0pWcDFmVXl0?oc=5"
+      },
+      {
+        "title": "Korean drugmaker JW Pharmaceutical wins Phase 3 trial clearance for bofanglutide - 더파마뉴스",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 09:20:41 GMT+5 | 키워드+30 | 순위:307위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQbXFoMG5tMTJwaFphNnZlcmRMMC1jWWR1VXlENjk0NXNBbzg3d1poTGZNd3ZWdWpUWXdhc19FVjROME5Vb1ZnalVJdC1zSVdPNDQ3ZWNpa1hHZnp1ck41d1dqb3BEN0ZQeUpoRXBleS",
+        "published_time": "Mon, 21 Dec 2026 09:20:41 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 09:20:41 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbXFoMG5tMTJwaFphNnZlcmRMMC1jWWR1VXlENjk0NXNBbzg3d1poTGZNd3ZWdWpUWXdhc19FVjROME5Vb1ZnalVJdC1zSVdPNDQ3ZWNpa1hHZnp1ck41d1dqb3BEN0ZQeUpoRXBleS1PcHBLSFlLeTZXQklQN0RNUWtxRVlxNUpuNGI1TTdWUlVsRFU?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        16
+      ],
+      [
+        "approval",
+        8
+      ],
+      [
+        "generic",
+        7
+      ],
+      [
+        "obesity",
+        5
+      ],
+      [
+        "pricing",
+        3
+      ],
+      [
+        "patent",
+        3
+      ],
+      [
+        "manufacturing",
+        3
+      ],
+      [
+        "safety",
+        3
+      ],
+      [
+        "biosimilar",
+        2
+      ],
+      [
+        "clinical trial",
+        2
+      ],
+      [
+        "recall",
+        2
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "GMP",
+        1
+      ],
+      [
+        "shortage",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 85,
+    "languages": {
+      "French / 프랑스어": 7,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 10,
+      "Italian / 이탈리아어": 4,
+      "Portuguese / 포르투갈어": 10,
+      "Dutch / 네덜란드어": 5,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 1,
+      "Turkish / 터키어": 1,
+      "Russian / 러시아어": 9,
+      "Japanese / 일본어": 3,
+      "Chinese Simplified / 중국어": 2,
+      "Chinese Traditional / 대만": 1,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 3,
+      "Indonesian / 인도네시아어": 8,
+      "Hindi / 힌디어": 6,
+      "Arabic / 아랍어": 5,
+      "Hebrew / 히브리어": 0,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "琴澳一體化發展②/澳門藥橫琴造大健康產業合作新模式琴澳協同加速中醫藥出海- 中國 - 大公文匯網",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 20:12:49 GMT+5 | 키워드+20 | 순위:2위+20",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5yT2tiSlJFeGgwZTh2a09FU3FZTjVDQnhRVlZ3UFhEdTl2YlZpRHN1d25GbzUzRWI4LUtHSnVTdXlEUkFSZW55OEs3dTJjVDJjOG1fb2JTTm5zSkFLWXJEa0ZvTHhibU9JenNaaW1TRW",
+        "published_time": "Mon, 21 Dec 2026 20:12:49 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 20:12:49 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yT2tiSlJFeGgwZTh2a09FU3FZTjVDQnhRVlZ3UFhEdTl2YlZpRHN1d25GbzUzRWI4LUtHSnVTdXlEUkFSZW55OEs3dTJjVDJjOG1fb2JTTm5zSkFLWXJEa0ZvTHhibU9JenNaaW1TRWF0WVBG?oc=5"
+      },
+      {
+        "title": "BPOM Gandeng Guangzhou Exchange Group, Taruna Ikrar Ajak Investor China Perkuat Industri Farmasi Indonesia - Bukamatanews.id",
+        "source": "",
+        "importance": 55,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 10:05:39 GMT+5 | 키워드+25 | 순위:9위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVnNCV09VZW1CS2JIMFg1eVgwTHl3Wm9Dc3Y1aTEyTi1zMWo3bUgtNTg2dWFiQnkybFF1X1hVWG0xMDctNjdJTzZTalpuZXlCQ0Rtdmp6SUN3dkFlZHd1WmlEUkNfQVpFS1RTN2cwRH",
+        "published_time": "Mon, 21 Dec 2026 10:05:39 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 10:05:39 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVnNCV09VZW1CS2JIMFg1eVgwTHl3Wm9Dc3Y1aTEyTi1zMWo3bUgtNTg2dWFiQnkybFF1X1hVWG0xMDctNjdJTzZTalpuZXlCQ0Rtdmp6SUN3dkFlZHd1WmlEUkNfQVpFS1RTN2cwRHpOTDBfRDBkSlhiMXctTldiY1Bua000eHVta1pma1dhWDlKLUtmam9GbV9mS1NRTmYwWEFrbkpDeFRMMGdwT1VsUVpUNi0yMk4yYlo4bEt5eXBmd2c4U0tlcmRkLXFaVjVrSmlpZ09PbnNKTGNtYXfSAeMBQVVfeXFMTm0wRGp0Z216akF4ZEhjc2QtVkdtY2ZHbG5YdG1PcDh3WWtWbWdMT3NHR1BIcVBudVdNaVlmWFJSRWtUTXdhYzhYYTA0SG11RVN3ZXFhOTRkbXFZWDVfb1dyaWI1ZTZHWGI3WFplbWZ6Qjl2Q3JMLS1jeW9DQ1F0U1N3bWdfMGo4QVpzVTRmSkxiT1NHVC1TQTN4VzNTOUpmdHFVazMyeEIxSHNXalFtMUNKR1BfdkwzdDZrYWQ2eWdZN0xjUHk2YmV3c2hwOVUtNWpHM0ZXSTlybWVsNml5MUUySk0?oc=5"
+      },
+      {
+        "title": "Menperin: Sagu Papua Berpotensi Dikembangkan untuk Farmasi hingga Proses Pengeboran Minyak - Kompas.tv",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 18:53:00 GMT+5 | 키워드+20 | 순위:10위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOSjNSSTFuc1lja3JVc2c5SW9HYWMtaDRNTFROMTFJT2lmYldWX0NYam9vbFJoVHZET0JFcEtHYlk5elltT0ZTdngycjVRajVFVnk5eXA1empObzdQc0FLRTBoal9XWUc1Vm5paGJxTD",
+        "published_time": "Mon, 21 Dec 2026 18:53:00 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 18:53:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSjNSSTFuc1lja3JVc2c5SW9HYWMtaDRNTFROMTFJT2lmYldWX0NYam9vbFJoVHZET0JFcEtHYlk5elltT0ZTdngycjVRajVFVnk5eXA1empObzdQc0FLRTBoal9XWUc1Vm5paGJxTDRhamRvSFhxaUs3ZUNJMmM3b0lFWTEtRS1JYTAxTXFreUN0UG5iY2FzdE1FckdOeXpvM3JPNm9ON2pFU2VUdm5nYkhPUVlwN29EVWNRSVVVOVpWOThZ0gHKAUFVX3lxTE9wZzg3MnFCby1GLW4yNXdvWExqUHd3WFhkQkNuUXZLeVhfLUhVZEtYakViUXZrRm1YenZLRVctREQ1QU5pbHFMbGQ0S1BBX3NtQkRsdzFyUnpRNmc2U3lZU0RvejdYNnd6amZZb3ZVQ1p5RzZFcWcwaFI2YmVnQURtLUpCTnllTTM5cEhBSldRbHVyR04zUGJCdDY1a0VKbWU1NmNNNTh4UTRCNTY5cDczVGxUVV9PWVFrMjFjbks2R25NZ2ZzbjRMM1E?oc=5"
+      },
+      {
+        "title": "Sagu Papua Berpotensi Jadi Bahan Industri Farmasi hingga Pengeboran Minyak - Head Topics",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 19:14:10 GMT+5 | 키워드+25 | 순위:14위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQSmZrMmFyNzR4VjZudy1tZ1kwVFgzWExidjF4eVZGd3BUTGxvN05YcEZERlIyZDljV0ljRkZuQ1R3dUdLYXg5SjVYTHdTOFk1cW9lSXloVG5FV096aDlIUE5sQnl4WkwxRzdXUFdmM0",
+        "published_time": "Mon, 21 Dec 2026 19:14:10 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 19:14:10 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSmZrMmFyNzR4VjZudy1tZ1kwVFgzWExidjF4eVZGd3BUTGxvN05YcEZERlIyZDljV0ljRkZuQ1R3dUdLYXg5SjVYTHdTOFk1cW9lSXloVG5FV096aDlIUE5sQnl4WkwxRzdXUFdmM0l5Wl9rdXpBWEMtbzJvRWZWbGNDZldoMkwzQkVkMEtXQWxLcjlqUnVVb2xiT2U?oc=5"
+      },
+      {
+        "title": "Hội thảo khoa học “Chăn nuôi gà thương phẩm sử dụng thức ăn bổ sung thảo dược”: Từ nghiên cứu đến chuyển giao thực tiễn - Vietnam.vn",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Mon, 21 Dec 2026 09:45:48 GMT+5 | 키워드+30 | 순위:38위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMVlWakFqdEFFMG9xaW42Y2t1MXBxdjBuYmhUN3NmZnl2Z05RX2tYeW84Z1NhY0FkNkg3YnlIaU1BRk1SUWpQMUNmRGxsZ0xnaVlIalFnVkhfYkJfNU1XVk94LUNCNGlJYXJ1dGFLRV",
+        "published_time": "Mon, 21 Dec 2026 09:45:48 GMT",
+        "modified_time": "",
+        "time": "Mon, 21 Dec 2026 09:45:48 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMVlWakFqdEFFMG9xaW42Y2t1MXBxdjBuYmhUN3NmZnl2Z05RX2tYeW84Z1NhY0FkNkg3YnlIaU1BRk1SUWpQMUNmRGxsZ0xnaVlIalFnVkhfYkJfNU1XVk94LUNCNGlJYXJ1dGFLRVdIMmp3OWIyNkVWMmVod1VCWkJtMFVWVThvbElrcmNPQzRpZDZzWVQxeTBlU3VjN19OUENTbF9KZzBuT2oxRzNWdzQySzlLNC1IZTI2TUEydHB5cjJOUHMtdzJpd2RZbjhzc3Y1WkhR?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}
