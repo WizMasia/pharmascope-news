@@ -1,0 +1,275 @@
+{
+  "date": "2027-01-01",
+  "total_articles": 391,
+  "language_breakdown": {
+    "korean": {
+      "total": 198,
+      "categories": {
+        "의약품": 25,
+        "의약산업": 25,
+        "의약정책": 25,
+        "의약단체": 25,
+        "의약관련정부기관": 16,
+        "의료현장": 17,
+        "약국·약사": 13,
+        "의료정책·인력": 25,
+        "전통의학": 2,
+        "감염·보건": 25
+      }
+    },
+    "english": {
+      "total": 111,
+      "categories": {
+        "Drugs & Therapies": 25,
+        "Pharma Industry": 23,
+        "Pharma Policy": 25,
+        "Pharma Associations": 17,
+        "Regulatory Agencies": 18,
+        "Traditional & Complementary Medicine": 3
+      }
+    },
+    "multilingual": {
+      "total": 82,
+      "languages": {
+        "French / 프랑스어": 7,
+        "German / 독일어": 0,
+        "Spanish / 스페인어": 3,
+        "Italian / 이탈리아어": 5,
+        "Portuguese / 포르투갈어": 10,
+        "Dutch / 네덜란드어": 3,
+        "Swedish / 스웨덴어": 0,
+        "Polish / 폴란드어": 0,
+        "Turkish / 터키어": 6,
+        "Russian / 러시아어": 10,
+        "Japanese / 일본어": 1,
+        "Chinese Simplified / 중국어": 2,
+        "Chinese Traditional / 대만": 0,
+        "Vietnamese / 베트남어": 10,
+        "Thai / 태국어": 2,
+        "Indonesian / 인도네시아어": 10,
+        "Hindi / 힌디어": 6,
+        "Arabic / 아랍어": 5,
+        "Hebrew / 히브리어": 2,
+        "Persian / 페르시아어": 0
+      }
+    }
+  },
+  "issues": [
+    {
+      "topic": "FDA's novel drug approvals are sky-high in 2026 - pharmaphorum",
+      "domain": "drug",
+      "significance": "medium",
+      "article_count": 10,
+      "avg_importance": 47,
+      "key_articles": [
+        {
+          "title": "FDA's novel drug approvals are sky-high in 2026 - pharmaphorum",
+          "importance": 47,
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNZFgwcWVGSzAwWnBYVTE5T25ITkc4cjFqLTQ3S1lXR2NySDhTSUhXeW9TTHZkZG9QRTJFcEU5M1duU1ZwcWpGTGxlcWdTX1ZiaTZqN1h0c0FWTHoyT2lCQmlaZ1l0dmdmX2l6SzRHcmpkRGFBbWVzZnlkbUE3UQ?oc=5"
+        },
+        {
+          "title": "FDA drug approvals hit a record in 2026 despite internal turmoil - Seeking Alpha",
+          "importance": 47,
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeVJoOEN3SVV4dllXVEpjRnlCS3ZQbVoydHN4TFZZdzd2T2xHbzBQM2tHNU4xNkhqNTlyLVFKWDF3bzM1aFlyTDBJTTdxVTdmdDRPSXp3QlJLb0RJcXE3WkZtWWhWdjhUYjEtV2ZSZ3RYd3djZF8yYVhaUzU0Rm0yczJ5ak9MZUswbU8xYmd5cDhlbjZjTUE?oc=5"
+        },
+        {
+          "title": "Is Cuba's newly approved Alzheimer's drug linked to US airstrikes? - Snopes.com",
+          "importance": 47,
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZnJBelFVdDFYT1MwS0wzOF9xUmpQV3Y5R1YwQ1B3bnYxaTRKMzhabkRERUR6cDdDdHlQa2U2RXFwM1p2NThFVlh1TkFkRjlveW1tbndSZExZb0ZUY3Q0WUREalZzWVBIc0RKM1ppVS0xN25xSjVZcjNUTQ?oc=5"
+        }
+      ],
+      "summary_kr": "클러스터 내 기사 제목과 수집된 요약 기준으로 관련 동향이 포착됨. 세부 사실관계 및 원문 링크 검증은 추가 확인이 필요함.",
+      "summary_en": "Coverage was detected in the collected cluster; verify details against publisher pages."
+    },
+    {
+      "topic": "바이오의약품 위탁개발생산(CDMO) 규제지원 본격화…글로벌 경쟁력 높인다",
+      "domain": "industry",
+      "significance": "medium",
+      "article_count": 3,
+      "avg_importance": 50,
+      "key_articles": [
+        {
+          "title": "바이오의약품 위탁개발생산(CDMO) 규제지원 본격화…글로벌 경쟁력 높인다",
+          "importance": 52,
+          "url": "https://www.k-health.com/news/articleView.html?idxno=103256"
+        },
+        {
+          "title": "식약처, 바이오의약품 글로벌 생산 허브 도약을 위한 CDMO 규제지원 본격화",
+          "importance": 52,
+          "url": "https://www.mtime.co.kr/news/articleView.html?idxno=78856"
+        },
+        {
+          "title": "[보도참고] 바이오의약품 글로벌 생산 허브 도약을 위한 CDMO 규제지원 본격화",
+          "importance": 47,
+          "url": "https://www.ksw-news.com/news/articleView.html?idxno=3083359"
+        }
+      ],
+      "summary_kr": "클러스터 내 기사 제목과 수집된 요약 기준으로 관련 동향이 포착됨. 세부 사실관계 및 원문 링크 검증은 추가 확인이 필요함.",
+      "summary_en": "Coverage was detected in the collected cluster; verify details against publisher pages."
+    },
+    {
+      "topic": "Opinion: Breakthrough drugs are too slow to come to Canada. We can change that - The Globe and Mail",
+      "domain": "drug",
+      "significance": "medium",
+      "article_count": 3,
+      "avg_importance": 47,
+      "key_articles": [
+        {
+          "title": "Opinion: Breakthrough drugs are too slow to come to Canada. We can change that - The Globe and Mail",
+          "importance": 47,
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX2ZVRG94Q1UwbHZLTzhyZWVfN3RKQVdkaW1oX0p1THVPR3kyRkx6Z215dkgtOEZlM185dklxZmkyN3FZdVRBdG0tbkNpNnBmNnBNRGhxTUNWT2xZbF9YZjl3a2lPZF9uMnBZVmlOOXhaZEdxNENDQ2ttM2tFYmdLQV8zbzdFSmVFRW12WEN5dE5JZU9xdFk4U2tmcW1vS3dDampEc1lvQQ?oc=5"
+        },
+        {
+          "title": "These 3 Drugmakers Keep Raising Their Dividends and One Has Done It for 15 Straight Years - The Globe and Mail",
+          "importance": 47,
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUWs1VTVBV054WGR2MmVnaFI1Y1dHWmpDMFRtZGdVMmRQUVZRM0tlaUNQQUxHb3JRMlJwRGlGVzNvWWJhelhKRWtNay10STZpb2sxMWZnMkJmY1lvQkxoUEJYMVlwRzJUYnMtVG9vTjY2ZTRQRGtmb25HWWdOX1F4eDhyY3pZaVBCT3gydlJrSmNuQVNRekM2aE5PTGduQmdzZF9TQ2w1Z1Zkc2NQR091b2t6anpvSi1Rd0NfWjZxeUFDSWNDX2J2XzctVFRBemJkcXAtLVhjZl9mb014Y1paQkRXOXZFdVA2cnpzRUNYdzZMOTEtTGJ1Rm1CdE5nX1lralN3?oc=5"
+        },
+        {
+          "title": "Traphaco: From railway-sector pharmaceutical unit to one of Vietnam’s leading drugmakers - Theinvestor",
+          "importance": 47,
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUkxhSDhuUTFaakVRSE4weGpSMTBOZVJPS3lvemVVTnBYaFlfQTFKTUNBNWVwRmI4UjVBd1EySTk5a1dSRXBpVzJ5eHlPU0VHTmpFbHRaM2Z0TFlIeDdoeng0V3hVTmVBNTRJdlZtZE0wVnpjc0U0R2RCSHBzOTRLRVZIbGxRWUV2VFpCeFNJRXNUYkRYcHFScmxYVmFJeEZBTXJvTHh0YzRrZTV3THp5YU1FNXEzNjIxeVZEZnBB?oc=5"
+        }
+      ],
+      "summary_kr": "클러스터 내 기사 제목과 수집된 요약 기준으로 관련 동향이 포착됨. 세부 사실관계 및 원문 링크 검증은 추가 확인이 필요함.",
+      "summary_en": "Coverage was detected in the collected cluster; verify details against publisher pages."
+    },
+    {
+      "topic": "시흥 이원택 약사, 대한약사회에 발전성금 300만원 기탁",
+      "domain": "drug",
+      "significance": "low",
+      "article_count": 2,
+      "avg_importance": 53,
+      "key_articles": [
+        {
+          "title": "시흥 이원택 약사, 대한약사회에 발전성금 300만원 기탁",
+          "importance": 56,
+          "url": "https://www.dailypharm.com/user/news/346268"
+        },
+        {
+          "title": "이원택 약사, 대한약사회에 발전성금 300만원 기탁",
+          "importance": 50,
+          "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552287"
+        }
+      ],
+      "summary_kr": "클러스터 내 기사 제목과 수집된 요약 기준으로 관련 동향이 포착됨. 세부 사실관계 및 원문 링크 검증은 추가 확인이 필요함.",
+      "summary_en": "Coverage was detected in the collected cluster; verify details against publisher pages."
+    },
+    {
+      "topic": "[2027 신년특집]국내 제약바이오기업, AI 신약개발 협력 가속",
+      "domain": "drug",
+      "significance": "low",
+      "article_count": 2,
+      "avg_importance": 50,
+      "key_articles": [
+        {
+          "title": "[2027 신년특집]국내 제약바이오기업, AI 신약개발 협력 가속",
+          "importance": 52,
+          "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019800"
+        },
+        {
+          "title": "[2027 신년특집]AI로 신약개발 판 바꾸는 다국적제약사, 국내제약에게 기회가 될까?",
+          "importance": 47,
+          "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3017732"
+        }
+      ],
+      "summary_kr": "클러스터 내 기사 제목과 수집된 요약 기준으로 관련 동향이 포착됨. 세부 사실관계 및 원문 링크 검증은 추가 확인이 필요함.",
+      "summary_en": "Coverage was detected in the collected cluster; verify details against publisher pages."
+    },
+    {
+      "topic": "2027년 대한약사회장 신년사",
+      "domain": "drug",
+      "significance": "low",
+      "article_count": 2,
+      "avg_importance": 50,
+      "key_articles": [
+        {
+          "title": "2027년 대한약사회장 신년사",
+          "importance": 52,
+          "url": "https://www.msn.com/ko-kr/news/other/2027%EB%85%84-%EB%8C%80%ED%95%9C%EC%95%BD%EC%82%AC%ED%9A%8C%EC%9E%A5-%EC%8B%A0%EB%85%84%EC%82%AC/ar-AA2kHNMI?ocid=BingNewsVerp"
+        },
+        {
+          "title": "권영희 대한약사회장 &quot;9만 회원과 만든 변화, 체감하는 성과로 완성할 것&quot;",
+          "importance": 47,
+          "url": "https://www.kmpnews.co.kr/news/articleView.html?idxno=74849"
+        }
+      ],
+      "summary_kr": "클러스터 내 기사 제목과 수집된 요약 기준으로 관련 동향이 포착됨. 세부 사실관계 및 원문 링크 검증은 추가 확인이 필요함.",
+      "summary_en": "Coverage was detected in the collected cluster; verify details against publisher pages."
+    },
+    {
+      "topic": "오유경 식약처장 &quot;AI로 의료제품 허가기간 단축 지원&quot;",
+      "domain": "regulatory",
+      "significance": "low",
+      "article_count": 2,
+      "avg_importance": 50,
+      "key_articles": [
+        {
+          "title": "오유경 식약처장 &quot;AI로 의료제품 허가기간 단축 지원&quot;",
+          "importance": 51,
+          "url": "https://www.medipana.com/news/articleView.html?idxno=425577"
+        },
+        {
+          "title": "오유경 식약처장 &quot;AI로 마약류 오남용 잡고 의료제품 허가기간 단축&quot;",
+          "importance": 50,
+          "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552367"
+        }
+      ],
+      "summary_kr": "클러스터 내 기사 제목과 수집된 요약 기준으로 관련 동향이 포착됨. 세부 사실관계 및 원문 링크 검증은 추가 확인이 필요함.",
+      "summary_en": "Coverage was detected in the collected cluster; verify details against publisher pages."
+    },
+    {
+      "topic": "Controlled-drug stocktake changes allow pharmacists to party on New Year’s Eve - PharmacyToday.co.nz",
+      "domain": "drug",
+      "significance": "low",
+      "article_count": 2,
+      "avg_importance": 47,
+      "key_articles": [
+        {
+          "title": "Controlled-drug stocktake changes allow pharmacists to party on New Year’s Eve - PharmacyToday.co.nz",
+          "importance": 47,
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT0hKeHA1cllZa0g2ZDh2RWRtTjV1dnNoNVNaRUFUbl9iQ05MSGxaR3p2MXU4S011akxlMFJSSlM5NUR6eFYtblBWMGt3bm1jbDdmcjY0dnlMaEp5YVE0OVd6a0NiZ1k3MlVQUjh4QXRxcFFBSTNYY0ZKYjdnQjRPb1Q5OVJOSFJQMmRjUVFvajkxQVpPcDNJMERvYWVocDFLVG45Q1JNWWM0bVB3cjIxTExZb0tlV2hYM2c?oc=5"
+        },
+        {
+          "title": "U.S. weighs biotech policy changes as drug licensing shifts toward China - Traders Union",
+          "importance": 47,
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY0tvSTRUSVJPNnJJVm81NEtuVFhCTUhiSk5rV1l4MEpYcmFBa0JfQ3hRNWlwUFJMWFlsdGtqTlh2RHpON0VWWVI2eTFBd3BCa19mTXBYNXVTQ25jUVVUMXRyTE5CRlJNazB5S1hZU3lZeTJvNnJ0OWdrSEo4cFdoc1hqbktEY01kUW1lMWJkcHRRdTQ?oc=5"
+        }
+      ],
+      "summary_kr": "클러스터 내 기사 제목과 수집된 요약 기준으로 관련 동향이 포착됨. 세부 사실관계 및 원문 링크 검증은 추가 확인이 필요함.",
+      "summary_en": "Coverage was detected in the collected cluster; verify details against publisher pages."
+    }
+  ],
+  "cross_language_issues": [
+    {
+      "keyword": "바이오시밀러",
+      "kr_count": 1,
+      "en_count": 3,
+      "significance": "medium"
+    },
+    {
+      "keyword": "특허",
+      "kr_count": 3,
+      "en_count": 2,
+      "significance": "medium"
+    },
+    {
+      "keyword": "허가",
+      "kr_count": 10,
+      "en_count": 8,
+      "significance": "medium"
+    },
+    {
+      "keyword": "임상",
+      "kr_count": 4,
+      "en_count": 1,
+      "significance": "medium"
+    }
+  ],
+  "notable_absences": [],
+  "trend_shift": {
+    "from_yesterday": [],
+    "changes": []
+  },
+  "connections": [],
+  "generated_at": "2027-01-01T22:31:12.277346+00:00"
+}

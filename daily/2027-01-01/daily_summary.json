@@ -1,0 +1,552 @@
+{
+  "date": "2027-01-01",
+  "total": 391,
+  "version": 1,
+  "generated_at": "2027-01-01T06:30:37.585238+09:00",
+  "korean": {
+    "total": 198,
+    "categories": {
+      "의약품": 25,
+      "의약산업": 25,
+      "의약정책": 25,
+      "의약단체": 25,
+      "의약관련정부기관": 16,
+      "의료현장": 17,
+      "약국·약사": 13,
+      "의료정책·인력": 25,
+      "전통의학": 2,
+      "감염·보건": 25
+    },
+    "top_articles": [
+      {
+        "title": "시흥 이원택 약사, 대한약사회에 발전성금 300만원 기탁",
+        "source": "데일리팜",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:데일리팜+24 | 최신:1일+10 | 키워드+20 | 순위:167위+2",
+        "snippet": "대한약사회(회장 권영희)는 경기지부 시흥시분회 소속 이원택 약사가 29일 약사발전성금 300만원을 기탁했다고 밝혔다. 이 약사는 “지금은 우리 세대는 물론 미래 약사들에게도 약국의 생존과 직결된 매우 중요한 시기라고 생각한다 ...",
+        "published_time": "1일",
+        "modified_time": "",
+        "time": "1일",
+        "url": "https://www.dailypharm.com/user/news/346268"
+      },
+      {
+        "title": "제52회 약국경영대상 영예의 수상약국 확정",
+        "source": "약업닷컴",
+        "importance": 56,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:약업닷컴+24 | 최신:15시간+10 | 키워드+20 | 순위:77위+2",
+        "snippet": "제52회 약국경영대상 온라인공모전에서 아이맘약국(대표약사 송은주),정약국(대표약사 정수철) 등 14개 약국과 맨발걷기 모임 파머싱(대표약사 심범석) 등 7개 약사동호회단체 등 21곳이 수상의 영예를 ...",
+        "published_time": "15시간",
+        "modified_time": "",
+        "time": "15시간",
+        "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=17&amp;nid=337152"
+      },
+      {
+        "title": "[2027 신년특집]국내 제약바이오기업, AI 신약개발 협력 가속",
+        "source": "의학신문",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:의학신문+10 | 최신:5시간+20 | 키워드+20 | 순위:150위+2",
+        "snippet": "[의학신문&#183;일간보사=김정일 기자] 국내 제약바이오기업들이 인공지능(AI)을 활용한 신약개발에 속도를 내고 있다. AI 전문기업과의 공동연구는 물론 기술도입과 지분투자 등으로 협력 범위를 넓히면서 신약 파이프라인 확장에 나서고 ...",
+        "published_time": "5시간",
+        "modified_time": "",
+        "time": "5시간",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019800"
+      },
+      {
+        "title": "바이오의약품 위탁개발생산(CDMO) 규제지원 본격화…글로벌 경쟁력 높인다",
+        "source": "케이헬스",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:케이헬스+10 | 최신:7시간+15 | 키워드+25 | 순위:149위+2",
+        "snippet": "기사의 본문 내용은 이 글자크기로 변경됩니다. 바이오의약품 위탁개발생산(CDMO) 규제지원법이 31일부터 시행됨에 따라 국내 기업의 해외시장 진출과 안정적인 바이오의약품 공급망 구축을 위한 제도적 기반이 강화된다(사진=AI ...",
+        "published_time": "7시간",
+        "modified_time": "",
+        "time": "7시간",
+        "url": "https://www.k-health.com/news/articleView.html?idxno=103256"
+      },
+      {
+        "title": "식약처, 바이오의약품 글로벌 생산 허브 도약을 위한 CDMO 규제지원 본격화",
+        "source": "매일타임즈",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:매일타임즈+10 | 최신:8시간+15 | 키워드+25 | 순위:150위+2",
+        "snippet": "식약처는 이번 'CDMO 규제지원법' 시행으로 규제기관의 역할을 넘어 바이오산업 현장의 든든한 규제지원 기관으로 자리매김하고, 국내 바이오의약품 산업의 글로벌 경쟁력을 높일 수 있도록 기업의 적극적인 제도 활용과 안정적인 ...",
+        "published_time": "8시간",
+        "modified_time": "",
+        "time": "8시간",
+        "url": "https://www.mtime.co.kr/news/articleView.html?idxno=78856"
+      },
+      {
+        "title": "2027년 한국제약바이오협회장 신년사",
+        "source": "팜뉴스 on MSN",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:팜뉴스 on MSN+10 | 최신:30분+20 | 키워드+20 | 순위:157위+2",
+        "snippet": "2027년, 정미년(丁未年) 새해가 밝았습니다. 올 한 해도 제약바이오산업의 도약과 더불어 제약바이오인 여러분의 가정에 건강과 행복이 가득하기를 기원합니다.우리 협회는 지난 2025년 창립 80주년을 맞아 새로운 100년을 ...",
+        "published_time": "30분",
+        "modified_time": "",
+        "time": "30분",
+        "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/2027%EB%85%84-%ED%95%9C%EA%B5%AD%EC%A0%9C%EC%95%BD%EB%B0%94%EC%9D%B4%EC%98%A4%ED%98%91%ED%9A%8C%EC%9E%A5-%EC%8B%A0%EB%85%84%EC%82%AC/ar-AA2kHcNQ?ocid=BingNewsVerp"
+      },
+      {
+        "title": "노연홍 한국제약바이오협회장 &quot;2027년도 산업 둘러싼 환경 엄중…혁신 전념할 환경 만들 것&quot;",
+        "source": "포인트데일리",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:포인트데일리+10 | 최신:4시간+20 | 키워드+20 | 순위:158위+2",
+        "snippet": "[포인트데일리 송가영 기자] 노연홍 한국제약바이오협회장이 2027년 정책 변화 등으로 제약바이오 산업을 둘러싼 어려운 환경이 조성될 것으로 예상되는 가운데 기업들의 경영 환경 개선에 집중하겠다고 밝혔다. 노 회장은 신년사를 ...",
+        "published_time": "4시간",
+        "modified_time": "",
+        "time": "4시간",
+        "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331999"
+      },
+      {
+        "title": "2027년 대한약사회장 신년사",
+        "source": "팜뉴스 on MSN",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:팜뉴스 on MSN+10 | 최신:30분+20 | 키워드+20 | 순위:163위+2",
+        "snippet": "9만 약사회원과 함께 만든 변화, 회원이 체감하는 성과로 완성하겠습니다!존경하는 9만 약사회원 여러분, 안녕하십니까. 행동하고 실천하는 대한약사회장 권영희입니다.2027년 정미년(丁未年) 새 아침이 밝았습니다. 회원 여러분의 ...",
+        "published_time": "30분",
+        "modified_time": "",
+        "time": "30분",
+        "url": "https://www.msn.com/ko-kr/news/other/2027%EB%85%84-%EB%8C%80%ED%95%9C%EC%95%BD%EC%82%AC%ED%9A%8C%EC%9E%A5-%EC%8B%A0%EB%85%84%EC%82%AC/ar-AA2kHNMI?ocid=BingNewsVerp"
+      },
+      {
+        "title": "전공의 수련환경평가, 2028년 3년 주기로…2030년 인증제 전환 추진",
+        "source": "MEDI:GATE NEWS",
+        "importance": 52,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:MEDI:GATE NEWS+10 | 최신:7시간+15 | 키워드+25 | 순위:96위+2",
+        "snippet": "그래픽=AI 생성 [메디게이트뉴스 박민식 기자] 매년 실시하는 전공의 수련환경평가를 2028년부터 3년 주기 평가로 바꾸고 2030년에는 인증제로 전환하는 방안이 추진된다. 수련병원과 전문학회의 평가 부담을 줄이는 동시에 형식적인 평가에서 벗어나 실질적인 수련의 질 향상을 유도하겠다는 취지다. 고대의대 예방의학교실 정재훈 교수는 30일 전공의수련교육원 주최",
+        "published_time": "7시간",
+        "modified_time": "",
+        "time": "7시간",
+        "url": "https://www.medigatenews.com/news/4119055535"
+      },
+      {
+        "title": "오젬픽부터 림카토까지, 2026년 건보 문턱 넘은 신약들",
+        "source": "히트뉴스",
+        "importance": 51,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:히트뉴스+24 | 최신:6시간+20 | 키워드+5 | 순위:155위+2",
+        "snippet": "[히트뉴스=이현주 기자] 2026년 건강보험 시장에 진입한 의약품은 항암제와 희귀질환 치료제부터 당뇨병, 뇌전증 치료제까지 다양했다. 기존 급여 약제들도 적응증과 치료 차수를 확대하며 치료 영역을 넓혔다.가 2026년 월별 ...",
+        "published_time": "6시간",
+        "modified_time": "",
+        "time": "6시간",
+        "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82228"
+      }
+    ],
+    "top_keywords": [
+      [
+        "신약",
+        37
+      ],
+      [
+        "식약처",
+        13
+      ],
+      [
+        "허가",
+        10
+      ],
+      [
+        "CDMO",
+        8
+      ],
+      [
+        "수출",
+        8
+      ],
+      [
+        "약가",
+        7
+      ],
+      [
+        "급여",
+        7
+      ],
+      [
+        "한약",
+        7
+      ],
+      [
+        "비만",
+        4
+      ],
+      [
+        "임상",
+        4
+      ],
+      [
+        "특허",
+        3
+      ],
+      [
+        "오남용",
+        2
+      ],
+      [
+        "항암",
+        2
+      ],
+      [
+        "FDA",
+        2
+      ],
+      [
+        "위고비",
+        1
+      ],
+      [
+        "마운자로",
+        1
+      ],
+      [
+        "심사",
+        1
+      ],
+      [
+        "제네릭",
+        1
+      ],
+      [
+        "바이오시밀러",
+        1
+      ]
+    ],
+    "top_sources": [
+      [
+        "의학신문",
+        8
+      ],
+      [
+        "약사공론",
+        6
+      ],
+      [
+        "데일리팜",
+        4
+      ],
+      [
+        "약업닷컴",
+        3
+      ],
+      [
+        "메디포뉴스",
+        3
+      ],
+      [
+        "팜뉴스 on MSN",
+        2
+      ],
+      [
+        "CNC News",
+        2
+      ],
+      [
+        "뉴스더보이스헬스케어",
+        2
+      ],
+      [
+        "뉴스N제주",
+        2
+      ],
+      [
+        "경북매일",
+        2
+      ],
+      [
+        "케이헬스",
+        1
+      ],
+      [
+        "매일타임즈",
+        1
+      ],
+      [
+        "한국사회복지저널",
+        1
+      ],
+      [
+        "포쓰저널",
+        1
+      ],
+      [
+        "히트뉴스",
+        1
+      ]
+    ]
+  },
+  "english": {
+    "total": 111,
+    "categories": {
+      "Drugs & Therapies": 25,
+      "Pharma Industry": 23,
+      "Pharma Policy": 25,
+      "Pharma Associations": 17,
+      "Regulatory Agencies": 18,
+      "Traditional & Complementary Medicine": 3
+    },
+    "top_articles": [
+      {
+        "title": "NNMDA itemises feats in indigenous pharmaceutical research, traditional medicine education - Peoples Gazette Nigeria",
+        "source": "",
+        "importance": 60,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 13:18:13 GMT+5 | 키워드+30 | 순위:10위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlQwRm9CODRQV1BVZkF2Z2xkdjEzTWpTWlpfYUJZdV9WUWJLXzVYQTZiY2VpRFFoNUxMOFBycUZXOHRJNHNkS0MxSHJJWlBOaE83SmtWUmFDd19SWGlFNzlnNl9IZVpKUEkxb1BRRn",
+        "published_time": "Thu, 31 Dec 2026 13:18:13 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 13:18:13 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlQwRm9CODRQV1BVZkF2Z2xkdjEzTWpTWlpfYUJZdV9WUWJLXzVYQTZiY2VpRFFoNUxMOFBycUZXOHRJNHNkS0MxSHJJWlBOaE83SmtWUmFDd19SWGlFNzlnNl9IZVpKUEkxb1BRRnJIZXhNaE1ReTZDQkM1Z3NGdFVjWG5tZm9admZfb09HdnhHUG9oYnZuRTEtQWYycFQzSHp4NFVkZFVweEp5VHozS2RFNA?oc=5"
+      },
+      {
+        "title": "FDA's novel drug approvals are sky-high in 2026 - pharmaphorum",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 14:28:31 GMT+5 | 키워드+30 | 순위:169위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBNZFgwcWVGSzAwWnBYVTE5T25ITkc4cjFqLTQ3S1lXR2NySDhTSUhXeW9TTHZkZG9QRTJFcEU5M1duU1ZwcWpGTGxlcWdTX1ZiaTZqN1h0c0FWTHoyT2lCQmlaZ1l0dmdmX2l6SzRHcm",
+        "published_time": "Thu, 31 Dec 2026 14:28:31 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 14:28:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNZFgwcWVGSzAwWnBYVTE5T25ITkc4cjFqLTQ3S1lXR2NySDhTSUhXeW9TTHZkZG9QRTJFcEU5M1duU1ZwcWpGTGxlcWdTX1ZiaTZqN1h0c0FWTHoyT2lCQmlaZ1l0dmdmX2l6SzRHcmpkRGFBbWVzZnlkbUE3UQ?oc=5"
+      },
+      {
+        "title": "FDA drug approvals hit a record in 2026 despite internal turmoil - Seeking Alpha",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 19:52:21 GMT+5 | 키워드+30 | 순위:170위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNeVJoOEN3SVV4dllXVEpjRnlCS3ZQbVoydHN4TFZZdzd2T2xHbzBQM2tHNU4xNkhqNTlyLVFKWDF3bzM1aFlyTDBJTTdxVTdmdDRPSXp3QlJLb0RJcXE3WkZtWWhWdjhUYjEtV2ZSZ3",
+        "published_time": "Thu, 31 Dec 2026 19:52:21 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 19:52:21 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeVJoOEN3SVV4dllXVEpjRnlCS3ZQbVoydHN4TFZZdzd2T2xHbzBQM2tHNU4xNkhqNTlyLVFKWDF3bzM1aFlyTDBJTTdxVTdmdDRPSXp3QlJLb0RJcXE3WkZtWWhWdjhUYjEtV2ZSZ3RYd3djZF8yYVhaUzU0Rm0yczJ5ak9MZUswbU8xYmd5cDhlbjZjTUE?oc=5"
+      },
+      {
+        "title": "Is Cuba's newly approved Alzheimer's drug linked to US airstrikes? - Snopes.com",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 19:37:23 GMT+5 | 키워드+30 | 순위:173위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZnJBelFVdDFYT1MwS0wzOF9xUmpQV3Y5R1YwQ1B3bnYxaTRKMzhabkRERUR6cDdDdHlQa2U2RXFwM1p2NThFVlh1TkFkRjlveW1tbndSZExZb0ZUY3Q0WUREalZzWVBIc0RKM1ppVS",
+        "published_time": "Thu, 31 Dec 2026 19:37:23 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 19:37:23 GMT",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZnJBelFVdDFYT1MwS0wzOF9xUmpQV3Y5R1YwQ1B3bnYxaTRKMzhabkRERUR6cDdDdHlQa2U2RXFwM1p2NThFVlh1TkFkRjlveW1tbndSZExZb0ZUY3Q0WUREalZzWVBIc0RKM1ppVS0xN25xSjVZcjNUTQ?oc=5"
+      },
+      {
+        "title": "New FDA-Approved Weight-Loss Drug Helped People Lose 23% of Their Body Weight - TODAY.com",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 13:10:55 GMT+5 | 키워드+30 | 순위:174위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPbEtfZHNHSXdmX1h3X3BldVIybFhhNzJXYnRkZGF1dVRxMHoxMmdKWVI4TzBtQUduNEZCRHR4cmd0STBmVmM4QWlObWJfdGppNmJMZ2x2Mlo4dmxWOFVrcXV4RTBJaHJ6YUt6TnZZeW",
+        "published_time": "Thu, 31 Dec 2026 13:10:55 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 13:10:55 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbEtfZHNHSXdmX1h3X3BldVIybFhhNzJXYnRkZGF1dVRxMHoxMmdKWVI4TzBtQUduNEZCRHR4cmd0STBmVmM4QWlObWJfdGppNmJMZ2x2Mlo4dmxWOFVrcXV4RTBJaHJ6YUt6TnZZeW5Mdi03ai0zRTlIaW12YWlMckZUTzlweUVSMmxZMkpMOFUxVWE0bEp3QzEtdnNlbnpIelMtcVhIT2JHZzlWalc1ZFdVRVo?oc=5"
+      },
+      {
+        "title": "2026 Breakthroughs: New Drugs and the Rise of 3D Printing - Medscape",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 11:00:46 GMT+5 | 키워드+30 | 순위:175위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPQW01am5kTS14c0NIczFhNVE0T0hVSkRkMW00V2lpQ24xTzVQOUtfbEJBUDNKMHNBcGk1QWJTWGxCaHgzWXducjR4bWhVbkNlTTBkUnhzTElzaHdsaXJONkV3UWtNQXhCSHVBM3Itcm",
+        "published_time": "Thu, 31 Dec 2026 11:00:46 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 11:00:46 GMT",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQW01am5kTS14c0NIczFhNVE0T0hVSkRkMW00V2lpQ24xTzVQOUtfbEJBUDNKMHNBcGk1QWJTWGxCaHgzWXducjR4bWhVbkNlTTBkUnhzTElzaHdsaXJONkV3UWtNQXhCSHVBM3Itcmw0Q3BEYnVTZWFRYVpIWThMc3MxVlZzRTgzQzREVXJzVnh5Z3VNVi1QZEoxRS1US2hO?oc=5"
+      },
+      {
+        "title": "Can Merck's New Drugs Offer a Growth Cushion Ahead of Keytruda LOE? - TradingView",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 12:22:00 GMT+5 | 키워드+30 | 순위:180위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPUF9YeWhnTlh3aGlWdkVacFNBdDhoNWdqTU9JT0NuWmZmLUItbVhjWWVqQ0tSVHZZdFhMNDhwSEo0ZkxwVUdvRmRWeWpwLWNNeUlJbWd5eTctdWJyMU05andlWDJMaGpuejRnTW5rWU",
+        "published_time": "Thu, 31 Dec 2026 12:22:00 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 12:22:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUF9YeWhnTlh3aGlWdkVacFNBdDhoNWdqTU9JT0NuWmZmLUItbVhjWWVqQ0tSVHZZdFhMNDhwSEo0ZkxwVUdvRmRWeWpwLWNNeUlJbWd5eTctdWJyMU05andlWDJMaGpuejRnTW5rWUlRTElQekpOd3VRbUVWRktLeHI5XzJoQlJ0S0xEVnNvYk83WFNfald5aXRHYy1qTFd1SnhvSjJMVzFnVGZYeVdKMHR1akdTN00tVHRuLTQ4VQ?oc=5"
+      },
+      {
+        "title": "Drugs Market to Reach USD 3,034.63 Billion by 2035 as 15 Late-Stage Candidates Test the Next Wave of Blockbusters - GlobeNewswire",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 15:30:00 GMT+5 | 키워드+30 | 순위:181위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxNQ29xdVpqN1QzQnFjVGJCdHEtVnBMTldKbUp0anhfaXFpQzlIZFhIUURlN3JLbDBsbjJMeG5rNFQwNENWTlRvZndibnRmd0J3VXhMdmJQdllpSHI1SjQtNzNudGNHWnplUkRkTTFVck",
+        "published_time": "Thu, 31 Dec 2026 15:30:00 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 15:30:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNQ29xdVpqN1QzQnFjVGJCdHEtVnBMTldKbUp0anhfaXFpQzlIZFhIUURlN3JLbDBsbjJMeG5rNFQwNENWTlRvZndibnRmd0J3VXhMdmJQdllpSHI1SjQtNzNudGNHWnplUkRkTTFVckFIMmJ0WmFlRkhCLURWbHdNaGhQakdHV2pDYVFjVHMzX0xIdFh2NW5STWtGejByZVdmX3FHMW1GSHYtWkFSQ2k1VVlxcTZoYnIzd3JQTHdFOUdZNEp3MnV5MEc3d1Y0QURKLXZLblhHN0ZCS29HazZPSlQxWjlZYkJvWElMd1FVVEtTYkZzVFRMTWZFbGFWNVA2M2VhZTcxbDVzWDV2V1Y3NEpBOA?oc=5"
+      },
+      {
+        "title": "UK Cancer Drug Licences Held Steady as Treatment Costs Rose - Bioengineer.org",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 14:14:13 GMT+5 | 키워드+30 | 순위:182위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHk5SEtVTFhhTW9FaDR5ZmxZZHk5eXB5NjVCTkY3anM5Mm1FSjVrVTZhSHNqb2tjZmY5S0w0QXhscVNDcUtkV1ZPVmlUX016TVFJSGxia25nWG9MM3FwenFYcVRtSFBqelkwVXZ3eG",
+        "published_time": "Thu, 31 Dec 2026 14:14:13 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 14:14:13 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHk5SEtVTFhhTW9FaDR5ZmxZZHk5eXB5NjVCTkY3anM5Mm1FSjVrVTZhSHNqb2tjZmY5S0w0QXhscVNDcUtkV1ZPVmlUX016TVFJSGxia25nWG9MM3FwenFYcVRtSFBqelkwVXZ3eGdJdzFMUXZKaVNyUlZuemR6UFhSZFFBUHZPMWJ5MA?oc=5"
+      },
+      {
+        "title": "Alembic Pharma gets USFDA nod for osteoporosis drug Teriparatide injection - Business Standard",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 09:48:57 GMT+5 | 키워드+30 | 순위:187위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcWVZaWNLVER4WG01eUZaQV9SZzBib0UxbFVWWXBnWE5zcHB1OHIwRXpBTlBSRzBuaHFXT3VfdWNJYm1IWUZ6Ymc4eGNXWjBMcm5CWUg5VVN1LVVMcmNNR2tOUFljbG1WZ3p3dDBPWE",
+        "published_time": "Thu, 31 Dec 2026 09:48:57 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 09:48:57 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcWVZaWNLVER4WG01eUZaQV9SZzBib0UxbFVWWXBnWE5zcHB1OHIwRXpBTlBSRzBuaHFXT3VfdWNJYm1IWUZ6Ymc4eGNXWjBMcm5CWUg5VVN1LVVMcmNNR2tOUFljbG1WZ3p3dDBPWEV1MDN0MkJwdFRtaTdQRktOZVJ4SGNXWUpTN0Y0dnpfUm02SklVMHR4TWxwUllGVVpoeXZvdERsVmpoS3dlV2ZkaGE1V1pNVTh4enNicUd2QTRtcmpoOGRnS3JURXNqQVFuX28tcGtWREx3QWfSAeABQVVfeXFMT2sxbTlpal90bWtWZS1Qd2hob1ZNUDdwOHhyYVJSVG54M01XS2t0YW1WT3NSQkN1Yk9rVUFRMjcyM3F5N2owRFJqWW5EU2ZreW9RMlNXTnlVUW1Ya1ZJUVdIX001ZDlRYVU0SUZuODNlbjRsYWxjemtHUTFCcDhhOGZiNXVhLVM0UHRHaEMxTXY2bEhadjhwb2l6OUpoU2lPRnhxRE5KMzhUVnJIN29CQTU5bldETEZYNEE3ejdfTGdDT0dNUTFQcEFaaHBCM2RxeVJwU3VBdk1uLTRyc09Jb3U?oc=5"
+      }
+    ],
+    "top_keywords": [
+      [
+        "FDA",
+        13
+      ],
+      [
+        "approval",
+        8
+      ],
+      [
+        "biosimilar",
+        3
+      ],
+      [
+        "generic",
+        2
+      ],
+      [
+        "patent",
+        2
+      ],
+      [
+        "manufacturing",
+        2
+      ],
+      [
+        "recall",
+        2
+      ],
+      [
+        "GLP-1",
+        1
+      ],
+      [
+        "clinical trial",
+        1
+      ],
+      [
+        "inspection",
+        1
+      ],
+      [
+        "regulation",
+        1
+      ]
+    ],
+    "top_sources": []
+  },
+  "multilingual": {
+    "total": 82,
+    "languages": {
+      "French / 프랑스어": 7,
+      "German / 독일어": 0,
+      "Spanish / 스페인어": 3,
+      "Italian / 이탈리아어": 5,
+      "Portuguese / 포르투갈어": 10,
+      "Dutch / 네덜란드어": 3,
+      "Swedish / 스웨덴어": 0,
+      "Polish / 폴란드어": 0,
+      "Turkish / 터키어": 6,
+      "Russian / 러시아어": 10,
+      "Japanese / 일본어": 1,
+      "Chinese Simplified / 중국어": 2,
+      "Chinese Traditional / 대만": 0,
+      "Vietnamese / 베트남어": 10,
+      "Thai / 태국어": 2,
+      "Indonesian / 인도네시아어": 10,
+      "Hindi / 힌디어": 6,
+      "Arabic / 아랍어": 5,
+      "Hebrew / 히브리어": 2,
+      "Persian / 페르시아어": 0
+    },
+    "top_articles": [
+      {
+        "title": "Abasto de medicamentos, entre los retos de industria farmacéutica para 2027 - yucatanalamano.com",
+        "source": "",
+        "importance": 58,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 16:00:32 GMT+5 | 키워드+25 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0F4S3gxTW5EOTVnQzNVNUNVWmtTTmVpelJLdUltQVg5cWJJNTJ5VjR1SklwYl84SXZtS3ZNZC1XdHFVWFZWNU5vOTVTcVliTFM5M1NmaG9aRkx1QnVRRW1WalFiZzlNQmlfZy1fU3",
+        "published_time": "Thu, 31 Dec 2026 16:00:32 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 16:00:32 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0F4S3gxTW5EOTVnQzNVNUNVWmtTTmVpelJLdUltQVg5cWJJNTJ5VjR1SklwYl84SXZtS3ZNZC1XdHFVWFZWNU5vOTVTcVliTFM5M1NmaG9aRkx1QnVRRW1WalFiZzlNQmlfZy1fU3NFblFXMmFkNEdMZ3lZMTR0ME9NRFdOWlRhVDhDV1JWbjR2UEtmbVZrWUhGTkRGcmJXY0wxYg?oc=5"
+      },
+      {
+        "title": "איגוד הרפואה המסורתית המחוזי של קא מאו: סיכום העבודה בשנת 2026 ותיאור משימות מרכזיות לשנת 2027. - Vietnam.vn",
+        "source": "",
+        "importance": 53,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 12:15:45 GMT+5 | 키워드+20 | 순위:4위+18",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQOWlRWkhNX3Y0YnZoaThvdGRkNk9XclFicGlaTDl0TDFlb1hFczh0LWM3RUZEVjEyRU0yMXAtWDYzRF9aWF9rNjdGeE1QXzkxVTRuUUlNcUY3U2dsZGg5Yk9nR1c4R1J1bzM1bzlTU1",
+        "published_time": "Thu, 31 Dec 2026 12:15:45 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 12:15:45 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOWlRWkhNX3Y0YnZoaThvdGRkNk9XclFicGlaTDl0TDFlb1hFczh0LWM3RUZEVjEyRU0yMXAtWDYzRF9aWF9rNjdGeE1QXzkxVTRuUUlNcUY3U2dsZGg5Yk9nR1c4R1J1bzM1bzlTU1J1MWlHcVcwUjh4YmFxX0F3QVI0ZjY1RTJRZHduMnd1Zm41cGRKenVhNTZ6TWZkRHlMWnhCR09RaWRHMGlwSXpFSFV0M2s?oc=5"
+      },
+      {
+        "title": "Associazione provinciale di medicina tradizionale di Ca Mau: riepilogo delle attività svolte nel 2026 e definizione degli obiettivi principali per il 2027. - Vietnam.vn",
+        "source": "",
+        "importance": 50,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 10:48:04 GMT+5 | 키워드+20 | 순위:10위+15",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjRnWDZVSzJxSUd6R3RDWjZtZkZkMlFsN3lXNjctWHpwbm5LVnlmQmJtXzFWa1o4ZXNVQnplcldpRTVwSEtEcGE0MkRWZDRQeDRxUkhKeHVzRUJTTU9keDRQR05fRDZrN25EckJxd0",
+        "published_time": "Thu, 31 Dec 2026 10:48:04 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 10:48:04 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjRnWDZVSzJxSUd6R3RDWjZtZkZkMlFsN3lXNjctWHpwbm5LVnlmQmJtXzFWa1o4ZXNVQnplcldpRTVwSEtEcGE0MkRWZDRQeDRxUkhKeHVzRUJTTU9keDRQR05fRDZrN25EckJxd05aWHNZRkgzUzA4QjJsNV9XQTBQcWo4MktPRnFJc1oyLUk1QlBndk9fdndvRjBIbVhMZE9hMnc0OGM5dTdUcFBIVlppSVU?oc=5"
+      },
+      {
+        "title": "Chuẩn hóa hoạt động chế biến dược liệu, bào chế thuốc cổ truyền - Báo Tin tức và Dân tộc - TTXVN",
+        "source": "",
+        "importance": 47,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 08:44:14 GMT+5 | 키워드+30 | 순위:44위+2",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxORkRBYWlmc0l2blBtSWZVdk1VcEkwT0xXLS1zdUFsaTNYM1djNWJRNGRxQmc3Nk9BWW1hdVc4cDhiaXZUWVRsM3MyZUZlX3ZxTWROWlQtMXRuaWIxaHJ1b2dRZXYzWW44Sm1fbUJwR3",
+        "published_time": "Thu, 31 Dec 2026 08:44:14 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 08:44:14 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkRBYWlmc0l2blBtSWZVdk1VcEkwT0xXLS1zdUFsaTNYM1djNWJRNGRxQmc3Nk9BWW1hdVc4cDhiaXZUWVRsM3MyZUZlX3ZxTWROWlQtMXRuaWIxaHJ1b2dRZXYzWW44Sm1fbUJwR3g2THA3Z3JmdHdEcHhYOEtCMGZnUVUySmxrWXZINE5FanZMbjRfNEpuZ05sbURtU2ZTZGc?oc=5"
+      },
+      {
+        "title": "Association provinciale de médecine traditionnelle de Ca Mau : Résumé des travaux de 2026 et présentation des tâches clés pour 2027. - Vietnam.vn",
+        "source": "",
+        "importance": 45,
+        "stars": "⭐⭐⭐",
+        "evidence": "출처:+10 | 최신:Thu, 31 Dec 2026 09:56:50 GMT+5 | 키워드+20 | 순위:14위+10",
+        "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNWF9IRVd5ZWhnOTM0N0oyMTZrMDU3c01tbk0tOHluZXRGZ2RDa2lqN2d6OFM3Ym9leFNYWXBWbzU3Wl9zYzhxQjVNQVVDYTRKRE9FS3BqUFFFWmZzUnF5Q2dLalJWRjlqeDVBRmJoRG",
+        "published_time": "Thu, 31 Dec 2026 09:56:50 GMT",
+        "modified_time": "",
+        "time": "Thu, 31 Dec 2026 09:56:50 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWF9IRVd5ZWhnOTM0N0oyMTZrMDU3c01tbk0tOHluZXRGZ2RDa2lqN2d6OFM3Ym9leFNYWXBWbzU3Wl9zYzhxQjVNQVVDYTRKRE9FS3BqUFFFWmZzUnF5Q2dLalJWRjlqeDVBRmJoRGlXa1hIbk1xWXRlQngybzdtQ0ViTjJFcVdyVXZiUmVycDlzblVVbGhQZWdkOVZZQ05NbnRzSUIzY3BsdXdiRFp1TWswdFQ?oc=5"
+      }
+    ],
+    "top_keywords": [],
+    "top_sources": []
+  }
+}
